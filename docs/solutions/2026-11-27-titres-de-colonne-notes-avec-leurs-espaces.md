@@ -1,0 +1,8 @@
+# Noter les titres de colonne d'un classeur tels que la machine les lit (espaces finales comprises), tous, pas seulement celui qu'on a remarqué
+Étiquettes : data, spec, process · Tranche : vie-locale · Source : tâche 0a de /build vie-locale, `docs/plans/2026-11-27-vie-locale/taches/T0a.md`, `mesure-tache-0.md`
+
+**Problème** — Le plan donnait les titres de la feuille « APL 2024 » des classeurs de la Drees, avec une condition d'arrêt « un titre absent ou en double ». Il signalait une espace finale sur « APL aux médecins généralistes de 65 ans ou moins », et écrivait les deux titres voisins (62 et 60 ans) en abrégé, sans rien dire.
+**Symptômes** — Le script de mesure, qui attendait ces deux titres sans espace, a trouvé « 0 titre exact » pour chacun : les trois titres finissent par une espace. Aucun effet sur le calcul (seule la colonne des 65 ans est lue), mais une condition d'arrêt du plan pouvait se lire comme déclenchée.
+**Ce qui n'a pas marché** — Recopier dans le plan des titres lus à l'écran, en abrégeant (« … de 62 ans ou moins ») : l'abréviation cache ce qui diffère.
+**Ce qui a marché** — Afficher chaque titre avec `repr()` (guillemets et espaces visibles) dans la mesure, et corriger l'attendu d'après la lecture ; dire l'écart dans le rapport.
+**Prévention** — Règle de jugement pour /spec et /breakdown : un titre de colonne qui sert de repère s'écrit en entier, copié de la sortie d'un script (`repr`), jamais abrégé ; et la lecture (tâche 0c ici) compare les titres après avoir retiré les espaces des bords, en vérifiant qu'aucun ne devient double. La durée « environ 15 min » de l'extraction était elle aussi une estimation : mesurée 5 min 08 s pour 18 sortes.

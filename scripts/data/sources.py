@@ -3,9 +3,12 @@
 Usage : python3 scripts/data/sources.py  (ne retélécharge pas un fichier déjà présent)
         python3 -I scripts/data/sources.py --services  (seulement les sources des services : lit l'API, ne télécharge rien)
         python3 -I scripts/data/sources.py --codes-postaux  (seulement la base des codes postaux de La Poste, et sa licence)
+        python3 -I scripts/data/sources.py --vie-locale  (seulement les six sources de la vie locale : contrôle leurs
+            empreintes et la licence de la Drees, ne télécharge que celles qui manquent)
 Sources, licences et mentions : CLAUDE.md (Données).
 """
 import datetime
+import email.utils
 import hashlib
 import json
 import os
@@ -77,6 +80,40 @@ SNCF = 'Export_OpenData_SNCF_GTFS_NewTripId.zip'
 SNCF_SHA256 = '0abd6918c870c6495a722406bc0c477f8d49ad4639dd9f4513b3d5f9331eaa73'
 ORS = 'services-calcul/ors-grandes-lignes.jsonl'
 ORS_SHA256 = '90725176eaf96d668411435f2030911584143e0826ab3e8e288918cdb123ae04'  # égal à la copie de l'essai de /spec
+
+# Vie locale (tranche vie-locale, tâche 0a, 2026-11-27 ; D10, H218, H219, H220). Six fichiers figés, **hors de SOURCES**
+# (un lancement sans option ne doit pas les télécharger) : base permanente des équipements 2025 et recensement 2023
+# (Insee, Licence Ouverte 2.0 de ses « Mentions légales », lues le 2026-11-27 ; pas d'API à relire), et les quatre
+# classeurs d'APL de la Drees (pièces jointes du jeu ci-dessous, dont la licence est relue par son API à chaque
+# lancement). Valeurs retenues = celles du plan, écrites aussi dans CLAUDE.md : une empreinte ou une licence différente
+# arrête le script. Les mouvements du COG 2025 (déjà dans SOURCES, cadre-de-vie) servent au recalage de D11 : leur
+# empreinte est notée et contrôlée ici aussi.
+VIE_DREES_JEU = '530_l-accessibilite-potentielle-localisee-apl'
+VIE_DREES_API = f'https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/{VIE_DREES_JEU}'
+VIE_DREES_LICENCE = 'Licence Ouverte v2.0 (Etalab)'
+VIE_INSEE_LICENCE = 'Licence Ouverte 2.0 (« Mentions légales » de l\'Insee, lues le 2026-11-27 ; « Source : Insee »)'
+_INSEE_FICHIER = 'https://www.insee.fr/fr/statistiques/fichier/'
+VIE_FICHIERS = {  # fichier de data-raw/ → (adresse, octets, sha256)
+    'bpe-2025/BPE25.zip': (
+        _INSEE_FICHIER + '8217525/BPE25.zip', 136936610, 'afb4d8bd07a66b5f63b68ea9eef16da63413d3ec53d9e77fa4b9ac3c9f02e0c4'),
+    'rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip': (
+        _INSEE_FICHIER + '9006235/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip', 73058169,
+        '48e2c39b3fc44b33cd5a72101dd5b2562969c63b4f22e1bda99b150964480fa7'),
+    'drees-apl/apl-medecins-generalistes.xlsx': (
+        VIE_DREES_API + '/attachments/indicateur_d_apl_aux_medecins_generalistes_xlsx', 7340452,
+        '21c73deff57dc7a83a3cd6fcfd5b5ceb8c7a40e98590a50b5b1194f2dd4d75a2'),
+    'drees-apl/apl-chirurgiens-dentistes.xlsx': (
+        VIE_DREES_API + '/attachments/indicateur_d_apl_aux_chirurgiens_dentistes_xlsx', 4908165,
+        '4ea8993bdecd3f374956e660b911543d1db7311c89185e3c3c6703100e999d26'),
+    'drees-apl/apl-infirmiers.xlsx': (
+        VIE_DREES_API + '/attachments/indicateur_d_apl_aux_infirmiers_xlsx', 4993560,
+        '88ccec68ad2785f61540d63cf45e28721ffaef9656b2df48a28cd22fd53a56fd'),
+    'drees-apl/apl-kinesitherapeutes.xlsx': (
+        VIE_DREES_API + '/attachments/indicateur_d_apl_aux_kinesitherapeutes_xlsx', 5178955,
+        '0670e8b29c5fee5fddffaa6b9f53c5d5d9e49e5c7634b2ca423ac9cbbe8bf366'),
+}
+MVT_2025 = 'v_mvt_commune_2025.csv'
+MVT_2025_SHA256 = '731fca6b9d330b70d654c3c019f43048df376a90dcb93414641526adc21d8c84'  # lu le 2026-11-27 (tâche 0a)
 
 CEREMA = 'montagne/cerema'
 CEREMA_URL = 'https://static.data.gouv.fr/resources/application-des-dispositions-durbanisme-de-la-loi-montagne-en-france-metropolitaine/'
@@ -204,6 +241,81 @@ def services():
     print(f'  écrit : data-raw/{SERVICES_INFO}')
 
 
+def vie_locale():
+    """Tâche 0a de vie-locale : les six fichiers de VIE_FICHIERS. Télécharge ceux qui manquent (en gardant les en-têtes
+    de la réponse dans <fichier>.headers), relit la licence du jeu de la Drees par son API, contrôle les six empreintes,
+    puis écrit un <fichier>.info.json par fichier ; note aussi l'empreinte des mouvements du COG 2025. Rien n'est écrit
+    si un contrôle échoue."""
+    def check(cond, msg):
+        print(('  ok   ' if cond else '  ÉCHEC ') + msg)
+        if not cond:
+            raise SystemExit(1)
+
+    def entetes(path):  # en-têtes gardés au téléchargement : nom en minuscules → première valeur
+        lus = {}
+        with open(path + '.headers', encoding='utf-8') as f:
+            for ligne in f:
+                nom, sep, valeur = ligne.partition(':')
+                if sep and nom.strip().lower() not in lus:
+                    lus[nom.strip().lower()] = valeur.strip()
+        return lus
+
+    for nom, (url, _, _) in VIE_FICHIERS.items():
+        path = os.path.join(RAW, nom)
+        if os.path.exists(path):
+            print(f'déjà là : {nom}')
+            continue
+        print(f'téléchargement : {nom}')
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        req = urllib.request.Request(url, headers={'User-Agent': 'carte-ou-vivre (donnees ouvertes)'})
+        with urllib.request.urlopen(req) as r, open(path + '.part', 'wb') as f:
+            recus = f'HTTP {r.status} {r.reason}\n' + ''.join(f'{k}: {v}\n' for k, v in r.headers.items())
+            while chunk := r.read(1 << 20):
+                f.write(chunk)
+        os.replace(path + '.part', path)
+        with open(path + '.headers', 'w', encoding='utf-8') as f:
+            f.write(recus)
+
+    print(f'vie locale : lecture de {VIE_DREES_API}')
+    jeu = lire_api(VIE_DREES_API)
+    metas = (jeu.get('metas') or {}).get('default') or {}
+    check(jeu.get('dataset_id') == VIE_DREES_JEU and metas.get('license') == VIE_DREES_LICENCE,
+          f"jeu {jeu.get('dataset_id')}, licence « {metas.get('license')} » (attendue : « {VIE_DREES_LICENCE} »)")
+    print(f"  jeu de la Drees modifié le {metas.get('modified')}")
+    lu_le = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
+
+    infos = {}
+    for nom, (url, octets, attendu) in VIE_FICHIERS.items():
+        path = os.path.join(RAW, nom)
+        check(os.path.isfile(path + '.headers'), f'{nom} : en-têtes du téléchargement gardés dans {nom}.headers')
+        recus = entetes(path)
+        check('date' in recus, f'{nom}.headers : en-tête « date » présent (date du téléchargement)')
+        empreinte = sha256(path)
+        print(f"  {nom} : {os.path.getsize(path)} octets, sha256 {empreinte}, Last-Modified {recus.get('last-modified')}, reçu le {recus.get('date')}")
+        check((os.path.getsize(path), empreinte) == (octets, attendu), f'{nom} : taille et sha256 égaux à ceux retenus')
+        info = {'url': url,
+                'telecharge_le': email.utils.parsedate_to_datetime(recus['date']).astimezone().isoformat(timespec='seconds'),
+                'last_modified': recus.get('last-modified'), 'octets': octets, 'sha256': empreinte}
+        if url.startswith(VIE_DREES_API):
+            info.update({'licence': VIE_DREES_LICENCE, 'licence_lue_le': lu_le, 'jeu': VIE_DREES_API, 'jeu_modifie_le': metas.get('modified')})
+        else:
+            info['licence'] = VIE_INSEE_LICENCE
+        infos[nom] = info
+
+    path = os.path.join(RAW, MVT_2025)
+    check(os.path.isfile(path), f'{MVT_2025} présent dans data-raw/ (cadre-de-vie)')
+    empreinte = sha256(path)
+    print(f'  {MVT_2025} : {os.path.getsize(path)} octets, sha256 {empreinte}')
+    check(empreinte == MVT_2025_SHA256, f'{MVT_2025} : sha256 égal à celui retenu')
+    infos[MVT_2025] = {'url': SOURCES[MVT_2025], 'telecharge_le': None, 'last_modified': None,
+                       'octets': os.path.getsize(path), 'sha256': empreinte, 'note_le': lu_le}
+
+    for nom, info in infos.items():
+        with open(os.path.join(RAW, nom) + '.info.json', 'w', encoding='utf-8') as f:
+            json.dump(info, f, indent=1, ensure_ascii=False)
+        print(f'  écrit : data-raw/{nom}.info.json')
+
+
 def licence_codes_postaux():
     """D2, tâche 0a de recherche-et-mer : la licence de la base des codes postaux, relue et datée sur data.gouv.fr et sur
     data.laposte.fr, et la date des données, ajoutées à <fichier>.info.json. Le fichier téléchargé doit être celui que
@@ -234,6 +346,9 @@ def licence_codes_postaux():
 def main():
     if '--services' in sys.argv:  # seulement les sources des services (rien n'est téléchargé)
         services()
+        return
+    if '--vie-locale' in sys.argv:  # seulement les six sources de la vie locale (hors de SOURCES)
+        vie_locale()
         return
     os.makedirs(RAW, exist_ok=True)
     sources = SOURCES

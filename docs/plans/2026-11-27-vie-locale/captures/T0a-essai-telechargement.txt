@@ -1,0 +1,43 @@
+téléchargement : bpe-2025/BPE25.zip
+téléchargement : rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip
+téléchargement : drees-apl/apl-medecins-generalistes.xlsx
+téléchargement : drees-apl/apl-chirurgiens-dentistes.xlsx
+téléchargement : drees-apl/apl-infirmiers.xlsx
+téléchargement : drees-apl/apl-kinesitherapeutes.xlsx
+vie locale : lecture de https://data.drees.solidarites-sante.gouv.fr/api/explore/v2.1/catalog/datasets/530_l-accessibilite-potentielle-localisee-apl
+  ok   jeu 530_l-accessibilite-potentielle-localisee-apl, licence « Licence Ouverte v2.0 (Etalab) » (attendue : « Licence Ouverte v2.0 (Etalab) »)
+  jeu de la Drees modifié le 2026-07-22T13:25:30+00:00
+  ok   bpe-2025/BPE25.zip : en-têtes du téléchargement gardés dans bpe-2025/BPE25.zip.headers
+  ok   bpe-2025/BPE25.zip.headers : en-tête « date » présent (date du téléchargement)
+  bpe-2025/BPE25.zip : 136936610 octets, sha256 afb4d8bd07a66b5f63b68ea9eef16da63413d3ec53d9e77fa4b9ac3c9f02e0c4, Last-Modified None, reçu le Fri, 27 Nov 2026 20:18:03 GMT
+  ok   bpe-2025/BPE25.zip : taille et sha256 égaux à ceux retenus
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip : en-têtes du téléchargement gardés dans rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip.headers
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip.headers : en-tête « date » présent (date du téléchargement)
+  rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip : 73058169 octets, sha256 48e2c39b3fc44b33cd5a72101dd5b2562969c63b4f22e1bda99b150964480fa7, Last-Modified None, reçu le Fri, 27 Nov 2026 20:18:25 GMT
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip : taille et sha256 égaux à ceux retenus
+  ok   drees-apl/apl-medecins-generalistes.xlsx : en-têtes du téléchargement gardés dans drees-apl/apl-medecins-generalistes.xlsx.headers
+  ok   drees-apl/apl-medecins-generalistes.xlsx.headers : en-tête « date » présent (date du téléchargement)
+  drees-apl/apl-medecins-generalistes.xlsx : 7340452 octets, sha256 21c73deff57dc7a83a3cd6fcfd5b5ceb8c7a40e98590a50b5b1194f2dd4d75a2, Last-Modified Tue, 21 Jul 2026 16:11:45 GMT, reçu le Fri, 27 Nov 2026 20:18:36 GMT
+  ok   drees-apl/apl-medecins-generalistes.xlsx : taille et sha256 égaux à ceux retenus
+  ok   drees-apl/apl-chirurgiens-dentistes.xlsx : en-têtes du téléchargement gardés dans drees-apl/apl-chirurgiens-dentistes.xlsx.headers
+  ok   drees-apl/apl-chirurgiens-dentistes.xlsx.headers : en-tête « date » présent (date du téléchargement)
+  drees-apl/apl-chirurgiens-dentistes.xlsx : 4908165 octets, sha256 4ea8993bdecd3f374956e660b911543d1db7311c89185e3c3c6703100e999d26, Last-Modified Tue, 21 Jul 2026 16:11:45 GMT, reçu le Fri, 27 Nov 2026 20:18:36 GMT
+  ok   drees-apl/apl-chirurgiens-dentistes.xlsx : taille et sha256 égaux à ceux retenus
+  ok   drees-apl/apl-infirmiers.xlsx : en-têtes du téléchargement gardés dans drees-apl/apl-infirmiers.xlsx.headers
+  ok   drees-apl/apl-infirmiers.xlsx.headers : en-tête « date » présent (date du téléchargement)
+  drees-apl/apl-infirmiers.xlsx : 4993560 octets, sha256 88ccec68ad2785f61540d63cf45e28721ffaef9656b2df48a28cd22fd53a56fd, Last-Modified Tue, 21 Jul 2026 16:11:45 GMT, reçu le Fri, 27 Nov 2026 20:18:37 GMT
+  ok   drees-apl/apl-infirmiers.xlsx : taille et sha256 égaux à ceux retenus
+  ok   drees-apl/apl-kinesitherapeutes.xlsx : en-têtes du téléchargement gardés dans drees-apl/apl-kinesitherapeutes.xlsx.headers
+  ok   drees-apl/apl-kinesitherapeutes.xlsx.headers : en-tête « date » présent (date du téléchargement)
+  drees-apl/apl-kinesitherapeutes.xlsx : 5178955 octets, sha256 0670e8b29c5fee5fddffaa6b9f53c5d5d9e49e5c7634b2ca423ac9cbbe8bf366, Last-Modified Tue, 21 Jul 2026 16:11:45 GMT, reçu le Fri, 27 Nov 2026 20:18:37 GMT
+  ok   drees-apl/apl-kinesitherapeutes.xlsx : taille et sha256 égaux à ceux retenus
+  ok   v_mvt_commune_2025.csv présent dans data-raw/ (cadre-de-vie)
+  v_mvt_commune_2025.csv : 2053190 octets, sha256 731fca6b9d330b70d654c3c019f43048df376a90dcb93414641526adc21d8c84
+  ok   v_mvt_commune_2025.csv : sha256 égal à celui retenu
+  écrit : data-raw/bpe-2025/BPE25.zip.info.json
+  écrit : data-raw/rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip.info.json
+  écrit : data-raw/drees-apl/apl-medecins-generalistes.xlsx.info.json
+  écrit : data-raw/drees-apl/apl-chirurgiens-dentistes.xlsx.info.json
+  écrit : data-raw/drees-apl/apl-infirmiers.xlsx.info.json
+  écrit : data-raw/drees-apl/apl-kinesitherapeutes.xlsx.info.json
+  écrit : data-raw/v_mvt_commune_2025.csv.info.json

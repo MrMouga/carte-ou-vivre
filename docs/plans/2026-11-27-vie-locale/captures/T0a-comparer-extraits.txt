@@ -1,0 +1,6 @@
+en-tête des services   : depcom,iris,idSrc,pop,D265,D106,B104,B105,B201,B202,D502,C107,C108,C109,C201,C301,C302,C501,C502,C503,C504,C505,C509,E107,E108,E109
+en-tête de la vie locale : depcom,iris,idSrc,pop,F303,F307,F315,F312,F305,F313,D307,D302,D270,D276,D266,D267,D272,D274,D269,D271,D268,D273
+colonnes communes : ['depcom', 'iris', 'idSrc', 'pop']
+lignes des services : 2342797 ; lignes de la vie locale : 2342797
+lignes comparées une à une : 2342797 ; clé (commune, IRIS, carreau) différente : 0 ; même clé et population différente : 0 ; lignes en plus côté services / côté vie locale : 0 / 0
+RÉSULTAT : même nombre de lignes, même clé et même population, ligne pour ligne

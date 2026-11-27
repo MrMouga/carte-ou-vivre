@@ -1,0 +1,131 @@
+=== apl-medecins-generalistes.xlsx
+  feuilles : ['Paramètres', 'APL 2022', 'APL 2023', 'APL 2024']
+  ligne 1 : {'A': "Indicateur d'accessibilité potentielle localisée (APL) 2024 aux médecins généralistes"}
+  ligne 3 : {'A': 'Millésime : 2024'}
+  ligne 4 : {'A': "Sources : Activité des médecins généralistes libéraux et salariés en centre de santé : SNIIR-AM 2024, consommations de soins par tranche d'âge : SNIIR-AM 2022, Cnam ; \nPopulations par sexe et âge 2022, distancier Metric, Insee ; \nTraitements Drees."}
+  ligne 5 : {'A': 'Champ : Omnipraticiens libéraux, certains médecins libéraux à exercice particulier (homéopathes, acupuncteurs, gériatres, médecine physique) et salariés en centre de santé ; France hors Mayotte.'}
+  ligne 6 : {'A': "Lecture : Compte tenu de la structure par âge de la population, les habitants de L'Abergement-Clémenciat ont accès en moyenne à 2,0 consultations, visites ou téléconsultations de médecine générale par an et par habitant. \nQuand l'offre de soins de médecine générale est restreinte à celle fournie par les médecins âgés de 65 ans ou moins, les habitants de L'Abergement-Clémenciat ont accès en moyenne à 1,8 consultation, visite ou téléconsultation de médecine générale par an et par habitant."}
+  ligne 7 : {'A': "Note : Pour calculer un APL moyen (agrégé au niveau du territoire de vie-santé ou du département par exemple), l'APL communal doit être pondéré par la population standardisée. \nPour comptabiliser la population sous un seuil d'APL ou calculer des quantiles, la population non standardisée doit être utilisée."}
+  ligne 9 (en-tête), 8 colonnes :
+    A : 'Code commune INSEE'
+    B : 'Commune'
+    C : 'APL aux médecins généralistes'
+    D : 'APL aux médecins généralistes de 65 ans ou moins '
+    E : 'APL aux médecins généralistes de 62 ans ou moins '
+    F : 'APL aux médecins généralistes de 60 ans ou moins '
+    G : 'Population standardisée 2022 pour la médecine générale'
+    H : 'Population totale 2022'
+  ligne 10 (unités) : {'C': 'En nombre de consultations/visites accessibles par habitant standardisé', 'D': 'En nombre de consultations/visites accessibles par habitant standardisé', 'E': 'En nombre de consultations/visites accessibles par habitant standardisé', 'F': 'En nombre de consultations/visites accessibles par habitant standardisé', 'G': "En nombre d'habitants standardisés", 'H': "En nombre d'habitants"}
+  ligne 11 (première ligne de données) : {'A': '01001', 'B': "L'Abergement-Clémenciat", 'C': '1.9530000000000001', 'D': '1.7889999999999999', 'E': '1.5129999999999999', 'F': '1.2589999999999999', 'G': '864.96699999999998', 'H': '859'}
+  ok   8 colonnes à la ligne 9 (attendu 8)
+  ok   aucun titre en double à la ligne 9
+  ok   titre 'Code commune INSEE' présent une fois (1)
+  ok   titre 'Commune' présent une fois (1)
+  ok   titre 'APL aux médecins généralistes' présent une fois (1)
+  ok   titre 'APL aux médecins généralistes de 65 ans ou moins ' présent une fois (1)
+  ok   titre 'APL aux médecins généralistes de 62 ans ou moins ' présent une fois (1)
+  ok   titre 'APL aux médecins généralistes de 60 ans ou moins ' présent une fois (1)
+  ok   titre 'Population standardisée 2022 pour la médecine générale' présent une fois (1)
+  ok   titre 'Population totale 2022' présent une fois (1)
+  ok   ligne 11, colonne A : un code de commune ('01001')
+  ok   ligne 10, colonne A : pas un code de commune (None)
+  lignes de données (ligne 11 et suivantes, colonne A remplie) : 34890, de la ligne 11 à la ligne 34900
+  dernière ligne de données : {'A': '97424', 'B': 'Cilaos', 'C': '5.4249999999999998', 'D': '4.2380000000000004', 'E': '4.2380000000000004', 'F': '4.2380000000000004', 'G': '5054.366', 'H': '5214.9999999999918'}
+  lignes non vides sans code après la ligne 11 : 0
+  ok   34890 lignes de données (attendu 34 890)
+  ok   un code de commune par ligne, sans double
+  ok   tous les codes ont la forme d'un code INSEE
+=== apl-chirurgiens-dentistes.xlsx
+  feuilles : ['Paramètres', 'APL 2022', 'APL 2023', 'APL 2024']
+  ligne 1 : {'A': "Indicateur d'accessibilité potentielle localisée (APL) 2024 aux chirurgiens-dentistes"}
+  ligne 3 : {'A': 'Millésime : 2024'}
+  ligne 4 : {'A': "Sources : Activité des chirurgiens-dentistes libéraux et salariés en centre de santé : SNIIR-AM 2024, consommations de soins par tranche d'âge : SNIIR-AM 2022, Cnam ; \nPopulations par sexe et âge 2022, distancier Metric, Insee ; \nTraitements Drees."}
+  ligne 5 : {'A': 'Champ : Chirurgiens-dentistes libéraux âgés de 65 ans ou moins et chirurgiens-dentistes salariés en centre de santé ; France hors Mayotte.'}
+  ligne 6 : {'A': "Lecture : Compte tenu de la structure par âge de la population, les habitants de L'Abergement-Clémenciat ont accès en moyenne à 33,5 ETP de chirurgiens-dentistes pour 100 000 habitants."}
+  ligne 7 : {'A': "Note : Pour calculer un APL moyen (agrégé au niveau du territoire de vie-santé ou du département par exemple), l'APL communal doit être pondéré par la population standardisée. \nPour comptabiliser la population sous un seuil d'APL ou calculer des quantiles, la population non standardisée doit être utilisée."}
+  ligne 9 (en-tête), 5 colonnes :
+    A : 'Code commune INSEE'
+    B : 'Commune'
+    C : 'APL aux chirurgiens-dentistes'
+    D : 'Population standardisée 2022 pour les chirurgiens-dentistes'
+    E : 'Population totale 2022'
+  ligne 10 (unités) : {'C': 'En ETP pour 100 000 habitants standardisés', 'D': "En nombre d'habitants standardisés", 'E': "En nombre d'habitants"}
+  ligne 11 (première ligne de données) : {'A': '01001', 'B': "L'Abergement-Clémenciat", 'C': '33.481999999999999', 'D': '880.16099999999994', 'E': '859'}
+  ok   5 colonnes à la ligne 9 (attendu 5)
+  ok   aucun titre en double à la ligne 9
+  ok   titre 'Code commune INSEE' présent une fois (1)
+  ok   titre 'Commune' présent une fois (1)
+  ok   titre 'APL aux chirurgiens-dentistes' présent une fois (1)
+  ok   un seul titre qui commence par 'Population standardisée 2022 pour ' (1) : ['Population standardisée 2022 pour les chirurgiens-dentistes']
+  ok   titre 'Population totale 2022' présent une fois (1)
+  ok   ligne 11, colonne A : un code de commune ('01001')
+  ok   ligne 10, colonne A : pas un code de commune (None)
+  lignes de données (ligne 11 et suivantes, colonne A remplie) : 34890, de la ligne 11 à la ligne 34900
+  dernière ligne de données : {'A': '97424', 'B': 'Cilaos', 'C': '54.359000000000002', 'D': '5204.7299999999996', 'E': '5214.9999999999918'}
+  lignes non vides sans code après la ligne 11 : 0
+  ok   34890 lignes de données (attendu 34 890)
+  ok   un code de commune par ligne, sans double
+  ok   tous les codes ont la forme d'un code INSEE
+=== apl-infirmiers.xlsx
+  feuilles : ['Paramètres', 'APL 2022', 'APL 2023', 'APL 2024']
+  ligne 1 : {'A': "Indicateur d'accessibilité potentielle localisée (APL) 2024 aux infirmières"}
+  ligne 3 : {'A': 'Millésime : 2024'}
+  ligne 4 : {'A': "Sources : Activité des infirmières libérales et salariées en centre de santé : SNIIR-AM 2024, consommations de soins par tranche d'âge : SNIIR-AM 2022, Cnam ; \nPopulations par sexe et âge 2022, distancier Metric, Insee ; \nTraitements Drees."}
+  ligne 5 : {'A': 'Champ : Infirmières libérales âgées de 65 ans ou moins et infirmières salariées en centre de santé ; France hors Mayotte.'}
+  ligne 6 : {'A': "Lecture : Compte tenu de la structure par âge de la population, les habitants de L'Abergement-Clémenciat ont accès en moyenne à 115,6 ETP d'infirmières pour 100 000 habitants."}
+  ligne 7 : {'A': "Note : Pour calculer un APL moyen (agrégé au niveau du territoire de vie-santé ou du département par exemple), l'APL communal doit être pondéré par la population standardisée. \nPour comptabiliser la population sous un seuil d'APL ou calculer des quantiles, la population non standardisée doit être utilisée."}
+  ligne 9 (en-tête), 5 colonnes :
+    A : 'Code commune INSEE'
+    B : 'Commune'
+    C : 'APL aux infirmières'
+    D : 'Population standardisée 2022 pour les infirmières'
+    E : 'Population totale 2022'
+  ligne 10 (unités) : {'C': 'En ETP pour 100 000 habitants standardisés', 'D': "En nombre d'habitants standardisés", 'E': "En nombre d'habitants"}
+  ligne 11 (première ligne de données) : {'A': '01001', 'B': "L'Abergement-Clémenciat", 'C': '115.60899999999999', 'D': '773.55600000000004', 'E': '859'}
+  ok   5 colonnes à la ligne 9 (attendu 5)
+  ok   aucun titre en double à la ligne 9
+  ok   titre 'Code commune INSEE' présent une fois (1)
+  ok   titre 'Commune' présent une fois (1)
+  ok   titre 'APL aux infirmières' présent une fois (1)
+  ok   un seul titre qui commence par 'Population standardisée 2022 pour ' (1) : ['Population standardisée 2022 pour les infirmières']
+  ok   titre 'Population totale 2022' présent une fois (1)
+  ok   ligne 11, colonne A : un code de commune ('01001')
+  ok   ligne 10, colonne A : pas un code de commune (None)
+  lignes de données (ligne 11 et suivantes, colonne A remplie) : 34890, de la ligne 11 à la ligne 34900
+  dernière ligne de données : {'A': '97424', 'B': 'Cilaos', 'C': '543.851', 'D': '3848.4360000000001', 'E': '5214.9999999999918'}
+  lignes non vides sans code après la ligne 11 : 0
+  ok   34890 lignes de données (attendu 34 890)
+  ok   un code de commune par ligne, sans double
+  ok   tous les codes ont la forme d'un code INSEE
+=== apl-kinesitherapeutes.xlsx
+  feuilles : ['Paramètres', 'APL 2022', 'APL 2023', 'APL 2024']
+  ligne 1 : {'A': "Indicateur d'accessibilité potentielle localisée (APL) 2024 aux kinésithérapeutes"}
+  ligne 3 : {'A': 'Millésime : 2024'}
+  ligne 4 : {'A': "Sources : Activité des kinésithérapeutes libérales et salariées en centre de santé : SNIIR-AM 2024, consommations de soins par tranche d'âge : SNIIR-AM 2022, Cnam ; \nPopulations par sexe et âge 2022, distancier Metric, Insee ; \nTraitements Drees."}
+  ligne 5 : {'A': 'Champ : Kinésithérapeutes libérales âgées de 65 ans ou moins et kinésithérapeutes salariées en centre de santé ; France hors Mayotte.'}
+  ligne 6 : {'A': "Lecture : Compte tenu de la structure par âge de la population, les habitants de L'Abergement-Clémenciat ont accès en moyenne à 44,3 ETP de kinésithérapeutes pour 100 000 habitants. "}
+  ligne 7 : {'A': "Note : Pour calculer un APL moyen (agrégé au niveau du territoire de vie-santé ou du département par exemple), l'APL communal doit être pondéré par la population standardisée. \nPour comptabiliser la population sous un seuil d'APL ou calculer des quantiles, la population non standardisée doit être utilisée."}
+  ligne 9 (en-tête), 5 colonnes :
+    A : 'Code commune INSEE'
+    B : 'Commune'
+    C : 'APL aux kinésithérapeutes'
+    D : 'Population standardisée 2022 pour les kinésithérapeutes'
+    E : 'Population totale 2022'
+  ligne 10 (unités) : {'C': 'En ETP pour 100 000 habitants standardisés', 'D': "En nombre d'habitants standardisés", 'E': "En nombre d'habitants"}
+  ligne 11 (première ligne de données) : {'A': '01001', 'B': "L'Abergement-Clémenciat", 'C': '44.332999999999998', 'D': '851.18200000000002', 'E': '859'}
+  ok   5 colonnes à la ligne 9 (attendu 5)
+  ok   aucun titre en double à la ligne 9
+  ok   titre 'Code commune INSEE' présent une fois (1)
+  ok   titre 'Commune' présent une fois (1)
+  ok   titre 'APL aux kinésithérapeutes' présent une fois (1)
+  ok   un seul titre qui commence par 'Population standardisée 2022 pour ' (1) : ['Population standardisée 2022 pour les kinésithérapeutes']
+  ok   titre 'Population totale 2022' présent une fois (1)
+  ok   ligne 11, colonne A : un code de commune ('01001')
+  ok   ligne 10, colonne A : pas un code de commune (None)
+  lignes de données (ligne 11 et suivantes, colonne A remplie) : 34890, de la ligne 11 à la ligne 34900
+  dernière ligne de données : {'A': '97424', 'B': 'Cilaos', 'C': '159.482', 'D': '4689.99', 'E': '5215'}
+  lignes non vides sans code après la ligne 11 : 0
+  ok   34890 lignes de données (attendu 34 890)
+  ok   un code de commune par ligne, sans double
+  ok   tous les codes ont la forme d'un code INSEE
+TOUS LES CONTRÔLES OK
