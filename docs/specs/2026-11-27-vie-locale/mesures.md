@@ -59,6 +59,8 @@ Rang parmi les Français (tous âges, à refaire en tâche 0 sur les 65 ans ou m
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Communes | 254 | 556 | 2 001 | 5 389 | 10 776 | 19 953 | 29 981 | 33 720 | 34 576 |
 
+**Recalé le 2026-11-27 en /breakdown** : le tableau ci-dessus compte sur l'âge exact. Sur la valeur servie (dixièmes, arrondie moitié vers le haut, strictement sous le seuil : R68), les comptes sont **1 946 sous 38 ans, 10 613 sous 42, 29 922 sous 50** ; ce sont eux que D8 et AC-20 citent et que la tâche 0b contrôle. De même, les comptes « à 0 » des commerces (18 532) et des services (14 888) comprennent les 6 villages sans habitant, qui sont `null` dans le fichier : 18 526 et 14 882 à 0.
+
 Connues : Toulouse 36,2 ; Rennes 36,3 ; Nantes 36,9 ; Lyon 37,5 ; Bordeaux 37,8 ; Versailles 40,0 ; Marseille 40,6 ; Paris 40,6 ; Le Havre 40,8 ; Perpignan 42,1 ; Mende 42,2 ; Bayonne 42,7 ; Nice 43,1 ; Toulon 43,2 ; La Rochelle 43,4 ; Chamonix-Mont-Blanc 45,0 ; Auch 45,3 ; Saint-Véran 51,1 ; Les Sables-d'Olonne 53,3. Extrêmes : villages de moins de 150 habitants de 28 à 31 ans et de 68 à 74 ans ; communes de 5 000 habitants ou plus les plus jeunes : Fleury-Mérogis 30,9, Montévrain 32,3, Lieusaint 32,3, Cergy 32,6.
 
 ## Valeurs à contrôler en tâche 0
