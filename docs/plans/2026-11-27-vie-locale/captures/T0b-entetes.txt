@@ -1,0 +1,26 @@
+bpe-2025/BPE25.zip
+  BPE25.csv : 1515297314 octets décompressés
+  — BPE25.csv, 6 premières lignes :
+    '"AN";"APET";"NOMRS";"CNOMRS";"NUMVOIE";"INDREP";"TYPVOIE";"LIBVOIE";"CADR";"CODPOS";"DEPCOM";"DEP";"REG";"LIBCOM";"DOM";"SDOM";"TYPEQU";"SIRET";"STATUT_DIFFUSION";"CANTINE";"INTERNAT";"RPI";"EP";"CL_PGE";"SECT";"SECTEUR";"ACCES_AIRE_PRATIQUE";"ACCES_LIBRE";"ACCES_SANITAIRE";"ACCES_VESTIAIRE";"CAPACITE_D_ACCUEIL";"PRES_DOUCHE";"PRES_SANITAIRE";"SAISONNIER";"COUVERT";"ECLAIRE";"CATEGORIE";"MULTIPLEXE";"STRUCTURE_EXERCICE";"SPECIALITE";"ACCUEIL";"ITINERANCE";"MODE_GESTION";"SSTYPHEB";"TYPE";"TYPERESTO";"IMPLANTATION_STATION";"GPL";"CAPACITE";"INDIC_CAPA";"NBEQUIDENT";"INDIC_NBEQUIDENT";"NBSALLES";"INDIC_NBSALLES";"NBLIEUX";"INDIC_NBLIEUX";"NB_PDC";"INDIC_NB_PDC";"NB_PDC_PA";"INDIC_NB_PDC_PA";"NB_PDC_ACCELEREE";"INDIC_NB_PDC_ACCELEREE";"NB_PDC_LENTE";"INDIC_NB_PDC_LENTE";"NB_PDC_RAPIDE";"INDIC_NB_PDC_RAPIDE";"NB_PDC_ULTRARAPIDE";"INDIC_NB_PDC_ULTRARAPIDE";"NB_JOURS_OUVERT";"INDIC_NB_JOURS_OUVERT";"LAMBERT_X";"LAMBERT_Y";"LONGITUDE";"LATITUDE";"QUALITE_XY";"EPSG";"QUALITE_GEOLOC";"TR_DIST_PRECISION";"DCIRIS";"QUALI_IRIS";"IRISEE";"QP2024";"QUALI_QP2024";"QP2015";"QUALI_QP2015";"QVA";"QUALI_QVA";"ZUS";"QUALI_ZUS";"EPCI";"UU2020";"BV2022";"AAV2020";"DENS3";"DENS7"\r\n'
+    '"2025";"_Z";"BRIGADE MOTORISÉE DES ABYMES";"";"";"";"BD";"JEAN NOEL OLIME";"";"97139";"97101";"971";"01";"LES ABYMES";"A";"A1";"A104";"";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";659950;1799250;-61.50315;16.26876;"M";"5490";"22";"[100 - 500[";"971010103";"2";"1";"HZ";"2";"HZ";"2";"CSZ";"_Z";"HZ";"2";"200018653";"9A701";"97101";"9A1";"2";"2"\r\n'
+    '"2025";"8411Z";"DIRECTION REGIONALE FINANCES PUBLIQUES GUADELOUPE";"1ERE BDV POINTE-A-PITRE";"";"";"RUE";"DES FINANCES";"CENTRE DES FINANCES PUBLIQUES";"97139";"97101";"971";"01";"LES ABYMES";"A";"A1";"A120";"13001146300135";"O";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";658450;1797650;-61.51729;16.2544;"M";"5490";"12";">= 500";"971010118";"1";"1";"HZ";"1";"HZ";"2";"CSZ";"_Z";"HZ";"1";"200018653";"9A701";"97101";"9A1";"2";"2"\r\n'
+    '"2025";"8411Z";"DIRECTION REGIONALE FINANCES PUBLIQUES GUADELOUPE";"CFD DE ANTILLES-GUYANE";"";"";"";"BOISRIPEAUX";"RESIDENCE LES MOUFFIAS";"97139";"97101";"971";"01";"LES ABYMES";"A";"A1";"A120";"13001146300259";"O";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";657050;1794650;-61.53059;16.22738;"M";"5490";"33";">= 500";"97101_IND";"3";"1";"QN97114M";"3";"QP971014";"3";"CSZ";"_Z";"HZ";"3";"200018653";"9A701";"97101";"9A1";"2";"2"\r\n'
+    '"2025";"_Z";"APE ABYMES DOTHEMARE";"";"16";"";"ZAC";"DE DOTHEMARE";"ROND POINT DOTHEMARE";"97139";"97101";"971";"01";"LES ABYMES";"A";"A1";"A122";"";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";658250;1798050;-61.51914;16.25803;"M";"5490";"33";">= 500";"971010118";"3";"1";"HZ";"3";"HZ";"3";"CSZ";"_Z";"HZ";"3";"200018653";"9A701";"97101";"9A1";"2";"2"\r\n'
+    '"2025";"_Z";"APE ABYMES CARUEL";"";"";"";"AV";"PATRICK SAINT ELOI";"MORNE CARUEL";"97139";"97101";"971";"01";"LES ABYMES";"A";"A1";"A122";"";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";"_Z";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";;"0";657650;1797450;-61.52479;16.25265;"M";"5490";"12";">= 500";"971010107";"2";"1";"QN97104M";"2";"QP971004";"2";"CSZ";"_Z";"0110120";"2";"200018653";"9A701";"97101";"9A1";"2";"2"\r\n'
+rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip
+  DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv : 648520965 octets décompressés
+  DS_RP_TD_POPULATION_AGESEX_PRINC_2023_metadata.csv : 2112818 octets décompressés
+  — DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv, 6 premières lignes :
+    '"GEO";"GEO_OBJECT";"RP_MEASURE";"AGE";"SEX";"FREQ";"OBS_STATUS";"TIME_PERIOD";"OBS_VALUE"\n'
+    '"001";"AAV2020";"POP";"Y0";"F";"A";"A";2023;76884.58723\n'
+    '"001";"AAV2020";"POP";"Y0";"M";"A";"A";2023;78926.42359\n'
+    '"001";"AAV2020";"POP";"Y0";"_T";"A";"A";2023;155811.01082\n'
+    '"001";"AAV2020";"POP";"Y1";"F";"A";"A";2023;76672.64535\n'
+    '"001";"AAV2020";"POP";"Y1";"M";"A";"A";2023;79490.63133\n'
+  — DS_RP_TD_POPULATION_AGESEX_PRINC_2023_metadata.csv, 6 premières lignes :
+    '"COD_VAR";"LIB_VAR";"COD_MOD";"LIB_MOD";"GEO_OBJECT"\n'
+    '"AGE";"Âge";"Y11";"11 ans";\n'
+    '"AGE";"Âge";"Y15";"15 ans";\n'
+    '"AGE";"Âge";"Y16";"16 ans";\n'
+    '"AGE";"Âge";"Y19";"19 ans";\n'
+    '"AGE";"Âge";"Y23";"23 ans";\n'

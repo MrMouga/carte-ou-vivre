@@ -1,0 +1,8 @@
+# Un compte de communes écrit dans une mesure dit sa maille : arrondissements de Paris, Lyon, Marseille un par un, ou réunis
+Étiquettes : data, spec · Tranche : vie-locale · Source : tâche 0b de /build vie-locale (`docs/plans/2026-11-27-vie-locale/mesure-tache-0.md`, `captures/T0b-sortes-arrondissements.txt`)
+
+**Problème** — mesures.md de la spec demande de retrouver ses comptes « à l'identique ». Son tableau « Communes avec au moins un » (boulangerie 12 614, boucherie 6 877…) ne se retrouve pas avec la règle R65 : le calcul donne 12 572 et 6 835.
+**Symptômes** — Huit nombres plus petits de 33 à 42, alors que tous les comptes de notes (à 0, 30, 60, 75) et les sept communes d'AC-20 sont identiques. 42 = 45 arrondissements − 3 villes.
+**Ce qui n'a pas marché** — Rien n'a été tenté à l'aveugle ; le risque était de prendre l'écart pour une erreur de règle (arrêt et retour à Vincent) ou de le balayer sans le mesurer.
+**Ce qui a marché** — Recompter chaque sorte des deux façons avec la fonction de lecture du vrai calcul (table des arrondissements vide, puis la vraie) : les nombres de mesures.md sont exactement ceux des arrondissements comptés un par un. Ce tableau venait d'une liste faite par code de commune tel que publié, pas par la règle.
+**Prévention** — Règle de jugement pour /spec : un tableau de mesure dit sur quelle maille il compte (« codes tels que publiés, 45 arrondissements à part » ou « communes de la carte, 34 746 ») et si les communes sans habitant y sont ; seuls les comptes faits par la règle du critère, sur la valeur servie, deviennent des contrôles avec arrêt (ce que le plan a fait ici). Devant un écart de l'ordre de 42 sur un compte national, essayer d'abord les arrondissements.

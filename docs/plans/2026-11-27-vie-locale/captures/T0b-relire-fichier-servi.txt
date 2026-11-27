@@ -1,0 +1,11 @@
+clés du fichier : codes, commerces, restaurants, services, culture, soins, age, age_france
+communes lues : 34746 ; communes de la carte : 34746 ; toutes présentes : true
+âge moyen des Français (age_france) : 420
+32013 Auch : {"commerces":100,"restaurants":42,"services":100,"culture":null,"soins":null,"age":453}
+76351 Le Havre : {"commerces":100,"restaurants":255,"services":100,"culture":null,"soins":null,"age":408}
+85194 Les Sables-d'Olonne : {"commerces":100,"restaurants":129,"services":100,"culture":null,"soins":null,"age":533}
+48095 Mende : {"commerces":100,"restaurants":22,"services":100,"culture":null,"soins":null,"age":422}
+74056 Chamonix-Mont-Blanc : {"commerces":85,"restaurants":104,"services":100,"culture":null,"soins":null,"age":450}
+05157 Saint-Véran : {"commerces":30,"restaurants":9,"services":20,"culture":null,"soins":null,"age":511}
+33063 Bordeaux : {"commerces":100,"restaurants":953,"services":100,"culture":null,"soins":null,"age":378}
+55039 Beaumont-en-Verdunois : {"commerces":null,"restaurants":null,"services":null,"culture":null,"soins":null,"age":null}

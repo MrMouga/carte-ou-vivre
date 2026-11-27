@@ -1,0 +1,13 @@
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+code  mesures.md  arrondissements à part  réunis (R65)  arrondissements qui en ont  villes qui en ont
+B207       12614                   12614         12572                          45                  3  =
+B202        7793                    7793          7751                          45                  3  =
+B201        2579                    2579          2537                          45                  3  =
+B204        6877                    6877          6835                          45                  3  =
+B209        3622                    3622          3582                          43                  3  =
+B208        2824                    2824          2782                          45                  3  =
+B210        4089                    4089          4047                          45                  3  =
+B206        1269                    1269          1236                          36                  3  =
+épicerie ou supérette (B201 ou B202) : 8739 arrondissements à part, 8697 réunis (mesures.md : « environ 8 500 »)
+RÉSULTAT : les comptes par sorte de mesures.md sont ceux des arrondissements comptés un par un ; réunis en 3 villes, ce sont ceux de vie_locale.py

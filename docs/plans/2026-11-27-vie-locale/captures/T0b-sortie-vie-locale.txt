@@ -1,0 +1,77 @@
+Fichiers de la tâche 0a
+  ok   bpe-2025/BPE25.zip : sha256 afb4d8bd07a66b5f63b68ea9eef16da63413d3ec53d9e77fa4b9ac3c9f02e0c4
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip : sha256 48e2c39b3fc44b33cd5a72101dd5b2562969c63b4f22e1bda99b150964480fa7
+Communes de la carte
+  ok   34746 communes, codes distincts (attendu 34746)
+  ok   population 0 : ['55039', '55050', '55139', '55189', '55239', '55307']
+  ok   une population entière pour chaque commune
+  ok   45 arrondissements hors de la carte, rattachés à Paris, Lyon, Marseille (75056, 69123, 13055)
+  ok   poids des commerces : total 100, 7 sortes, 8 codes distincts
+  ok   poids des services : total 100, 9 sortes, 11 codes distincts
+Base des équipements 2025 (BPE25.csv)
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+  ok   2921770 équipements (attendu 2921770, H219), années ['2025']
+  outre-mer écarté : 92615 équipements ; communes de métropole avec au moins un équipement : 34744
+Recensement 2023 (DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv)
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip contient DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv (['DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv', 'DS_RP_TD_POPULATION_AGESEX_PRINC_2023_metadata.csv'])
+  12781314 lignes lues ; 34858 codes de commune (lignes COM, SEX _T) ; autres modalités d'âge, hors compte : []
+  ok   une seule mesure dans RP_MEASURE (colonne non filtrée, H218) : ['POP']
+  ok   les 34746 communes de la carte ont leurs lignes COM (absentes : [], H218)
+  ok   pour chaque commune, Σ des populations par âge = sa ligne AGE _T (plus grand écart : 0.00029 habitant)
+  ok   aucune commune habitée de la carte sans habitant au recensement ([])
+Calcul (R65, R67)
+  ok   équipements de métropole tous dans une commune de la carte (hors carte : [])
+  ok   vie-locale-retraits.csv : colonnes ['code', 'reglage', 'preuve']
+  retraits (H228, vie-locale-retraits.csv) : 0 []
+Fichier servi, relu (public/data/vie-locale.json)
+  ok   34746 codes dans l'ordre de communes.json, 6 colonnes de 34746 valeurs (commerces, restaurants, services, culture, soins, age)
+  ok   chaque valeur : un entier positif ou null
+  ok   chaque valeur relue égale à la valeur calculée
+  ok   notes de commerces et de services entre 0 et 100
+  ok   les 6 villages sans habitant : six « pas de chiffre »
+  ok   commerces, restaurants, services et âge : une valeur pour chaque commune habitée, hors retraits ([])
+  ok   culture et soins : null partout (tâche 0c)
+Comptes sur les valeurs servies (mesures.md, plan)
+  ok   commerces : {'sans chiffre': 6, 'à 0': 18526, '≥ 30': 14419, '≥ 60': 7041, '≥ 75': 4490}
+  ok   services : {'sans chiffre': 6, 'à 0': 14882, '≥ 30': 11895, '≥ 60': 4687, '≥ 75': 3107}
+  ok   restaurants : {'sans chiffre': 6, '≥ 1': 14066, '≥ 3': 5062, '≥ 10': 1598}
+  ok   age : {'sans chiffre': 6, '< 380': 1946, '< 420': 10613, '< 500': 29922}
+  ok   âge moyen des Français : 42,0 ans (age_france 420)
+AC-20 : commerces, restaurants, services, âge
+  ok   Auch (32013) : 100, 42, 100, 45,3 ans
+  ok   Le Havre (76351) : 100, 255, 100, 40,8 ans
+  ok   Les Sables-d'Olonne (85194) : 100, 129, 100, 53,3 ans
+  ok   Mende (48095) : 100, 22, 100, 42,2 ans
+  ok   Chamonix-Mont-Blanc (74056) : 85, 104, 100, 45,0 ans
+  ok   Saint-Véran (05157) : 30, 9, 20, 51,1 ans
+  ok   Bordeaux (33063) : 100, 953, 100, 37,8 ans
+Témoins de mesures.md (information)
+  Paris (75056) : commerces 100, restaurants 12553, services 100, âge 40,6 ans
+  Lyon (69123) : commerces 100, restaurants 1854, services 100, âge 37,5 ans
+  Marseille (13055) : commerces 100, restaurants 1670, services 100, âge 40,6 ans
+  Toulouse (31555) : commerces 100, restaurants 992, services 100, âge 36,2 ans
+  Nantes (44109) : commerces 100, restaurants 553, services 100, âge 36,9 ans
+  Rennes (35238) : commerces 100, restaurants 407, services 100, âge 36,3 ans
+  La Rochelle (17300) : commerces 100, restaurants 225, services 100, âge 43,4 ans
+Communes habitées avec au moins un équipement de la sorte, commerces (information)
+  boulangerie (B207, 30 points) : 12572
+  épicerie ou supérette (B201, B202, 30 points) : 8697
+  boucherie (B204, 15 points) : 6835
+  primeur (B208, 10 points) : 2782
+  autres alimentaires (B210, 5 points) : 4047
+  poissonnerie (B206, 5 points) : 1236
+  boissons (B209, 5 points) : 3582
+Communes habitées avec au moins un équipement de la sorte, services (information)
+  poste (A206, A207, A208, 20 points) : 13772
+  coiffeur (A501, 20 points) : 15969
+  banque (A203, 15 points) : 4380
+  fleuriste (B312, 10 points) : 6686
+  quincaillerie (B309, 10 points) : 2909
+  presse (B325, 10 points) : 2921
+  librairie (B324, 5 points) : 1714
+  pressing (A506, 5 points) : 3081
+  optique (B313, 5 points) : 4244
+Âge moyen servi, déciles des communes (information) : 39,0 ; 40,7 ; 41,9 ; 43,0 ; 44,1 ; 45,3 ; 46,7 ; 48,5 ; 51,2
+  commune la plus jeune 28,3 ans, la plus âgée 73,6 ans
+Poids provisoire (culture et soins à null) : 1011044 octets bruts, 177500 octets en gzip -9 ; brotli -q 3 : à la main (limite de H224 en tâche 0c)
+écrit : public/data/vie-locale.json (1011044 octets)

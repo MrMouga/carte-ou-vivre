@@ -136,3 +136,108 @@ Script : [captures/T0a-comparer-extraits.py](captures/T0a-comparer-extraits.py) 
 ## Suite après la tâche 0a (21:18)
 - `npm run test:unit` : « Test Files  27 passed (27) » ; « Tests  462 passed (462) » (comme au départ).
 - `npm run typecheck` : code de sortie 0, aucune erreur.
+
+# Tâche 0b — commerces, restaurants, services et âge de chaque commune (2026-11-27, 21:25-21:39)
+
+## En bref
+- `public/data/vie-locale.json` existe : une ligne pour chacune des **34 746 communes** de la carte, quatre colonnes calculées (commerces, restaurants, services, âge), `culture` et `soins` à `null` partout (tâche 0c), `age_france` 420 (42,0 ans).
+- **Tous les contrôles du plan passent à l'identique** : 36 « ok », 0 échec, code de sortie 0 (`python3 -I scripts/data/vie_locale.py`, 21:34:14 → 21:34:43, **29 s**). Les comptes sont ceux de mesures.md, les sept communes d'AC-20 ont leurs valeurs. Aucune condition d'arrêt atteinte.
+- **Un écart à mesures.md, expliqué et mesuré, hors des comptes contrôlés** : son tableau « Communes avec au moins un » (commerces, par sorte) comptait les 45 arrondissements de Paris, Lyon et Marseille un par un ; réunis en 3 villes comme le veut R65, chaque sorte perd jusqu'à 42 communes (boulangerie 12 572 au lieu de 12 614). Les notes, elles, sont identiques. Détail plus bas.
+- Poids provisoire du fichier (deux colonnes encore vides) : 1 011 044 octets bruts, 177 516 en `gzip -9`, **134 591 en `brotli -q 3`** (la limite de 250 Ko de H224 se contrôle en tâche 0c, sur le fichier complet).
+
+## Ce que les deux fichiers contiennent (lus en continu depuis leur zip, rien d'extrait)
+Script : [captures/T0b-entetes.py](captures/T0b-entetes.py) ; sortie : [captures/T0b-entetes.txt](captures/T0b-entetes.txt) (21:35).
+- `bpe-2025/BPE25.zip` : un seul fichier, `BPE25.csv`, 1 515 297 314 octets décompressés ; séparateur « ; », champs entre guillemets, fins de ligne `\r\n` ; 95 colonnes ; lues : `DEPCOM`, `DEP`, `TYPEQU`, `TYPERESTO` (et `AN` pour le contrôle). Une colonne qui ne s'applique pas à la sorte vaut `_Z`.
+- `rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip` : `…_data.csv` (648 520 965 octets décompressés) et `…_metadata.csv` (non lu) ; séparateur « ; », fins de ligne `\n` ; 9 colonnes : `GEO`, `GEO_OBJECT`, `RP_MEASURE`, `AGE`, `SEX`, `FREQ`, `OBS_STATUS`, `TIME_PERIOD`, `OBS_VALUE` ; populations décimales (`76884.58723`). Le fichier porte d'autres mailles que la commune (`AAV2020`, `ARM`…) dont les codes peuvent ressembler à un code de commune : le filtre `GEO_OBJECT` = `COM` est indispensable.
+
+## Sortie de `python3 -I scripts/data/vie_locale.py` (21:34:14 → 21:34:43)
+Sortie entière : [captures/T0b-sortie-vie-locale.txt](captures/T0b-sortie-vie-locale.txt). 36 contrôles « ok », 0 « ÉCHEC ».
+
+| Contrôle | Lu | Attendu (plan) |
+|---|---|---|
+| Empreintes des deux zip | `afb4d8bd…e0c4`, `48e2c39b…0fa7` | les mêmes |
+| Communes de la carte | 34 746, codes distincts | 34 746 |
+| Population 0 | 55039, 55050, 55139, 55189, 55239, 55307 | ces 6 villages |
+| Équipements lus | 2 921 770, année 2025 seule | 2 921 770 (H219) |
+| Outre-mer écarté (`DEP` en 97) | 92 615 équipements | — |
+| Équipements de métropole hors d'une commune de la carte | 0 (34 744 communes avec au moins un équipement) | 0 |
+| Lignes du recensement | 12 781 314 lues ; 34 858 codes de commune ; `RP_MEASURE` : `POP` seule ; aucune autre modalité d'âge que `Y0`…`Y99`, `Y_GE100`, `_T` | — |
+| Communes de la carte sans ligne `COM` | 0 | 0 (H218) |
+| Σ des populations par âge = ligne `AGE` `_T` | plus grand écart 0,00029 habitant | (contrôle ajouté) |
+| Valeur pour chaque commune habitée (4 colonnes) | 34 740 sur 34 740 | toutes |
+| Les 6 villages | six `null` chacun | six `null` |
+| Valeurs relues dans le fichier écrit = valeurs calculées | oui | oui |
+| Retraits (`vie-locale-retraits.csv`) | 0 | 0 (table vide au départ) |
+
+### Comptes, faits sur les valeurs servies (relues dans le fichier)
+| Colonne | sans chiffre | à 0 | 1er seuil | 2e seuil | 3e seuil | Attendu |
+|---|---:|---:|---:|---:|---:|---|
+| commerces (≥ 30, 60, 75) | 6 | 18 526 | 14 419 | 7 041 | 4 490 | identique |
+| services (≥ 30, 60, 75) | 6 | 14 882 | 11 895 | 4 687 | 3 107 | identique |
+| restaurants (≥ 1, 3, 10) | 6 | — | 14 066 | 5 062 | 1 598 | identique |
+| âge, en dixièmes, strictement sous 380, 420, 500 | 6 | — | 1 946 | 10 613 | 29 922 | identique |
+
+`age_france` : **420** (42,0 ans), calculé sur toutes les communes habitées de la carte réunies.
+
+### Valeurs d'AC-20 (quatre colonnes) et témoins de mesures.md
+| Commune | Commerces | Restaurants | Services | Âge | |
+|---|---:|---:|---:|---:|---|
+| Auch (32013) | 100 | 42 | 100 | 45,3 | AC-20, identique |
+| Le Havre (76351) | 100 | 255 | 100 | 40,8 | AC-20, identique |
+| Les Sables-d'Olonne (85194) | 100 | 129 | 100 | 53,3 | AC-20, identique |
+| Mende (48095) | 100 | 22 | 100 | 42,2 | AC-20, identique |
+| Chamonix-Mont-Blanc (74056) | 85 | 104 | 100 | 45,0 | AC-20, identique |
+| Saint-Véran (05157) | 30 | 9 | 20 | 51,1 | AC-20, identique |
+| Bordeaux (33063) | 100 | 953 | 100 | 37,8 | AC-20, identique |
+| Paris (75056) | 100 | 12 553 | 100 | 40,6 | information : mesures.md dit 12 553 et 40,6 |
+| Lyon (69123) | 100 | 1 854 | 100 | 37,5 | information : mesures.md dit 37,5 |
+| Marseille (13055) | 100 | 1 670 | 100 | 40,6 | information : 40,6 |
+| Toulouse (31555) | 100 | 992 | 100 | 36,2 | information : 36,2 |
+| Nantes (44109) | 100 | 553 | 100 | 36,9 | information : 36,9 |
+| Rennes (35238) | 100 | 407 | 100 | 36,3 | information : 36,3 |
+| La Rochelle (17300) | 100 | 225 | 100 | 43,4 | information : 43,4 |
+
+Déciles de l'âge servi : 39,0 ; 40,7 ; 41,9 ; 43,0 ; 44,1 ; 45,3 ; 46,7 ; 48,5 ; 51,2 (ceux de mesures.md) ; commune la plus jeune 28,3 ans, la plus âgée 73,6 ans.
+
+## L'écart avec le tableau par sorte de mesures.md : les arrondissements (21:33)
+Le script affiche, pour information, le nombre de communes habitées qui ont au moins un équipement de chaque sorte. Pour les commerces, ces nombres sont **plus petits que ceux de mesures.md** (« Communes avec au moins un »). Mesure faite avec la fonction de lecture du vrai calcul, des deux façons : [captures/T0b-sortes-arrondissements.py](captures/T0b-sortes-arrondissements.py), sortie [captures/T0b-sortes-arrondissements.txt](captures/T0b-sortes-arrondissements.txt).
+
+| Code | mesures.md | Arrondissements comptés un par un | Réunis en 3 villes (R65) | Arrondissements qui en ont |
+|---|---:|---:|---:|---:|
+| B207 boulangerie | 12 614 | 12 614 | 12 572 | 45 |
+| B202 épicerie | 7 793 | 7 793 | 7 751 | 45 |
+| B201 supérette | 2 579 | 2 579 | 2 537 | 45 |
+| B204 boucherie | 6 877 | 6 877 | 6 835 | 45 |
+| B209 boissons | 3 622 | 3 622 | 3 582 | 43 |
+| B208 primeur | 2 824 | 2 824 | 2 782 | 45 |
+| B210 autres alimentaires | 4 089 | 4 089 | 4 047 | 45 |
+| B206 poissonnerie | 1 269 | 1 269 | 1 236 | 36 |
+
+- **Résultat** : les huit nombres de mesures.md sont exactement ceux des arrondissements comptés un par un ; réunis, on perd « arrondissements qui en ont − 3 » communes. Ce tableau de mesures.md venait de la liste des 235 sortes donnée à Vincent, comptée par code de commune tel que publié. Ce n'est pas une erreur de règle : les notes (comptes à 0, 30, 60, 75), elles, étaient déjà comptées avec les villes réunies, et sont identiques.
+- « Épicerie ou supérette » : mesures.md disait « environ 8 500 » ; mesuré : 8 739 arrondissements à part, **8 697** réunis (communes avec B201 ou B202).
+- Services de proximité, communes habitées avec au moins un (mesures.md n'a pas ce tableau) : poste 13 772 ; coiffeur 15 969 ; banque 4 380 ; fleuriste 6 686 ; quincaillerie 2 909 ; presse 2 921 ; librairie 1 714 ; pressing 3 081 ; optique 4 244.
+
+## Le fichier servi, relu par la fonction de la page (21:34:48)
+Script : [captures/T0b-relire-fichier-servi.mjs](captures/T0b-relire-fichier-servi.mjs) ; sortie : [captures/T0b-relire-fichier-servi.txt](captures/T0b-relire-fichier-servi.txt). `lireVieLocale` (`src/domain/vieLocale.ts`) lit `public/data/vie-locale.json` sans erreur : clés `codes, commerces, restaurants, services, culture, soins, age, age_france` ; 34 746 communes lues, toutes celles de la carte présentes ; `age_france` 420 ; Auch `{"commerces":100,"restaurants":42,"services":100,"culture":null,"soins":null,"age":453}` ; Saint-Véran `{"commerces":30,"restaurants":9,"services":20,"culture":null,"soins":null,"age":511}` ; Beaumont-en-Verdunois (55039, sans habitant) : six `null`.
+
+## Poids provisoire (culture et soins à `null`)
+| Mesure | Octets |
+|---|---:|
+| brut | 1 011 044 |
+| `gzip -9` | 177 516 (177 500 par le `gzip` de Python, sans nom de fichier dans l'en-tête) |
+| `/opt/homebrew/bin/brotli -q 3` | 134 591 |
+
+sha256 du fichier écrit : `f62b381604d927b8b62b4b9c001c17680baa4acd4d43f34b4bba6f7730a87d56` (deux lancements, 21:31 et 21:34 : même empreinte). Les deux colonnes de la tâche 0c s'y ajouteront (estimation de H224 : environ 210 Ko, limite 250 Ko).
+
+## Fichiers qui ne devaient pas changer (21:35)
+`git diff --quiet public/data/services.json scripts/data/services.py scripts/data/services-extrait.sql` : code 0 ; sha256 `d89f174c…73af`, `3f8069b0…e825`, `97094605…683c`, ceux de la tâche 0a ; `data-raw/services-carreaux.csv.gz` : `5a901bf3…5923`.
+
+## Ce que cette mesure ne couvre pas
+- La **justesse** des équipements eux-mêmes (une boulangerie fermée, un commerce d'un hameau compté dans une commune étendue) : c'est le tableau de crédibilité de la tâche 0d, jugé par Vincent.
+- Culture et soins (tâche 0c), et le poids du fichier complet.
+- La page ne lit pas encore ce fichier (tâche 2) : rien n'a été regardé dans le navigateur.
+- Un équipement dont le département ne commence pas par 97 mais hors de la carte arrêterait le script : il n'y en a aucun aujourd'hui, la branche n'est exercée que par un test.
+
+## Suite après la tâche 0b (21:35)
+- `npm run test:unit` (21:34:49) : « Test Files  29 passed (29) » ; « Tests  475 passed (475) » (462 au départ, 13 nouveaux).
+- `npm run typecheck` : code de sortie 0, aucune erreur.
