@@ -1,0 +1,247 @@
+{
+  "slice": "vie-locale",
+  "fixture": {
+    "description": "Fixture inventée « 6 communes » de services, étendue (une seule fixture, pas de copie) : mêmes codes, noms, départements, populations, formes, points, loyers, prix, mer, type d'environnement, montagne, mairie, emploi et temps de services. Au départ (/ : prix 1 200 € pour 52 m², rien de coché), la liste est celle d'AC-1 de mairies : Terrebasse (23) 65, Rhinval (67) 52, Portmer (17) 46, Grandeville (33) 31, Quaibleu (13) 9 ; Montcher (75) ne passe pas (loyer 1 560 €). Chaque commune gagne vie_locale : les six valeurs déjà calculées et arrondies (H215 ; null = pas de chiffre) ; le calcul lui-même se teste sur les extraits d'AC-11 à AC-14. Variante « cas sûrs » de services (Terrebasse population 0) : ses six valeurs sont null (AC-10). Le fichier de la fixture porte aussi l'âge moyen des Français, 42,0 (R69, H218). Les extraits d'AC-11 à AC-14 portent sur des communes inventées à part (codes 991xx : X, Z, W, Y, V, S, R, T, U), jamais sur les six communes. Les fixtures « 5 communes » et « métropole » n'ont pas de vie locale. Le fichier de la vie locale peut être retardé ou mis en erreur par le test (AC-18).",
+    "items": [
+      { "id": "A", "code_insee": "99001", "nom": "Portmer", "vie_locale": { "commerces": 90, "restaurants": 12, "services": 85, "culture": 83, "soins": 67, "age": 43.4 } },
+      { "id": "B", "code_insee": "99002", "nom": "Grandeville", "vie_locale": { "commerces": 100, "restaurants": 400, "services": 100, "culture": 100, "soins": 95, "age": 37.9 } },
+      { "id": "C", "code_insee": "99003", "nom": "Montcher", "vie_locale": { "commerces": 100, "restaurants": 9800, "services": 100, "culture": 100, "soins": 91, "age": 40.5 } },
+      { "id": "D", "code_insee": "99004", "nom": "Terrebasse", "vie_locale": { "commerces": 60, "restaurants": 2, "services": 40, "culture": 36, "soins": 36, "age": 47.8 } },
+      { "id": "E", "code_insee": "99005", "nom": "Quaibleu", "vie_locale": { "commerces": 100, "restaurants": 60, "services": 100, "culture": 95, "soins": 74, "age": 42.0 } },
+      { "id": "F", "code_insee": "99006", "nom": "Rhinval", "vie_locale": { "commerces": 65, "restaurants": 3, "services": 95, "culture": 78, "soins": null, "age": 39.6 } }
+    ],
+    "variante_cas_surs": {
+      "description": "Pour AC-10 seulement : la variante « cas sûrs » de services, où Terrebasse a population 0 ; ce qui n'est pas écrit ne change pas.",
+      "D": { "nom": "Terrebasse", "population": 0, "vie_locale": { "commerces": null, "restaurants": null, "services": null, "culture": null, "soins": null, "age": null } }
+    },
+    "extrait_equipements": {
+      "description": "Équipements inventés pour R65 (AC-11), sur les communes X (99101), Y (99104), W (99103, arrondissements 99301 et 99302), S (99106) et V (99105), au format de la base des équipements : commune DEPCOM, département DEP, sorte TYPEQU, TYPERESTO pour A504.",
+      "populations": { "99101": 23000, "99104": 4200, "99103": 2100000, "99106": 30000, "99105": 0 },
+      "lignes": [
+        { "depcom": "99101", "dep": "17", "typequ": "B207" }, { "depcom": "99101", "dep": "17", "typequ": "B207" }, { "depcom": "99101", "dep": "17", "typequ": "B207" },
+        { "depcom": "99101", "dep": "17", "typequ": "B201" }, { "depcom": "99101", "dep": "17", "typequ": "B202" },
+        { "depcom": "99101", "dep": "17", "typequ": "B204" }, { "depcom": "99101", "dep": "17", "typequ": "B208" }, { "depcom": "99101", "dep": "17", "typequ": "B206" },
+        { "depcom": "99101", "dep": "17", "typequ": "A504", "typeresto": "5610A" }, { "depcom": "99101", "dep": "17", "typequ": "A504", "typeresto": "5610A" }, { "depcom": "99101", "dep": "17", "typequ": "A504", "typeresto": "5610C" }, { "depcom": "99101", "dep": "17", "typequ": "A504", "typeresto": "5610B" },
+        { "depcom": "99101", "dep": "17", "typequ": "A207" }, { "depcom": "99101", "dep": "17", "typequ": "A501" }, { "depcom": "99101", "dep": "17", "typequ": "A501" }, { "depcom": "99101", "dep": "17", "typequ": "A203" }, { "depcom": "99101", "dep": "17", "typequ": "B312" }, { "depcom": "99101", "dep": "17", "typequ": "B325" }, { "depcom": "99101", "dep": "17", "typequ": "A506" }, { "depcom": "99101", "dep": "17", "typequ": "B313" },
+        { "depcom": "99104", "dep": "23", "typequ": "B207" }, { "depcom": "99104", "dep": "23", "typequ": "B202" }, { "depcom": "99104", "dep": "23", "typequ": "B205" }, { "depcom": "99104", "dep": "23", "typequ": "B104" },
+        { "depcom": "99104", "dep": "23", "typequ": "A504", "typeresto": "5610A" }, { "depcom": "99104", "dep": "23", "typequ": "A504", "typeresto": "5610A" }, { "depcom": "99104", "dep": "23", "typequ": "A504", "typeresto": "5610C" },
+        { "depcom": "99104", "dep": "23", "typequ": "A207" }, { "depcom": "99104", "dep": "23", "typequ": "A501" }, { "depcom": "99104", "dep": "23", "typequ": "D307" },
+        { "depcom": "99301", "dep": "99", "typequ": "B207" }, { "depcom": "99302", "dep": "99", "typequ": "B202" }, { "depcom": "99302", "dep": "99", "typequ": "A504", "typeresto": "5610A" },
+        { "depcom": "99105", "dep": "13", "typequ": "B207" }, { "depcom": "99105", "dep": "13", "typequ": "A504", "typeresto": "5610A" },
+        { "depcom": "97101", "dep": "971", "typequ": "B207" }
+      ],
+      "arrondissements": { "99301": "99103", "99302": "99103" },
+      "note": "99301 et 99302 sont les arrondissements de W (99103). 97101 est en outre-mer. S (99106) n'a aucune ligne ici. V (99105) a une boulangerie et un restaurant mais population 0."
+    },
+    "extrait_temps": {
+      "description": "Temps déjà arrondis par sorte (R52 de services, testé là-bas) pour R66 (AC-12, AC-13), sur les communes X (99101), Y (99104), S (99106), R (99107) et V (99105) ; null = pas de temps pour cette commune ; une sorte absente de sortes_avec_temps n'a de temps pour personne et compte par présence (D6).",
+      "sortes_avec_temps": ["cinema", "bibliotheque", "spectacle", "exposition", "conservatoire", "pharmacie", "laboratoire", "ophtalmologue", "gynecologue", "cardiologue", "dermatologue", "pediatre", "radiologue", "psychiatre", "orl", "gastro", "pneumologue"],
+      "presence": { "patrimoine": { "99101": true, "99104": false, "99105": true, "99106": false, "99107": false } },
+      "culture": {
+        "99101": { "cinema": 8, "bibliotheque": 3, "spectacle": 25, "exposition": 15, "conservatoire": 40 },
+        "99104": { "cinema": 35, "bibliotheque": 5, "spectacle": 50, "exposition": 40, "conservatoire": 70 },
+        "99106": { "cinema": 10, "bibliotheque": 2, "spectacle": 20, "exposition": 22, "conservatoire": null },
+        "99107": { "cinema": null, "bibliotheque": null, "spectacle": null, "exposition": null, "conservatoire": null }
+      },
+      "soins": {
+        "description": "Communes inventées X, Y, Z pour AC-13 seulement (codes 991xx, hors de la fixture « 6 communes », comme commune_X de services).",
+        "99101": { "pharmacie": 3, "laboratoire": 12, "ophtalmologue": 20, "gynecologue": 20, "cardiologue": 35, "dermatologue": 50, "pediatre": 20, "radiologue": 15, "psychiatre": 70, "orl": 40, "gastro": 80, "pneumologue": 50 },
+        "99104": { "pharmacie": 8, "laboratoire": 25, "ophtalmologue": 50, "gynecologue": 60, "cardiologue": 45, "dermatologue": 80, "pediatre": 50, "radiologue": 30, "psychiatre": 75, "orl": 60, "gastro": 90, "pneumologue": 100 },
+        "99105": { "pharmacie": 2, "laboratoire": 5, "ophtalmologue": 10, "gynecologue": 12, "cardiologue": 15, "dermatologue": 18, "pediatre": 10, "radiologue": 8, "psychiatre": 20, "orl": 30, "gastro": 45, "pneumologue": 16 }
+      }
+    },
+    "extrait_apl": {
+      "description": "APL inventées pour H217 (AC-13), sur les communes X (99101), Z (99102), W (99103, arrondissements 99301 et 99302), Y (99104), V (99105), T (99108) et U (99109), hors de la fixture « 6 communes » : une ligne par commune et par profession, avec la population totale (non standardisée) et la population standardisée du fichier de la Drees. Les rangs en découlent : part de la population totale des communes d'APL strictement inférieure.",
+      "generalistes": [
+        { "code": "99101", "apl": 3.0, "pop_totale": 23000, "pop_standardisee": 23500 },
+        { "code": "99102", "apl": 6.0, "pop_totale": 260000, "pop_standardisee": 250000 },
+        { "code": "99104", "apl": 1.5, "pop_totale": 4200, "pop_standardisee": 4600 },
+        { "code": "99105", "apl": 3.0, "pop_totale": 85000, "pop_standardisee": 84000 },
+        { "code": "99301", "apl": 5.0, "pop_totale": 1000000, "pop_standardisee": 1000000 },
+        { "code": "99302", "apl": 6.0, "pop_totale": 1100000, "pop_standardisee": 1000000 },
+        { "code": "99108", "apl": 2.0, "pop_totale": 800, "pop_standardisee": 900 },
+        { "code": "99106", "apl": null, "pop_totale": 30000, "pop_standardisee": 31000 }
+      ],
+      "mouvements_cog": [ { "ancien": "99108", "nouveau": "99109" } ],
+      "note": "S (99106) a une ligne à valeur vide : pas de note de soins, et sa population ne compte dans aucun rang. U (99109) est absente du fichier mais issue de T (99108, D11) : elle prend 2,0. W = 99301 et 99302 agrégés par la population standardisée : 5,5. Population totale cumulée : 2 473 000 ; rangs : Y 0 ; T et U : 4 200 ÷ 2 473 000 = 0,17 ; X et V (égalité à 3,0) : 5 000 ÷ 2 473 000 = 0,20 ; W 5,5 : (5 000 + 108 000) ÷ 2 473 000 = 4,57 ; Z 6,0 : (113 000 + 2 100 000) ÷ 2 473 000 = 89,49."
+    },
+    "extrait_ages": {
+      "description": "Lignes inventées au format du fichier Insee (GEO, GEO_OBJECT, AGE, SEX, OBS_VALUE) pour R67 (AC-14), sur les communes X (99101), Y (99104) et W (99103, arrondissement 99301).",
+      "lignes": [
+        { "geo": "99101", "geo_object": "COM", "age": "Y30", "sex": "_T", "obs_value": 100.0 },
+        { "geo": "99101", "geo_object": "COM", "age": "Y50", "sex": "_T", "obs_value": 100.0 },
+        { "geo": "99101", "geo_object": "COM", "age": "Y_GE100", "sex": "_T", "obs_value": 1.0 },
+        { "geo": "99101", "geo_object": "COM", "age": "_T", "sex": "_T", "obs_value": 201.0 },
+        { "geo": "99101", "geo_object": "COM", "age": "Y30", "sex": "F", "obs_value": 60.0 },
+        { "geo": "99104", "geo_object": "COM", "age": "Y40", "sex": "_T", "obs_value": 1.5 },
+        { "geo": "99104", "geo_object": "COM", "age": "Y45", "sex": "_T", "obs_value": 1.5 },
+        { "geo": "99301", "geo_object": "ARM", "age": "Y20", "sex": "_T", "obs_value": 10.0 },
+        { "geo": "99103", "geo_object": "COM", "age": "Y40", "sex": "_T", "obs_value": 10.0 }
+      ],
+      "note": "X : (30 × 100 + 50 × 100 + 100 × 1) ÷ 201 = 40,298 → 40,3 ; la ligne _T et la ligne F ne comptent pas. Y : 42,5 → 42,5. W : la ligne COM (40,0), pas l'ARM."
+    },
+    "services": { "fond IGN (Géoplateforme)": { "normal": { "réponse": "tuiles servies" } } }
+  },
+  "criteria": [
+    {
+      "id": "AC-1",
+      "rule": "R64",
+      "given": "Fixture « 6 communes »",
+      "when": "l'utilisateur ouvre / et regarde « Vie locale »",
+      "then": "l'adresse devient /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » et montre, dans l'ordre, « Commerces », « Services de proximité » et « Culture » avec « Limitée », « Satisfaisante », « Diversifiée » ; « Soins » avec « Limitée », « Satisfaisante », « Bonne » ; « Restaurants » avec le titre « Au moins » puis « 1 », « 3 », « 10 » ; « Âge moyen » avec le titre « Sous » puis « 38 ans », « 42 ans », « 50 ans » ; l'ordre des lignes est Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, puis le groupe « Mairie élue en 2026 » ; aucune pastille cochée ; chaque ligne est un groupe nommé par son titre ; la liste montre 5 communes, Terrebasse (23) 65 en tête ; repliée, la catégorie dit « Peu importe »",
+      "passes": false
+    },
+    {
+      "id": "AC-2",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « Diversifiée » pour « Commerces » et ouvre la fiche de Terrebasse",
+      "then": "l'adresse devient /?loyer=1200&vie=commerces:75 ; la liste montre « 3 communes passent tes critères » puis, dans l'ordre, Portmer (17) 46, Grandeville (33) 31, Quaibleu (13) 9 (scores inchangés) ; les raisons de la fiche de Terrebasse (23) contiennent « Commerces 60 : sous ton niveau « Diversifiée » (75) » ; repliée, « Vie locale » dit « 1 choix »",
+      "passes": false
+    },
+    {
+      "id": "AC-3",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200&vie=commerces:75",
+      "when": "l'utilisateur coche « Satisfaisante » pour « Commerces », puis « Limitée »",
+      "then": "avec « Satisfaisante » : l'adresse devient /?loyer=1200&vie=commerces:60, « Diversifiée » est décochée, la liste montre « 5 communes passent tes critères » avec Terrebasse (23) 65 en tête (note 60, égale au niveau, elle passe) ; avec « Limitée » : /?loyer=1200&vie=commerces:30, mêmes 5 communes ; toucher « Limitée » encore la décoche : /?loyer=1200",
+      "passes": false
+    },
+    {
+      "id": "AC-4",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « 3 » pour « Restaurants » et ouvre la fiche de Terrebasse, puis coche « 10 »",
+      "then": "avec « 3 » : l'adresse devient /?loyer=1200&vie=restaurants:3 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (3 restaurants, égal au minimum, elle passe), Portmer (17) 46, Grandeville (33) 31, Quaibleu (13) 9 ; les raisons de Terrebasse contiennent « Restaurants 2 : sous ton minimum de 3 » ; avec « 10 » : /?loyer=1200&vie=restaurants:10, « 3 communes passent tes critères », Rhinval écartée avec la raison « Restaurants 3 : sous ton minimum de 10 »",
+      "passes": false
+    },
+    {
+      "id": "AC-5",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « Limitée » pour « Services de proximité », puis « Satisfaisante »",
+      "then": "avec « Limitée » : l'adresse devient /?loyer=1200&vie=services:30 et la liste montre 5 communes (Terrebasse, 40, passe) ; avec « Satisfaisante » : /?loyer=1200&vie=services:60, « 4 communes passent tes critères », Terrebasse écartée avec la raison « Services de proximité 40 : sous ton niveau « Satisfaisante » (60) »",
+      "passes": false
+    },
+    {
+      "id": "AC-6",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « Satisfaisante » pour « Culture » et ouvre la fiche de Terrebasse",
+      "then": "l'adresse devient /?loyer=1200&vie=culture:60 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (78), Portmer (17) 46 (83), Grandeville (33) 31 (100), Quaibleu (13) 9 (95) ; les raisons de Terrebasse contiennent « Culture 36 : sous ton niveau « Satisfaisante » (60) »",
+      "passes": false
+    },
+    {
+      "id": "AC-7",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « Satisfaisante » pour « Soins » et ouvre la fiche de Rhinval, puis coche « Bonne » et ouvre la fiche de Quaibleu",
+      "then": "avec « Satisfaisante » : l'adresse devient /?loyer=1200&vie=soins:60 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (sans chiffre, elle passe, sans raison), Portmer (17) 46 (67), Grandeville (33) 31 (95), Quaibleu (13) 9 (74) ; la fiche de Rhinval contient « Soins : pas de chiffre » ; avec « Bonne » : /?loyer=1200&vie=soins:75, « 2 communes passent tes critères » puis Rhinval (67) 52, Grandeville (33) 31 ; Quaibleu écartée (74 sous 75) avec la raison « Soins 74 : sous ton niveau « Bonne » (75) », Portmer avec « Soins 67 : sous ton niveau « Bonne » (75) », Terrebasse avec « Soins 36 : sous ton niveau « Bonne » (75) »",
+      "passes": false
+    },
+    {
+      "id": "AC-8",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur coche « 42 ans » pour « Âge moyen » et ouvre la fiche de Quaibleu, puis coche « 50 ans »",
+      "then": "avec « 42 ans » : l'adresse devient /?loyer=1200&vie=age:42 ; la liste montre « 2 communes passent tes critères » puis Rhinval (67) 52 (39,6), Grandeville (33) 31 (37,9) ; les raisons de Quaibleu contiennent « Âge moyen 42,0 ans : au-dessus de ton plafond de 42 ans » (égal au plafond : écartée), celles de Portmer « Âge moyen 43,4 ans : au-dessus de ton plafond de 42 ans » ; avec « 50 ans » : /?loyer=1200&vie=age:50, « 5 communes passent tes critères »",
+      "passes": false
+    },
+    {
+      "id": "AC-9",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200&mairie=gauche",
+      "when": "l'utilisateur coche « Satisfaisante » pour « Commerces », « 10 » pour « Restaurants » et « 50 ans » pour « Âge moyen », puis replie « Vie locale » et ouvre la fiche de Terrebasse",
+      "then": "l'adresse devient /?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50 ; la liste montre « 1 commune passe tes critères » puis Grandeville (33) 31 (mairie Gauche, 100, 400, 37,9) ; repliée, « Vie locale » dit « 4 choix » ; les raisons de Terrebasse (sans étiquette, hors des mairies choisies) contiennent, dans cet ordre, sa raison de mairie (texte de R38 de mairies), puis « Restaurants 2 : sous ton minimum de 10 », et aucune raison de commerces (60 passe) ni d'âge (47,8 passe)",
+      "passes": false
+    },
+    {
+      "id": "AC-10",
+      "rule": "R68",
+      "given": "Fixture « 6 communes », variante « cas sûrs » (Terrebasse population 0), page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur ouvre la fiche de Terrebasse, puis coche « Limitée » pour « Commerces »",
+      "then": "la fiche contient « Commerces : pas de chiffre », « Restaurants : pas de chiffre », « Services de proximité : pas de chiffre », « Culture : pas de chiffre », « Soins : pas de chiffre », « Âge moyen : pas de chiffre » ; avec « Limitée » : Terrebasse est écartée avec la raison « Commerces : pas de chiffre, commune sans habitant » ; la liste montre « 4 communes passent tes critères »",
+      "passes": false
+    },
+    {
+      "id": "AC-11",
+      "rule": "R65",
+      "given": "extrait_equipements de la fixture : communes X (99101), Y (99104), W (99103, arrondissements 99301 et 99302), S (99106) et V (99105, population 0)",
+      "when": "on calcule les notes de commerces, de services et le nombre de restaurants",
+      "then": "X : commerces 90 (boulangerie 30 une seule fois pour 3 boulangeries, épicerie ou supérette 30 pour B201 et B202 ensemble, boucherie 15, primeur 10, poissonnerie 5 ; pas de boissons ni d'autres alimentaires), restaurants 2 (5610A seulement ; 5610B et 5610C ne comptent pas), services 85 (poste 20 pour un relais, coiffeur 20 une seule fois, banque 15, fleuriste 10, presse 10, pressing 5, optique 5) ; Y : commerces 60 (B205 surgelés et B104 hypermarché ne comptent pas), restaurants 2, services 40 (poste 20, coiffeur 20 ; la pharmacie D307 ne compte pas) ; W : commerces 60 (boulangerie et épicerie de ses deux arrondissements), restaurants 1, services 0 ; S : commerces 0, restaurants 0, services 0 ; la ligne 97101 est ignorée ; V : pas de chiffre pour les trois (population 0), malgré sa boulangerie et son restaurant",
+      "passes": false
+    },
+    {
+      "id": "AC-12",
+      "rule": "R66",
+      "given": "extrait_temps de la fixture (culture, presence, sortes_avec_temps)",
+      "when": "on calcule la note de culture",
+      "then": "X : 30 × 1 + 25 × 1 + 20 × 0,5 + 15 × 0,75 + 5 × 0,25 + 5 × 1 (patrimoine présent, sorte sans temps) = 82,5 → 83 ; Y : 30 × 0,25 + 25 × 1 + 20 × 0 + 15 × 0,25 + 5 × 0 + 5 × 0 (patrimoine absent) = 36,25 → 36 ; S : 30 + 25 + 15 + 7,5 + 0 (conservatoire sans temps pour elle) + 0 = 77,5 → 78 ; R (99107), sans aucun temps : pas de chiffre, malgré sa valeur de présence ; V (99105), population 0 : pas de chiffre, sans calcul",
+      "passes": false
+    },
+    {
+      "id": "AC-13",
+      "rule": "R66",
+      "given": "extrait_apl (généralistes, avec les mêmes valeurs reprises pour les dentistes, les infirmiers et les kinés) et extrait_temps.soins de la fixture (communes X, Y, Z, W, V, T, U, S)",
+      "when": "on calcule les rangs puis la note de soins",
+      "then": "rangs des généralistes (part de la population totale des communes d'APL strictement inférieure) : Y 0 ; T et U (absente du fichier, issue de T par mouvements_cog) 0,17 ; X et V 0,20 (égalité à 3,0 : ni l'une ni l'autre ne compte pour l'autre) ; W 4,57 (APL 5,5, moyenne de ses arrondissements pondérée par la population standardisée) ; Z 89,49 ; S : valeur vide → pas de chiffre, sa population hors des rangs ; note de X avec les mêmes rangs sur les quatre professions (0,20) : APL 50 × 0,002 = 0,1 ; temps : pharmacie 3 min → 15, laboratoire 12 → 3, ophtalmologue 20 → 4, gynécologue 20 → 4, cardiologue 35 → 3, dermatologue 50 → 1,2, pédiatre 20 → 2,4, radiologue 15 → 3, psychiatre 70 → 0,4, ORL 40 → 1,2, gastro-entérologue 80 → 0, pneumologue 50 → 0,4, soit 37,6 ; total 37,7 → 38 ; Y : APL 0 ; temps 12 + 1 + 2 + 2 + 3 + 0 + 1,2 + 2,4 + 0,4 + 0,8 + 0 + 0 = 24,8 → 25 ; V : APL 0,1, temps 15 + 5 + 5 + 5 + 5 + 2,4 + 3 + 3 + 1,6 + 1,6 + 0,6 + 0,8 = 48 → 48,1 → 48 ; une commune habitée absente du fichier sans mouvement du COG arrête le calcul avec son code ; une commune de population 0 n'est pas lue et n'a pas de chiffre",
+      "passes": false
+    },
+    {
+      "id": "AC-14",
+      "rule": "R67",
+      "given": "extrait_ages de la fixture",
+      "when": "on calcule l'âge moyen",
+      "then": "X 40,3 (les lignes AGE = _T et SEX = F ne comptent pas ; Y_GE100 compte 100) ; Y 42,5 ; W 40,0 d'après sa ligne COM, la ligne ARM 99301 étant ignorée ; une commune sans ligne COM, ou de population 0, n'a pas de chiffre",
+      "passes": false
+    },
+    {
+      "id": "AC-15",
+      "rule": "R69",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur ouvre la fiche de Portmer, puis celle de Rhinval",
+      "then": "la fiche de Portmer contient, après le bloc « Services en voiture » et dans l'ordre, « Vie locale », « Commerces : offre diversifiée (90) », « Restaurants : 12 », « Services de proximité : offre diversifiée (85) », « Culture : offre culturelle diversifiée (83) », « Soins : offre de soins satisfaisante (67) », « Âge moyen : 43,4 ans (France : 42,0) », puis la phrase des limites de H221 ; la fiche de Rhinval contient « Commerces : offre satisfaisante (65) », « Restaurants : 3 », « Soins : pas de chiffre », « Âge moyen : 39,6 ans (France : 42,0) »",
+      "passes": false
+    },
+    {
+      "id": "AC-16",
+      "rule": "R70",
+      "given": "Fixture « 6 communes »",
+      "when": "l'utilisateur ouvre successivement /?loyer=1200&vie=age:42,age:50,commerces:50,bars:3 puis /?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche puis /?loyer=1200&vie=soins:10",
+      "then": "la première adresse est réécrite /?loyer=1200&vie=age:42 (age:50 en double retiré, commerces:50 niveau inconnu retiré, bars nom inconnu retiré) et seule « 42 ans » est cochée ; la deuxième est réécrite /?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80 (`vie` entre `mairie` et `metier` ; V1X80 est le code des infirmiers de la fixture d'emploi) ; la troisième est réécrite /?loyer=1200 sans rien de coché",
+      "passes": false
+    },
+    {
+      "id": "AC-17",
+      "rule": "R70",
+      "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200, en bureau puis à 390 × 844",
+      "when": "l'utilisateur lit les mentions",
+      "then": "en bureau, en bas du panneau de réglages, et à 390 px en bas des onglets « Critères » et « Liste », les mentions contiennent « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) », « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) » et « Âge moyen : Insee, recensement de la population 2023 », à côté des mentions des tranches précédentes",
+      "passes": false
+    },
+    {
+      "id": "AC-18",
+      "rule": "R71",
+      "given": "Fixture « 6 communes », le fichier de la vie locale retardé de 3 s par le test, puis mis en erreur",
+      "when": "l'utilisateur ouvre /?loyer=1200, puis /?loyer=1200&vie=commerces:75",
+      "then": "sur /?loyer=1200, la carte et la liste (5 communes) s'affichent avant que le fichier réponde ; pendant ce temps les pastilles des six lignes sont inactives et la fiche de Portmer dit « Chargement de la vie locale… » ; une fois le fichier reçu, les pastilles s'activent et la fiche montre ses six lignes ; en erreur, la catégorie et le bloc de la fiche disent « Vie locale indisponible. » avec « Réessayer », qui recharge le fichier ; sur /?loyer=1200&vie=commerces:75, la liste n'apparaît qu'avec le fichier, directement filtrée (3 communes)",
+      "passes": false
+    },
+    {
+      "id": "AC-19",
+      "rule": "R64",
+      "given": "Fixture « 6 communes », 390 × 844, page ouverte sur /?loyer=1200",
+      "when": "l'utilisateur ouvre l'onglet « Critères », fait défiler jusqu'à « Vie locale », touche « Diversifiée » pour « Commerces » puis ouvre « Les 10 premières »",
+      "then": "dans l'onglet « Critères », les six lignes sont dans « Vie locale », après « Cadre de vie » et devant le groupe « Mairie élue en 2026 » ; le toucher coche « Diversifiée » ; l'adresse contient vie=commerces:75 ; « Les 10 premières » montre 3 communes, Portmer (17) 46 en tête",
+      "passes": false
+    },
+    {
+      "id": "AC-20",
+      "rule": "R65",
+      "given": "Les vraies données : la base des équipements 2025 et le recensement 2023 de H218 et H219, et le fichier de la vie locale servi par le site",
+      "when": "on lit le fichier servi",
+      "then": "il a une ligne pour chacune des 34 746 communes de la carte ; Auch : commerces 100, restaurants 42, services 100, âge 45,3 ; Le Havre : commerces 100, restaurants 255, services 100, âge 40,8 ; Les Sables-d'Olonne : commerces 100, restaurants 129, services 100, âge 53,3 ; Mende : commerces 100, restaurants 22, services 100, âge 42,2 ; Chamonix-Mont-Blanc : commerces 85, restaurants 104, services 100, âge 45,0 ; Saint-Véran : commerces 30, restaurants 9, services 20, âge 51,1 ; Bordeaux : commerces 100, restaurants 953, services 100, âge 37,8 ; communes d'âge moyen sous 38, 42 et 50 ans : 2 001, 10 776, 29 981 ; les 6 villages détruits de la Meuse (55039, 55050, 55139, 55189, 55239, 55307) : six « pas de chiffre » ; les 4 communes du Cantal de H220 (15031, 15035, 15047, 15171) ont une note de soins ; l'âge moyen des Français écrit dans le fichier est 42,0",
+      "passes": false
+    }
+  ]
+}
