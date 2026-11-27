@@ -241,3 +241,137 @@ sha256 du fichier écrit : `f62b381604d927b8b62b4b9c001c17680baa4acd4d43f34b4bba
 ## Suite après la tâche 0b (21:35)
 - `npm run test:unit` (21:34:49) : « Test Files  29 passed (29) » ; « Tests  475 passed (475) » (462 au départ, 13 nouveaux).
 - `npm run typecheck` : code de sortie 0, aucune erreur.
+
+# Tâche 0c — culture et soins, et le fichier final (2026-11-27, 21:48-22:18)
+
+## En bref
+- `public/data/vie-locale.json` est complet : six valeurs pour chacune des **34 746 communes**. Culture : 34 736 communes avec une note, 10 sans (les 6 villages sans habitant et 4 communes habitées). Soins : 34 733 avec une note, 13 sans (les 6 villages et 7 communes habitées).
+- `python3 -I scripts/data/vie_locale.py` (22:12:53 → 22:14:08, **75 s**, dernier lancement, après la dernière modification du script) : **78 contrôles « ok », 0 échec, code de sortie 0**. Sortie entière : [captures/T0c-sortie-vie-locale.txt](captures/T0c-sortie-vie-locale.txt).
+- **Aucune condition d'arrêt atteinte** : valeurs d'AC-20 identiques ; les 14 rangs « tous âges » à 0,04 au plus de mesures.md (limite 0,1) ; poids **206 715 octets en `brotli -q 3`** (limite 250 000) ; 4 communes habitées sans note de culture et 7 sans note de soins (limite 50 chacune).
+- Les quatre colonnes de la tâche 0b **n'ont pas changé d'une valeur** (0 différence sur 34 746 pour chacune, [captures/T0c-comparer-colonnes.txt](captures/T0c-comparer-colonnes.txt)).
+- **Un écart au plan, expliqué** : le plan attendait que la note de culture des 7 communes connues soit « au moins égale à leur note présence seule (un temps ne peut que l'augmenter) ». C'est faux pour **Bordeaux : 99, pour une présence seule de 100**. Son conservatoire est dans la commune, mais à 11 min pour la moitié des habitants : au-delà de 10 min, R66 ne lui laisse que 75 % de ses 5 points (−1,25 → 98,75 → 99). Les six autres communes sont au-dessus ou à égalité. Détail plus bas.
+- **À regarder à la démo** : la culture filtre peu. 99 % des communes ont au moins 30 (« Limitée » : 34 537 sur 34 746), 83 % au moins 60 (« Satisfaisante » : 28 787), 48 % au moins 75 (« Diversifiée » : 16 530) ; pour les commerces, c'est 41 %, 20 % et 13 %. En voiture, presque tout le monde a une bibliothèque et un cinéma à moins de 30 min.
+
+## Sources lues et lecture
+- Les huit fichiers sont ceux de la tâche 0a, à l'octet près (sha256 contrôlés en tête du script, arrêt sinon) : les deux zip de l'Insee, l'extrait `vie-locale-carreaux.csv.gz` (`7b99c61a…4d10c`), les quatre classeurs de la Drees, `v_mvt_commune_2025.csv` (`731fca6b…8c84`).
+- **Extrait des temps** : 2 342 797 lignes (attendu). Lignes avec un temps, par sorte : cinéma 2 342 507 ; bibliothèque 2 342 780 ; spectacle 2 342 064 ; exposition 2 342 653 ; conservatoire 2 342 064 ; patrimoine 2 342 109 ; pharmacie 2 342 725 ; laboratoire 2 342 064 ; ophtalmologue 2 342 351 ; gynécologue 2 342 064 ; cardiologue 2 342 506 ; dermatologue 2 342 064 ; pédiatre 2 342 064 ; radiologue 2 342 064 ; psychiatre 2 342 220 ; ORL 2 342 064 ; gastro-entérologue 2 342 064 ; pneumologue 2 342 064 : **les nombres de la tâche 0a**. Aucune sorte « sans temps » (contrôle avec arrêt) : **rien n'est compté par présence**, les deux notes sont entièrement en temps de voiture. La règle de D6 (présence) reste dans le code et n'est exercée que par les tests (fixture d'AC-12).
+- 34 736 communes de la carte ont au moins une ligne dans l'extrait ; sans aucune ligne : les 6 villages sans habitant, et Suzan (09304), Villefranche-le-Château (26375), Île-de-Sein (29083), Île-Molène (29084), les mêmes que pour les services. Toutes les communes de l'extrait sont sur la carte (contrôle).
+- **Le temps d'une commune** suit le code des services : `mediane`, `arrondi`, `plus_petit`, `fixe`, `code_carte` importés de `services.py`, rien d'autre ; `vie_locale.py` a sa propre lecture de l'extrait (une ligne = une part de population, parts par IRIS additionnées) et son propre `check`. `services.py` n'est pas touché.
+- **Classeurs de la Drees**, feuille « APL 2024 » (sonde : [captures/T0c-sonde-apl.py](captures/T0c-sonde-apl.py), sortie [captures/T0c-sonde-apl.txt](captures/T0c-sonde-apl.txt)) : 34 890 lignes chacun, 112 d'outre-mer écartées, **34 778 lignes de métropole = 34 733 communes de la carte + 45 arrondissements** ; aucune ligne de Paris, Lyon ou Marseille entière ; aucun code de métropole hors carte ; **aucune valeur vide, aucune valeur non numérique** dans les colonnes lues. Colonnes repérées par leur titre, espaces de bord retirées : « APL aux médecins généralistes de 65 ans ou moins » (contrôlé : c'est bien elle qui est lue), « APL aux chirurgiens-dentistes », « APL aux infirmières », « APL aux kinésithérapeutes », « Population standardisée 2022 pour … », « Population totale 2022 ». Le lecteur de `.xlsx` ne garde pas les numéros de ligne : l'en-tête est trouvé par la cellule « Code commune INSEE » (8e ligne lue chez les généralistes, 9e ailleurs), la ligne d'unités n'a pas de code.
+- **Communes de la carte absentes des quatre classeurs** : les 6 villages sans habitant (non lus, R66) et les 4 communes du Cantal de H220. Recalage (D11), contrôlé avec arrêt pour chaque profession : `{15031, 15035, 15047, 15171} → 15141`, par les mouvements de type 21 de `v_mvt_commune_2025.csv`, et elles seules. Population totale classée (métropole, quatre classeurs) : 65 846 255.
+
+## La fonction de rang, prouvée sur le vrai fichier (H217)
+Appliquée à la colonne « APL aux médecins généralistes » (tous âges), elle rend les 14 rangs de mesures.md ; contrôle avec arrêt à 0,1 près.
+
+| Commune | Rang calculé | mesures.md | APL |
+|---|---:|---:|---:|
+| Chamonix-Mont-Blanc (74056) | 97,21 | 97,2 | 6,27 |
+| Bordeaux (33063) | 96,79 | 96,8 | 6,25 |
+| La Rochelle (17300) | 94,56 | 94,6 | 5,80 |
+| Paris (75056) | 89,54 | 89,5 | 5,50 |
+| Marseille (13055) | 86,09 | 86,1 | 5,20 |
+| Nantes (44109) | 76,06 | 76,1 | 4,69 |
+| Lyon (69123) | 74,02 | 74,0 | 4,60 |
+| Toulouse (31555) | 69,86 | 69,9 | 4,41 |
+| Les Sables-d'Olonne (85194) | 66,01 | 66,0 | 4,21 |
+| Le Havre (76351) | 51,97 | 52,0 | 3,71 |
+| Auch (32013) | 48,50 | 48,5 | 3,57 |
+| Mende (48095) | 30,61 | 30,6 | 2,96 |
+| Tende (06163) | 14,49 | 14,5 | 2,35 |
+| Saint-Véran (05157) | 3,36 | 3,4 | 1,58 |
+
+Plus grand écart : 0,04. Chaque rang, arrondi à une décimale, est celui de mesures.md ; les 14 APL aussi.
+
+### Rangs servant à la note (information) : généralistes de 65 ans ou moins, dentistes, infirmiers, kinés
+| Commune | Généralistes ≤ 65 ans (APL) | Dentistes | Infirmiers | Kinés |
+|---|---:|---:|---:|---:|
+| Chamonix-Mont-Blanc | 96,6 (5,64) | 77,4 | 33,0 | 88,4 |
+| Bordeaux | 97,2 (5,72) | 88,7 | 84,4 | 90,0 |
+| La Rochelle | 94,6 (5,32) | 75,3 | 50,9 | 88,2 |
+| Paris | 85,3 (4,57) | 95,3 | 25,6 | 65,9 |
+| Marseille | 78,7 (4,32) | 91,7 | 98,0 | 96,0 |
+| Nantes | 81,6 (4,38) | 68,3 | 13,5 | 77,9 |
+| Lyon | 75,1 (4,16) | 84,7 | 64,5 | 85,1 |
+| Toulouse | 65,7 (3,72) | 85,7 | 74,4 | 88,5 |
+| Les Sables-d'Olonne | 74,4 (4,12) | 73,8 | 35,5 | 73,9 |
+| Le Havre | 45,2 (3,04) | 66,4 | 76,3 | 57,9 |
+| Auch | 29,6 (2,52) | 79,6 | 70,4 | 52,1 |
+| Mende | 35,7 (2,71) | 67,0 | 86,6 | 92,1 |
+| Tende | 24,5 (2,35) | 3,6 | 8,6 | 9,4 |
+| Saint-Véran | 6,9 (1,58) | 7,0 | 2,0 | 12,1 |
+
+À savoir pour la démo : chez les généralistes de 65 ans ou moins, Auch passe du rang 48,5 (tous âges) à 29,6 (une part de ses médecins a plus de 65 ans) ; Paris et Nantes ont un rang bas chez les infirmiers (25,6 et 13,5).
+
+## Les six valeurs des 7 communes connues (relues dans le fichier servi)
+Relues par `lireVieLocale`, la fonction de la page : [captures/T0c-relire-fichier-servi.txt](captures/T0c-relire-fichier-servi.txt) (script `T0c-relire-fichier-servi.mjs`, 22:09:46).
+
+| Commune | Commerces | Restaurants | Services | Culture | Soins (APL + temps) | Âge |
+|---|---:|---:|---:|---:|---:|---:|
+| Auch (32013) | 100 | 42 | 100 | 95 | 75 (25,01 + 49,80) | 45,3 |
+| Le Havre (76351) | 100 | 255 | 100 | 100 | 78 (28,47 + 50,00) | 40,8 |
+| Les Sables-d'Olonne (85194) | 100 | 129 | 100 | 83 | 83 (33,22 + 50,00) | 53,3 |
+| Mende (48095) | 100 | 22 | 100 | 95 | 77 (28,90 + 48,20) | 42,2 |
+| Chamonix-Mont-Blanc (74056) | 85 | 104 | 100 | 80 | 85 (39,62 + 45,40) | 45,0 |
+| Saint-Véran (05157) | 30 | 9 | 20 | 45 | 18 (3,22 + 15,00) | 51,1 |
+| Bordeaux (33063) | 100 | 953 | 100 | 99 | 96 (46,11 + 50,00) | 37,8 |
+
+Témoins (information) : Paris culture 100, soins 87 ; Lyon 100, 88 ; Marseille 100, 93 ; Toulouse 99, 87 ; Nantes 99, 82 ; Rennes 99, 87 ; La Rochelle 100, 91 ; Tende 45, 23.
+
+Un calcul refait à la main, Saint-Véran : APL 25 × 6,9 % + 10 × 7,0 % + 10 × 2,0 % + 5 × 12,1 % = 3,2 ; temps : pharmacie à 17 min (40 % de 15 = 6), ophtalmologue 55, gynécologue 56, cardiologue 57 (40 % de 5 = 2 chacun), radiologue 60 (1,2), psychiatre 50 (0,8), ORL 57 (0,8), gastro-entérologue 63 (0,2), laboratoire 56, dermatologue 89, pédiatre 90, pneumologue 139 (0) = 15,0 ; total 18,2 → 18.
+
+### AC-20
+Quatre colonnes des 7 communes : identiques (tableau ci-dessus). Les 6 villages détruits de la Meuse : six `null` chacun. **Les 4 communes du Cantal ont une note de soins** : Celles (15031) 59, Chalinargues (15035) 55, Chavagnac (15047) 51, Sainte-Anastasie (15171) 54 (la commune dont elles sont issues, 15141, Neussargues-Moissac sur la carte : 62 ; même rang d'APL pour les cinq, temps de voiture propres à chacune). Âge sous 38, 42, 50 ans : 1 946, 10 613, 29 922. `age_france` 420.
+
+## Culture des 7 communes connues, face à leur note « présence seule »
+| Commune | Culture (temps) | Présence seule, recalculée | mesures.md | Temps arrondis : cinéma, bibliothèque, spectacle, exposition, conservatoire, patrimoine |
+|---|---:|---:|---:|---|
+| Le Havre | 100 | 100 | 100 | 5, 2, 5, 4, 7, 8 |
+| **Bordeaux** | **99** | 100 | 100 | 4, 3, 4, 5, **11**, 6 |
+| Auch | 95 | 95 | 95 | 4, 4, 3, 4, 56, 4 |
+| Mende | 95 | 95 | 95 | 3, 4, 2, 3, 2, 73 |
+| Les Sables-d'Olonne | 83 | 75 | 75 | 7, 3, 31, 5, 5, 28 |
+| Chamonix-Mont-Blanc | 80 | 70 | 70 | 4, 3, 29, 5, 57, 57 |
+| Saint-Véran | 45 | 25 | 25 | 34, 1, 95, 18, 57, 44 |
+
+- La présence seule recalculée par le script (base des équipements, comme en tâche 0b) est **celle de mesures.md pour les 7 communes** : contrôle avec arrêt.
+- **Bordeaux, 99 sous son plancher de 100** : au premier lancement (22:00:42), le contrôle du plan, écrit tel quel (`culture ≥ présence seule`), a arrêté le script sur Bordeaux. Explication, lue dans la sortie : le conservatoire est dans la commune, mais le temps que la moitié des habitants ne dépasse pas est de 11 min ; R66 applique le coefficient au temps (≤ 10 min 100 %, ≤ 20 min 75 %) : 5 × 75 % = 3,75 au lieu de 5. La phrase du plan « un temps ne peut que l'augmenter » suppose qu'un équipement de la commune est à moins de 10 min de la moitié de ses habitants. Le plan prévoyait le cas (« sinon écart expliqué ») et ne le range pas dans ses conditions d'arrêt : le contrôle est devenu « présence seule recalculée = mesures.md, et une note sous ce plancher est expliquée par une sorte présente à plus de 10 min, nommée ». Aucune valeur n'a été changée à la main, R66 est appliquée telle qu'écrite. Leçon : `docs/solutions/2026-11-27-note-en-temps-peut-etre-sous-la-presence-seule.md`.
+- Toulouse, Nantes et Rennes sont aussi à 99 : probablement le même effet, **non vérifié** sorte par sorte.
+
+## Comptes de culture et de soins, sur les valeurs servies
+| Colonne | Sans chiffre | À 0 | ≥ 30 | ≥ 60 | ≥ 75 | Déciles des communes | De … à … |
+|---|---:|---:|---:|---:|---:|---|---|
+| culture | 10 | 9 | 34 537 | 28 787 | 16 530 | 54 ; 61 ; 65 ; 70 ; 74 ; 78 ; 80 ; 84 ; 91 | 0 à 100 |
+| soins | 13 | 0 | 33 472 | 12 717 | 4 140 | 37 ; 42 ; 46 ; 50 ; 54 ; 58 ; 63 ; 68 ; 76 | 3 à 100 |
+
+- Moitiés de la note de soins (contrôle avec arrêt, 34 733 communes) : part d'APL de 0,00 à 49,94 sur 50 ; part de temps de 3,40 à 50,00 sur 50.
+- **Communes habitées sans note de culture (4)** : Suzan, Villefranche-le-Château, Île-de-Sein, Île-Molène (aucune ligne dans le fichier de l'Insee).
+- **Communes habitées sans note de soins (7)** : les quatre mêmes, plus Île-d'Aix (17004), Île-de-Batz (29082) et Hœdic (56085) : aucune des 12 sortes de soins n'y a de temps (vérifié dans l'extrait : Île-d'Aix n'a qu'un temps d'exposition, Île-de-Batz une bibliothèque et un patrimoine). D2 les laisse passer un filtre de soins ; la fiche dira « pas de chiffre ».
+- Culture à 0 (9 communes, toutes en Corse) : Pastricciola, Rezza, Centuri, Ersa, Matra, Morsiglia, Pino, Tomino, Zalana. Soins les plus bas : Manso 3, Saint-Dizier-en-Diois 4, Guagno 5, Pastricciola 5, Valdrôme 6.
+- Pour comparer : la présence seule de mesures.md donnait 2 443 communes à 30 ou plus en culture ; en temps de voiture, 34 537.
+
+## Poids du fichier final
+| Mesure | Octets | Tâche 0b (deux colonnes vides) |
+|---|---:|---:|
+| brut | 872 529 | 1 011 044 |
+| `gzip -9` | 242 844 | 177 516 |
+| `/opt/homebrew/bin/brotli -q 3` | **206 715** | 134 591 |
+
+Limite de H224 : 250 000 octets en `brotli -q 3` (contrôle avec arrêt dans le script ; mesuré aussi à la main, mêmes trois nombres). L'estimation de la relecture du plan était « environ 210 Ko ». Le fichier brut est plus petit qu'en tâche 0b : `null` s'écrit en quatre caractères, une note en deux. sha256 du fichier écrit : `b9c78f327f33b9b8f3286f05953713c8aa0813f326b1f18e32823b50af848924` (trois lancements, 22:05, 22:06 et 22:12 : même empreinte).
+
+## Les quatre colonnes de la tâche 0b n'ont pas changé (22:14)
+Script : [captures/T0c-comparer-colonnes.py](captures/T0c-comparer-colonnes.py) ; sortie : [captures/T0c-comparer-colonnes.txt](captures/T0c-comparer-colonnes.txt). Fichier du commit `946e526` contre le fichier d'aujourd'hui : `codes`, `commerces`, `restaurants`, `services`, `age` : 34 746 valeurs, **0 différence** chacune ; `age_france` 420 des deux côtés ; `culture` : 0 valeur avant, 34 736 après ; `soins` : 0 avant, 34 733 après. Les contrôles de la tâche 0b (comptes, AC-20) passent toujours dans la même sortie.
+
+## Fichiers qui ne devaient pas changer (22:14)
+`git diff --quiet public/data/services.json scripts/data/services.py scripts/data/services-extrait.sql` : code 0 (22:14) ; sha256 `d89f174c…73af`, `3f8069b0…e825`, `97094605…683c` (22:06), ceux des tâches 0a et 0b ; `data-raw/services-carreaux.csv.gz` : `5a901bf3…5923`.
+
+## Ce que cette mesure ne couvre pas
+- La **justesse** des notes sur le terrain (un cinéma fermé, un spécialiste qui ne prend plus de patients, un temps de voiture irréaliste) : tableau de crédibilité de la tâche 0d, jugé par Vincent.
+- Si les seuils 30 / 60 / 75 sont les bons pour la culture, qui filtre peu : question de produit, à la démo.
+- La règle « sorte sans temps comptée par présence » n'est exercée que par les tests : aucune sorte n'est dans ce cas sur les vraies données.
+- Une valeur vide dans un classeur de la Drees, une ligne de ville entière, un arrondissement sans valeur : prévus dans le code, exercés par les tests pour la valeur vide seulement ; aucun cas dans les vrais fichiers.
+- La page ne lit pas encore ce fichier (tâche 2) : rien n'a été regardé dans le navigateur.
+
+## Suite après la tâche 0c (22:14)
+- `npm run test:unit` (22:14:18, après la dernière modification du script) : « Test Files  29 passed (29) » ; « Tests  484 passed (484) » (475 au départ, 9 nouveaux, aucun retiré).
+- `npm run typecheck` : `tsc --noEmit -p .`, code de sortie 0, aucune erreur.
+- Tests rouges avant le code : « Tests  8 failed | 9 passed (17) » ([captures/T0c-tests-rouges-avant-le-code.txt](captures/T0c-tests-rouges-avant-le-code.txt)). Deux fautes volontaires (arrondi remplacé par une troncature ; égalités d'APL comptées l'une pour l'autre), remises ensuite : « Tests  4 failed | 14 passed (18) », dont AC-12 (82 au lieu de 83) et AC-13 ([captures/T0c-fautes-volontaires.txt](captures/T0c-fautes-volontaires.txt)).

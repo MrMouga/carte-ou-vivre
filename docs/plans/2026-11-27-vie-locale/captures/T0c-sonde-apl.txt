@@ -1,0 +1,43 @@
+apl-medecins-generalistes.xlsx : en-tête à la ligne lue n° 8 ; titres {'A': 'Code commune INSEE', 'B': 'Commune', 'C': 'APL aux médecins généralistes', 'D': 'APL aux médecins généralistes de 65 ans ou moins', 'E': 'APL aux médecins généralistes de 62 ans ou moins', 'F': 'APL aux médecins généralistes de 60 ans ou moins', 'G': 'Population standardisée 2022 pour la médecine générale', 'H': 'Population totale 2022'}
+  34890 lignes avec un code ; 1 sans code après l'en-tête
+  codes distincts : 34890 ; outre-mer (97) : 112
+  communes de la carte présentes : 34733 ; arrondissements présents : 45 sur 45 ; lignes de Paris, Lyon, Marseille entières : []
+  codes de métropole hors carte et hors arrondissements : 0 []
+  communes de la carte absentes (hors Paris, Lyon, Marseille) : 10 [('15031', 'Celles', 217), ('15035', 'Chalinargues', 304), ('15047', 'Chavagnac', 88), ('15171', 'Sainte-Anastasie', 122), ('55039', 'Beaumont-en-Verdunois', 0), ('55050', 'Bezonvaux', 0), ('55139', 'Cumières-le-Mort-Homme', 0), ('55189', 'Fleury-devant-Douaumont', 0), ('55239', 'Haumont-près-Samogneux', 0), ('55307', 'Louvemont-Côte-du-Poivre', 0)]
+  « APL aux médecins généralistes » (C) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 23.904 ; exemples écrits : ['3.5720000000000001', '7.3170000000000002', '1.585']
+  « APL aux médecins généralistes de 65 ans ou moins » (D) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 23.904 ; exemples écrits : ['2.5209999999999999', '6.0650000000000004', '1.585']
+  « APL aux médecins généralistes de 62 ans ou moins » (E) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 23.904 ; exemples écrits : ['2.2709999999999999', '5.5970000000000004', '1.585']
+  « APL aux médecins généralistes de 60 ans ou moins » (F) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 15.936 ; exemples écrits : ['2.0910000000000002', '5.3310000000000004', '1.585']
+  « Population standardisée 2022 pour la médecine générale » (G) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 1.9159999999999999, max 479250.45 ; exemples écrits : ['23754.991000000002', '15219.674999999999', '180.92400000000001']
+  « Population totale 2022 » (H) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 2, max 511684 ; exemples écrits : ['22825', '15475', '165']
+  communes de la carte de population 0 présentes dans le classeur : []
+apl-chirurgiens-dentistes.xlsx : en-tête à la ligne lue n° 9 ; titres {'A': 'Code commune INSEE', 'B': 'Commune', 'C': 'APL aux chirurgiens-dentistes', 'D': 'Population standardisée 2022 pour les chirurgiens-dentistes', 'E': 'Population totale 2022'}
+  34890 lignes avec un code ; 1 sans code après l'en-tête
+  codes distincts : 34890 ; outre-mer (97) : 112
+  communes de la carte présentes : 34733 ; arrondissements présents : 45 sur 45 ; lignes de Paris, Lyon, Marseille entières : []
+  codes de métropole hors carte et hors arrondissements : 0 []
+  communes de la carte absentes (hors Paris, Lyon, Marseille) : 10 [('15031', 'Celles', 217), ('15035', 'Chalinargues', 304), ('15047', 'Chavagnac', 88), ('15171', 'Sainte-Anastasie', 122), ('55039', 'Beaumont-en-Verdunois', 0), ('55050', 'Bezonvaux', 0), ('55139', 'Cumières-le-Mort-Homme', 0), ('55189', 'Fleury-devant-Douaumont', 0), ('55239', 'Haumont-près-Samogneux', 0), ('55307', 'Louvemont-Côte-du-Poivre', 0)]
+  « APL aux chirurgiens-dentistes » (C) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 202.81800000000001 ; exemples écrits : ['87.932000000000002', '153.845', '19.774999999999999']
+  « Population standardisée 2022 pour les chirurgiens-dentistes » (D) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 2.347, max 473625.94099999999 ; exemples écrits : ['23349.149000000001', '15979.962', '184.69']
+  « Population totale 2022 » (E) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 2, max 511684 ; exemples écrits : ['22825', '15475', '165']
+  communes de la carte de population 0 présentes dans le classeur : []
+apl-infirmiers.xlsx : en-tête à la ligne lue n° 9 ; titres {'A': 'Code commune INSEE', 'B': 'Commune', 'C': 'APL aux infirmières', 'D': 'Population standardisée 2022 pour les infirmières', 'E': 'Population totale 2022'}
+  34890 lignes avec un code ; 1 sans code après l'en-tête
+  codes distincts : 34890 ; outre-mer (97) : 112
+  communes de la carte présentes : 34733 ; arrondissements présents : 45 sur 45 ; lignes de Paris, Lyon, Marseille entières : []
+  codes de métropole hors carte et hors arrondissements : 0 []
+  communes de la carte absentes (hors Paris, Lyon, Marseille) : 10 [('15031', 'Celles', 217), ('15035', 'Chalinargues', 304), ('15047', 'Chavagnac', 88), ('15171', 'Sainte-Anastasie', 122), ('55039', 'Beaumont-en-Verdunois', 0), ('55050', 'Bezonvaux', 0), ('55139', 'Cumières-le-Mort-Homme', 0), ('55189', 'Fleury-devant-Douaumont', 0), ('55239', 'Haumont-près-Samogneux', 0), ('55307', 'Louvemont-Côte-du-Poivre', 0)]
+  « APL aux infirmières » (C) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 1599.259 ; exemples écrits : ['176.18899999999999', '125.672', '48.633000000000003']
+  « Population standardisée 2022 pour les infirmières » (D) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 1.131, max 413524.84 ; exemples écrits : ['31229.077000000001', '13874.852000000001', '260.863']
+  « Population totale 2022 » (E) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 2, max 511684 ; exemples écrits : ['22825', '15475', '165']
+  communes de la carte de population 0 présentes dans le classeur : []
+apl-kinesitherapeutes.xlsx : en-tête à la ligne lue n° 9 ; titres {'A': 'Code commune INSEE', 'B': 'Commune', 'C': 'APL aux kinésithérapeutes', 'D': 'Population standardisée 2022 pour les kinésithérapeutes', 'E': 'Population totale 2022'}
+  34890 lignes avec un code ; 1 sans code après l'en-tête
+  codes distincts : 34890 ; outre-mer (97) : 112
+  communes de la carte présentes : 34733 ; arrondissements présents : 45 sur 45 ; lignes de Paris, Lyon, Marseille entières : []
+  codes de métropole hors carte et hors arrondissements : 0 []
+  communes de la carte absentes (hors Paris, Lyon, Marseille) : 10 [('15031', 'Celles', 217), ('15035', 'Chalinargues', 304), ('15047', 'Chavagnac', 88), ('15171', 'Sainte-Anastasie', 122), ('55039', 'Beaumont-en-Verdunois', 0), ('55050', 'Bezonvaux', 0), ('55139', 'Cumières-le-Mort-Homme', 0), ('55189', 'Fleury-devant-Douaumont', 0), ('55239', 'Haumont-près-Samogneux', 0), ('55307', 'Louvemont-Côte-du-Poivre', 0)]
+  « APL aux kinésithérapeutes » (C) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 0, max 706.375 ; exemples écrits : ['112.59699999999999', '196.136', '55.536000000000001']
+  « Population standardisée 2022 pour les kinésithérapeutes » (D) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 1.8120000000000001, max 419525.18800000002 ; exemples écrits : ['26679.769', '15059.21', '220.23099999999999']
+  « Population totale 2022 » (E) : 34778 nombres, 0 vides, 0 non numériques [], 0 négatifs ; min 2, max 511684 ; exemples écrits : ['22825', '15475', '165']
+  communes de la carte de population 0 présentes dans le classeur : []

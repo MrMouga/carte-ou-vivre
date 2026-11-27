@@ -1,0 +1,156 @@
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ❯ scripts/data/vie_locale.test.ts (17 tests | 8 failed) 1321ms
+   ❯ scripts/data/vie_locale.py --extrait-temps (R66, culture) (3)
+     × AC-12 : culture de X 83 (82,5 ; patrimoine, sorte sans temps, compté par présence), de Y 36 (36,25), de S 78 (77,5 ; conservatoire sans temps pour elle) ; R sans aucun temps et V sans habitant : pas de chiffre 67ms
+     × R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte qui a une colonne de temps ne compte jamais par présence 111ms
+     × R66, R52 : le temps d'une commune est celui que la moitié de ses habitants ne dépasse pas, parts additionnées, arrondi une seule fois ; les arrondissements vont à leur ville 56ms
+   ❯ scripts/data/vie_locale.py --extrait-apl (R66, soins) (4)
+     × AC-13 : rangs des généralistes Y 0, T et U (issue de T) 0,17, X et V 0,20, W 4,57 par ses arrondissements, Z 89,49, S sans rang ; soins de X 38, de Y 25, de V 48 ; S sans chiffre ; habitée, absente et sans mouvement : arrêt avec son code ; population 0 : pas de chiffre 56ms
+     × D11 : une commune absente du fichier a la note que lui donne le rang de sa commune d'origine ; un mouvement d'un autre type n'est pas un recalage 51ms
+     × D7 : pas de note de soins si l'une des quatre APL manque ; la commune reste dans les rangs des trois autres professions 106ms
+     × R66 : la ligne d'une commune sans habitant n'est pas lue : elle ne compte dans aucun rang 54ms
+   ❯ public/data/vie-locale.json (AC-20, vraies données) (1)
+     × AC-20 : le fichier servi a une ligne pour chacune des 34 746 communes ; commerces, restaurants, services et âge d'Auch, du Havre, des Sables-d'Olonne, de Mende, de Chamonix-Mont-Blanc, de Saint-Véran et de Bordeaux ; 1 946, 10 613 et 29 922 communes sous 38, 42 et 50 ans ; les 6 villages détruits sans aucun chiffre ; une note de soins pour les 4 communes du Cantal ; Français 42,0 ans 50ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 8 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > AC-12 : culture de X 83 (82,5 ; patrimoine, sorte sans temps, compté par présence), de Y 36 (36,25), de S 78 (77,5 ; conservatoire sans temps pour elle) ; R sans aucun temps et V sans habitant : pas de chiffre
+AssertionError: expected { culture: null } to deeply equal { culture: 83 }
+
+- Expected
++ Received
+
+  {
+-   "culture": 83,
++   "culture": null,
+  }
+
+ ❯ scripts/data/vie_locale.test.ts:303:49
+    301|
+    302|     // X : 30 × 1 + 25 × 1 + 20 × 0,5 + 15 × 0,75 + 5 × 0,25 + 5 × 1 (…
+    303|     expect(valeurs(json, '99101', ['culture'])).toEqual({ culture: 83 …
+       |                                                 ^
+    304|     // Y : 30 × 0,25 + 25 × 1 + 20 × 0 + 15 × 0,25 + 5 × 0 + 5 × 0 (pa…
+    305|     expect(valeurs(json, '99104', ['culture'])).toEqual({ culture: 36 …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte qui a une colonne de temps ne compte jamais par présence
+AssertionError: expected { culture: null } to deeply equal { culture: 78 }
+
+- Expected
++ Received
+
+  {
+-   "culture": 78,
++   "culture": null,
+  }
+
+ ❯ scripts/data/vie_locale.test.ts:334:56
+    332|       temps: { sortes: [...SORTES_AVEC_TEMPS, 'patrimoine'], lignes },
+    333|     });
+    334|     expect(valeurs(avecColonne, '99101', ['culture'])).toEqual({ cultu…
+       |                                                        ^
+    335|     expect(valeurs(avecColonne, '99104', ['culture'])).toEqual({ cultu…
+    336|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66, R52 : le temps d'une commune est celui que la moitié de ses habitants ne dépasse pas, parts additionnées, arrondi une seule fois ; les arrondissements vont à leur ville
+AssertionError: expected { culture: null } to deeply equal { culture: 23 }
+
+- Expected
++ Received
+
+  {
+-   "culture": 23,
++   "culture": null,
+  }
+
+ ❯ scripts/data/vie_locale.test.ts:355:49
+    353|       },
+    354|     });
+    355|     expect(valeurs(json, '99101', ['culture'])).toEqual({ culture: 23 …
+       |                                                 ^
+    356|     expect(valeurs(json, '99104', ['culture'])).toEqual({ culture: 23 …
+    357|     expect(valeurs(json, '99106', ['culture'])).toEqual({ culture: 15 …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > AC-13 : rangs des généralistes Y 0, T et U (issue de T) 0,17, X et V 0,20, W 4,57 par ses arrondissements, Z 89,49, S sans rang ; soins de X 38, de Y 25, de V 48 ; S sans chiffre ; habitée, absente et sans mouvement : arrêt avec son code ; population 0 : pas de chiffre
+TypeError: Cannot read properties of undefined (reading '99104')
+ ❯ scripts/data/vie_locale.test.ts:388:12
+    386|     const r = rangs({ populations: POPULATIONS_SOINS, apl: QUATRE_APL,…
+    387|     const g = r.generalistes;
+    388|     expect(g['99104']).toBe(0);
+       |            ^
+    389|     // T, et U qui reprend son rang : seule Y (4 200 habitants) a une …
+    390|     expect(g['99108']).toBeCloseTo(0.17, 2);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D11 : une commune absente du fichier a la note que lui donne le rang de sa commune d'origine ; un mouvement d'un autre type n'est pas un recalage
+AssertionError: expected { soins: null } to deeply equal { soins: 15 }
+
+- Expected
++ Received
+
+  {
+-   "soins": 15,
++   "soins": null,
+  }
+
+ ❯ scripts/data/vie_locale.test.ts:431:47
+    429|     const tempsDeU: LigneTemps = { depcom: '99109', pop: 1, minutes: {…
+    430|     const json = soinsDe({ temps: { sortes: SORTES_AVEC_TEMPS, lignes:…
+    431|     expect(valeurs(json, '99109', ['soins'])).toEqual({ soins: 15 });
+       |                                               ^
+    432|     // T, sans aucun temps de soins : pas de chiffre.
+    433|     expect(valeurs(json, '99108', ['soins'])).toEqual({ soins: null });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D7 : pas de note de soins si l'une des quatre APL manque ; la commune reste dans les rangs des trois autres professions
+TypeError: Cannot read properties of undefined (reading '99101')
+ ❯ scripts/data/vie_locale.test.ts:442:14
+    440|     expect(valeurs(soinsDe({ apl }), '99101', ['soins'])).toEqual({ so…
+    441|     const r = rangs({ populations: POPULATIONS_SOINS, apl, mouvements:…
+    442|     expect(r.kines['99101']).toBeNull();
+       |              ^
+    443|     expect(r.dentistes['99101']).toBeCloseTo((5000 / TOTAL) * 100, 9);
+    444|     // V, à égalité avec X ailleurs, garde le même nombre d'habitants …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > R66 : la ligne d'une commune sans habitant n'est pas lue : elle ne compte dans aucun rang
+TypeError: Cannot read properties of undefined (reading '99105')
+ ❯ scripts/data/vie_locale.test.ts:451:14
+    449|     // Construit par le test : V (85 000 habitants chez la Drees) a un…
+    450|     const r = rangs({ populations: { ...POPULATIONS_SOINS, '99105': 0 …
+    451|     expect(r.generalistes['99105']).toBeNull();
+       |              ^
+    452|     expect(r.generalistes['99102']).toBeCloseTo(((113000 - 85000 + 210…
+    453|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/8]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > public/data/vie-locale.json (AC-20, vraies données) > AC-20 : le fichier servi a une ligne pour chacune des 34 746 communes ; commerces, restaurants, services et âge d'Auch, du Havre, des Sables-d'Olonne, de Mende, de Chamonix-Mont-Blanc, de Saint-Véran et de Bordeaux ; 1 946, 10 613 et 29 922 communes sous 38, 42 et 50 ans ; les 6 villages détruits sans aucun chiffre ; une note de soins pour les 4 communes du Cantal ; Français 42,0 ans
+AssertionError: 15031: expected null not to be null
+ ❯ scripts/data/vie_locale.test.ts:491:31
+    489|     for (const code of ['15031', '15035', '15047', '15171']) {
+    490|       const soins = de(code).soins;
+    491|       expect(soins, code).not.toBeNull();
+       |                               ^
+    492|       expect(soins, code).toBeGreaterThanOrEqual(0);
+    493|       expect(soins, code).toBeLessThanOrEqual(100);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/8]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  8 failed | 9 passed (17)
+   Start at  21:55:38
+   Duration  1.53s (tests 96%, transform 3%, import 1%)
+

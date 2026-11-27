@@ -1,0 +1,12 @@
+avant : public/data/vie-locale.json du commit 946e526 ; après : le fichier du dossier de travail
+clés avant : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+clés après : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+codes : 34746 valeurs avant, 34746 après, 0 différence(s)
+commerces : 34746 valeurs avant, 34746 après, 0 différence(s)
+restaurants : 34746 valeurs avant, 34746 après, 0 différence(s)
+services : 34746 valeurs avant, 34746 après, 0 différence(s)
+age : 34746 valeurs avant, 34746 après, 0 différence(s)
+age_france : 420 avant, 420 après, 0 différence(s)
+culture : 0 valeurs avant, 34736 après (10 sans chiffre)
+soins : 0 valeurs avant, 34733 après (13 sans chiffre)
+RÉSULTAT : codes, commerces, restaurants, services, âge et âge des Français identiques, valeur pour valeur

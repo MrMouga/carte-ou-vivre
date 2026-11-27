@@ -1,0 +1,8 @@
+# Ne pas écrire qu'une note en temps de trajet « ne peut qu'augmenter » la note par présence : vérifier le plancher sur une grande ville
+Étiquettes : data, spec, tests · Tranche : vie-locale · Source : tâche 0c, `docs/plans/2026-11-27-vie-locale/taches/T0c.md`, `mesure-tache-0.md` (tâche 0c)
+
+**Problème** — Le plan de vie-locale demandait un contrôle avec arrêt : la note de culture de 7 communes connues, calculée en temps de voiture, « au moins égale à leur note présence seule (un temps ne peut que l'augmenter) ». Bordeaux a 99 pour une présence seule de 100.
+**Symptômes** — Le script s'arrête sur « Bordeaux (33063) : culture 99 ; présence seule 100 ». Son conservatoire est dans la commune, mais à 11 min pour la moitié des habitants (temps médian, R52 de services) : au-delà de 10 min, la sorte ne garde que 75 % de ses 5 points (−1,25).
+**Ce qui n'a pas marché** — Le contrôle tel qu'écrit dans le plan (`note >= présence seule`) : il suppose qu'un équipement dans la commune est à moins de 10 min de la moitié de ses habitants, faux dans une commune étendue ou très peuplée.
+**Ce qui a marché** — Deux contrôles à la place : la présence seule recalculée par le script égale celle de la mesure de la spec (les 7 le sont) ; et une note sous ce plancher doit être expliquée par une sorte présente dans la commune à plus de 10 min, nommée dans la sortie. La règle du produit (R66) n'a pas changé.
+**Prévention** — Règle de jugement, pour /spec et /breakdown : une borne « le calcul B ne peut que dépasser le calcul A » se prouve sur la formule avant d'entrer dans un plan (ici le coefficient de temps s'applique aussi aux sortes présentes). En tâche 0, un plancher se teste d'abord sur la plus grande ville de la liste.

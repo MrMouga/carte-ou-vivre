@@ -1,0 +1,28 @@
+clés du fichier : codes, commerces, restaurants, services, culture, soins, age, age_france
+communes lues : 34746 ; communes de la carte : 34746 ; toutes présentes : true
+âge moyen des Français (age_france) : 420
+32013 Auch : {"commerces":100,"restaurants":42,"services":100,"culture":95,"soins":75,"age":453}
+76351 Le Havre : {"commerces":100,"restaurants":255,"services":100,"culture":100,"soins":78,"age":408}
+85194 Les Sables-d'Olonne : {"commerces":100,"restaurants":129,"services":100,"culture":83,"soins":83,"age":533}
+48095 Mende : {"commerces":100,"restaurants":22,"services":100,"culture":95,"soins":77,"age":422}
+74056 Chamonix-Mont-Blanc : {"commerces":85,"restaurants":104,"services":100,"culture":80,"soins":85,"age":450}
+05157 Saint-Véran : {"commerces":30,"restaurants":9,"services":20,"culture":45,"soins":18,"age":511}
+33063 Bordeaux : {"commerces":100,"restaurants":953,"services":100,"culture":99,"soins":96,"age":378}
+15031 Celles : {"commerces":0,"restaurants":0,"services":0,"culture":76,"soins":59,"age":469}
+15035 Chalinargues : {"commerces":5,"restaurants":1,"services":20,"culture":64,"soins":55,"age":505}
+15047 Chavagnac : {"commerces":0,"restaurants":0,"services":0,"culture":60,"soins":51,"age":543}
+15171 Sainte-Anastasie : {"commerces":0,"restaurants":0,"services":0,"culture":68,"soins":54,"age":501}
+15141 Neussargues-Moissac : {"commerces":80,"restaurants":2,"services":50,"culture":76,"soins":62,"age":563}
+55039 Beaumont-en-Verdunois : {"commerces":null,"restaurants":null,"services":null,"culture":null,"soins":null,"age":null}
+29083 Île-de-Sein : {"commerces":30,"restaurants":3,"services":35,"culture":null,"soins":null,"age":580}
+29082 Île-de-Batz : {"commerces":30,"restaurants":5,"services":20,"culture":30,"soins":null,"age":549}
+75056 Paris : {"commerces":100,"restaurants":12553,"services":100,"culture":100,"soins":87,"age":406}
+69123 Lyon : {"commerces":100,"restaurants":1854,"services":100,"culture":100,"soins":88,"age":375}
+13055 Marseille : {"commerces":100,"restaurants":1670,"services":100,"culture":100,"soins":93,"age":406}
+31555 Toulouse : {"commerces":100,"restaurants":992,"services":100,"culture":99,"soins":87,"age":362}
+44109 Nantes : {"commerces":100,"restaurants":553,"services":100,"culture":99,"soins":82,"age":369}
+35238 Rennes : {"commerces":100,"restaurants":407,"services":100,"culture":99,"soins":87,"age":363}
+17300 La Rochelle : {"commerces":100,"restaurants":225,"services":100,"culture":100,"soins":91,"age":434}
+06163 Tende : {"commerces":50,"restaurants":8,"services":80,"culture":45,"soins":23,"age":515}
+culture : 34736 communes avec une note, 10 sans ; à 0 : 9 ; au moins 30 : 34537 ; au moins 60 : 28787 ; au moins 75 : 16530 ; de 0 à 100
+soins : 34733 communes avec une note, 13 sans ; à 0 : 0 ; au moins 30 : 33472 ; au moins 60 : 12717 ; au moins 75 : 4140 ; de 3 à 100
