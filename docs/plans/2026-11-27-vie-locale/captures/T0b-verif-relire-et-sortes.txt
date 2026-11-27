@@ -1,0 +1,29 @@
+Fri Nov 27 21:42:16 CET 2026
+== lireVieLocale sur le fichier servi (script jetable du vérificateur)
+lireVieLocale : 34746 communes ; codes de la carte tous présents : true ; codes distincts dans le fichier : 34746 ; écarts valeur lue / tableau brut : 0 ; ageFrance 420
+32013 {"commerces":100,"restaurants":42,"services":100,"culture":null,"soins":null,"age":453}
+76351 {"commerces":100,"restaurants":255,"services":100,"culture":null,"soins":null,"age":408}
+85194 {"commerces":100,"restaurants":129,"services":100,"culture":null,"soins":null,"age":533}
+48095 {"commerces":100,"restaurants":22,"services":100,"culture":null,"soins":null,"age":422}
+74056 {"commerces":85,"restaurants":104,"services":100,"culture":null,"soins":null,"age":450}
+05157 {"commerces":30,"restaurants":9,"services":20,"culture":null,"soins":null,"age":511}
+33063 {"commerces":100,"restaurants":953,"services":100,"culture":null,"soins":null,"age":378}
+75056 {"commerces":100,"restaurants":12553,"services":100,"culture":null,"soins":null,"age":406}
+69123 {"commerces":100,"restaurants":1854,"services":100,"culture":null,"soins":null,"age":375}
+13055 {"commerces":100,"restaurants":1670,"services":100,"culture":null,"soins":null,"age":406}
+01002 {"commerces":0,"restaurants":0,"services":0,"culture":null,"soins":null,"age":411}
+26274 {"commerces":0,"restaurants":0,"services":0,"culture":null,"soins":null,"age":463}
+55039 {"commerces":null,"restaurants":null,"services":null,"culture":null,"soins":null,"age":null}
+code de sortie: 0
+== sortes, codes publiés (arrondissements un par un)
+B207 codes publiés : 12614 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B202 codes publiés : 7793 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B201 codes publiés : 2579 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B204 codes publiés : 6877 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B209 codes publiés : 3622 · dont arrondissements : 43 · villes 75056/69123/13055 présentes telles quelles : 0
+B208 codes publiés : 2824 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B210 codes publiés : 4089 · dont arrondissements : 45 · villes 75056/69123/13055 présentes telles quelles : 0
+B206 codes publiés : 1269 · dont arrondissements : 36 · villes 75056/69123/13055 présentes telles quelles : 0
+B201 ou B202, codes publiés : 8739
+code de sortie: 0
+Fri Nov 27 21:42:32 CET 2026

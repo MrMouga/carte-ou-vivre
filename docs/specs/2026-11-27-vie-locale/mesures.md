@@ -8,6 +8,8 @@
 - Recensement 2023, population par âge (H218).
 - Non mesurés (tâche 0) : temps de culture et de soins (lecture des 14 Go), APL des dentistes, infirmiers et kinés.
 
+**Corrigé le 2026-11-27 en /build (tâche 0b, vérifié par deux recalculs)** : les comptes « communes avec au moins un » **par sorte** de ce fichier (commerces ci-dessous, culture et soins plus bas) comptent les 45 arrondissements de Paris, Lyon et Marseille un par un, contrairement à ce que dit la ligne ci-dessus ; avec les arrondissements rattachés à leur ville, ils valent 33 à 42 de moins (boulangerie 12 572, épicerie 7 751, supérette 2 537, boucherie 6 835, boissons 3 582, primeur 2 782, autres 4 047, poissonnerie 1 236). Aucun critère ni contrôle ne les cite. Les comptes **par note** et **par seuil** et les valeurs des communes connues, eux, rattachent bien les arrondissements : ce sont eux que la tâche 0b a retrouvés à l'identique.
+
 ## Commerces alimentaires (D4), communes dont la note atteint le niveau, sur 34 746
 | Sorte | Communes avec au moins un |
 |---|---:|

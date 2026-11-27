@@ -1,0 +1,28 @@
+Fri Nov 27 21:43:32 CET 2026
+== miroir jetable hors du dépôt (/private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/miroir) : copie de vie_locale.py et de son test ; rien n'est modifié dans le dépôt
+== 1. copie non modifiée
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+== 2. deux fautes volontaires dans la copie : troncature au lieu de l'arrondi ; tous les A504 comptés
+173c173
+<         elif sorte == RESTAURANT and row[i_resto] == TRADITIONNEL:
+---
+>         elif sorte == RESTAURANT:
+241c241
+<     return (2 * exact.numerator + exact.denominator) // (2 * exact.denominator)
+---
+>     return exact.numerator // exact.denominator
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements ; S 0, 0, 0 ; 97101 ignorée ; V sans chiffre (population 0)
+AssertionError: expected { commerces: 90, restaurants: 4, …(1) } to deeply equal { commerces: 90, restaurants: 2, …(1) }
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas par son arrondissement ; sans ligne COM ou population 0 : pas de chiffre
+AssertionError: expected { age: 402 } to deeply equal { age: 403 }
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+AssertionError: expected { age: 400 } to deeply equal { age: 401 }
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant que leurs sources ne sont pas données
+AssertionError: expected { commerces: 90, restaurants: 4, …(4) } to deeply equal { commerces: 90, restaurants: 2, …(4) }
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans preuve, de réglage ou de commune inconnus arrête tout
+AssertionError: expected { commerces: 90, restaurants: 4, …(4) } to deeply equal { commerces: 90, restaurants: 2, …(4) }
+ Test Files  1 failed (1)
+      Tests  5 failed | 4 passed (9)
+Fri Nov 27 21:43:35 CET 2026

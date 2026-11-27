@@ -1,0 +1,68 @@
+Fri Nov 27 21:39:07 CET 2026
+BPE : lignes 2921770 · années {'2025': 2921770} · métropole 2829155 · hors carte {}
+RP : mesures {'POP': 3555516} · autres codes d'âge ignorés [] · communes avec lignes 34858
+age_france recalculé (communes habitées de la carte) : 420 · exact 42.03431120471596474240540686
+age_france, toutes les communes de la carte ayant des lignes : 420
+
+clés du fichier servi : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+codes == codes de communes.json, même ordre : True 34746
+ longueur commerces 34746
+ longueur restaurants 34746
+ longueur services 34746
+ longueur culture 34746
+ longueur soins 34746
+ longueur age 34746
+culture null partout : True · soins null partout : True
+age_france servi : 420 int
+
+(a) 12 communes : recalcul | servi
+ 32013 Auch (pop 22428) : (100, 42, 100, 453) | (100, 42, 100, 453) -> identique
+ 76351 Le Havre (pop 166687) : (100, 255, 100, 408) | (100, 255, 100, 408) -> identique
+ 85194 Les Sables-d'Olonne (pop 49603) : (100, 129, 100, 533) | (100, 129, 100, 533) -> identique
+ 48095 Mende (pop 12464) : (100, 22, 100, 422) | (100, 22, 100, 422) -> identique
+ 74056 Chamonix-Mont-Blanc (pop 8705) : (85, 104, 100, 450) | (85, 104, 100, 450) -> identique
+ 05157 Saint-Véran (pop 160) : (30, 9, 20, 511) | (30, 9, 20, 511) -> identique
+ 33063 Bordeaux (pop 267991) : (100, 953, 100, 378) | (100, 953, 100, 378) -> identique
+ 75056 Paris (pop 2103778) : (100, 12553, 100, 406) | (100, 12553, 100, 406) -> identique
+ 69123 Lyon (pop 519127) : (100, 1854, 100, 375) | (100, 1854, 100, 375) -> identique
+ 13055 Marseille (pop 886040) : (100, 1670, 100, 406) | (100, 1670, 100, 406) -> identique
+ 01002 L'Abergement-de-Varey (pop 270) : (0, 0, 0, 411) | (0, 0, 0, 411) -> identique
+ 26274 Rochefourchat (pop 2) : (0, 0, 0, 463) | (0, 0, 0, 463) -> identique
+ écarts sur les 12 : 0
+
+toutes les communes : écarts recalcul / servi
+ nombre : 0
+
+(b) comptes sur le fichier servi | sur mon recalcul
+ commerces : servi {'null': 6, '0': 18526, '>=30': 14419, '>=60': 7041, '>=75': 4490} | recalcul {'null': 6, '0': 18526, '>=30': 14419, '>=60': 7041, '>=75': 4490}
+ services : servi {'null': 6, '0': 14882, '>=30': 11895, '>=60': 4687, '>=75': 3107} | recalcul {'null': 6, '0': 14882, '>=30': 11895, '>=60': 4687, '>=75': 3107}
+ restaurants : servi {'null': 6, '0': 20674, '>=1': 14066, '>=3': 5062, '>=10': 1598} | recalcul {'null': 6, '0': 20674, '>=1': 14066, '>=3': 5062, '>=10': 1598}
+ âge servi : null 6 · <380 1946 · <420 10613 · <500 29922
+ âge recalcul : null 6 · <380 1946 · <420 10613 · <500 29922
+
+(c) 6 villages sans habitant
+ 55039 Beaumont-en-Verdunois pop 0 : [None, None, None, None, None, None]
+ 55050 Bezonvaux pop 0 : [None, None, None, None, None, None]
+ 55139 Cumières-le-Mort-Homme pop 0 : [None, None, None, None, None, None]
+ 55189 Fleury-devant-Douaumont pop 0 : [None, None, None, None, None, None]
+ 55239 Haumont-près-Samogneux pop 0 : [None, None, None, None, None, None]
+ 55307 Louvemont-Côte-du-Poivre pop 0 : [None, None, None, None, None, None]
+ communes de population 0 dans communes.json : ['55039', '55050', '55139', '55189', '55239', '55307']
+ communes avec au moins un null (4 colonnes) dans le fichier servi : ['55039', '55050', '55139', '55189', '55239', '55307']
+ types des valeurs : {'int', 'NoneType'}
+
+communes avec au moins un, par sorte (arrondissements réunis)
+ B207 : 12572
+ B201/B202 : 8697
+ B201 : 2537
+ B202 : 7751
+ B204 : 6835
+ B209 : 3582
+ B208 : 2782
+ B210 : 4047
+ B206 : 1236
+
+plus grand écart Σ âges vs ligne _T : 0.00029 · communes de la carte sans ligne RP : []
+python3 -I "$S/verif_t0b.py" "$PWD" 01002 26274  37.07s user 0.32s system 99% cpu 37.469 total
+code de sortie: 0
+Fri Nov 27 21:39:45 CET 2026

@@ -1,0 +1,7 @@
+Fri Nov 27 21:38:15 CET 2026
+
+> carte-ou-vivre@0.0.0 typecheck
+> tsc --noEmit -p .
+
+code de sortie: 0
+Fri Nov 27 21:38:16 CET 2026

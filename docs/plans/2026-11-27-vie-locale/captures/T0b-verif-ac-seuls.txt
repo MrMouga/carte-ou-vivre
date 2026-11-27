@@ -1,0 +1,63 @@
+Fri Nov 27 21:40:19 CET 2026
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements ; S 0, 0, 0 ; 97101 ignorée ; V sans chiffre (population 0) 68ms
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas par son arrondissement ; sans ligne COM ou population 0 : pas de chiffre
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans ; Saint-Véran 30, 9, 20, 51,1 ans ; les 6 villages sans habitant sans chiffre ; Français 42,0 ans
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant que leurs sources ne sont pas données
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans preuve, de réglage ou de commune inconnus arrête tout
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  21:40:20
+   Duration  266ms (tests 62%, transform 26%, import 9%, worker 3%)
+
+code de sortie: 0
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements ; S 0, 0, 0 ; 97101 ignorée ; V sans chiffre (population 0)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas par son arrondissement ; sans ligne COM ou population 0 : pas de chiffre 58ms
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans ; Saint-Véran 30, 9, 20, 51,1 ans ; les 6 villages sans habitant sans chiffre ; Français 42,0 ans
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant que leurs sources ne sont pas données
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans preuve, de réglage ou de commune inconnus arrête tout
+
+ Test Files  1 passed (1)
+      Tests  1 passed | 8 skipped (9)
+   Start at  21:40:20
+   Duration  242ms (tests 58%, transform 29%, import 10%, worker 3%)
+
+code de sortie: 0
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ✓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > aller-retour sur la fixture « 6 communes » : six valeurs par commune, l'âge écrit en dixièmes entiers (43,4 → 434, 37,9 → 379), 42,0 pour la France → 420 3ms
+ ✓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > variante « cas sûrs » (Terrebasse population 0) et commune sans vie locale dans le jeu : six « pas de chiffre » 0ms
+ ✓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > écriture : l'âge moyen des Français se donne en années (41,96 → 420) ; une note non entière est refusée 1ms
+ ✓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > lecture : une clé absente, un tableau de la mauvaise longueur, un âge à virgule ou un âge de la France absent sont des erreurs 1ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements ; S 0, 0, 0 ; 97101 ignorée ; V sans chiffre (population 0) 56ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes 52ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant 52ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas par son arrondissement ; sans ligne COM ou population 0 : pas de chiffre 52ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1) 52ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies 52ms
+ ✓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans ; Saint-Véran 30, 9, 20, 51,1 ans ; les 6 villages sans habitant sans chiffre ; Français 42,0 ans 55ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant que leurs sources ne sont pas données 53ms
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans preuve, de réglage ou de commune inconnus arrête tout 308ms
+
+ Test Files  2 passed (2)
+      Tests  13 passed (13)
+   Start at  21:40:21
+   Duration  926ms (tests 89%, transform 8%, import 2%, worker 1%)
+
+code de sortie: 0
+Fri Nov 27 21:40:22 CET 2026

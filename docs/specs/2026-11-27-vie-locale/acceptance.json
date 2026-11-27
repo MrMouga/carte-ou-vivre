@@ -169,7 +169,7 @@
       "given": "extrait_equipements de la fixture : communes X (99101), Y (99104), W (99103, arrondissements 99301 et 99302), S (99106) et V (99105, population 0)",
       "when": "on calcule les notes de commerces, de services et le nombre de restaurants",
       "then": "X : commerces 90 (boulangerie 30 une seule fois pour 3 boulangeries, épicerie ou supérette 30 pour B201 et B202 ensemble, boucherie 15, primeur 10, poissonnerie 5 ; pas de boissons ni d'autres alimentaires), restaurants 2 (5610A seulement ; 5610B et 5610C ne comptent pas), services 85 (poste 20 pour un relais, coiffeur 20 une seule fois, banque 15, fleuriste 10, presse 10, pressing 5, optique 5) ; Y : commerces 60 (B205 surgelés et B104 hypermarché ne comptent pas), restaurants 2, services 40 (poste 20, coiffeur 20 ; la pharmacie D307 ne compte pas) ; W : commerces 60 (boulangerie et épicerie de ses deux arrondissements), restaurants 1, services 0 ; S : commerces 0, restaurants 0, services 0 ; la ligne 97101 est ignorée ; V : pas de chiffre pour les trois (population 0), malgré sa boulangerie et son restaurant",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-12",
@@ -193,7 +193,7 @@
       "given": "extrait_ages de la fixture",
       "when": "on calcule l'âge moyen",
       "then": "X 40,3 (les lignes AGE = _T et SEX = F ne comptent pas ; Y_GE100 compte 100) ; Y 42,5 ; W 40,0 d'après sa ligne COM, la ligne ARM 99301 étant ignorée ; une commune sans ligne COM, ou de population 0, n'a pas de chiffre",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-15",
