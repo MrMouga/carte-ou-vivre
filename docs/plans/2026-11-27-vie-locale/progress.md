@@ -11,6 +11,9 @@ Tâche 0c : faite — commits bf960df..b3b8ae6 — preuve : captures/T0c-verif-c
   Vérificateur neuf : confirme, 0 échec ; son propre script retrouve la culture et les soins des 34 746 communes sans aucun écart ; les 14 rangs tous âges de mesures.md retrouvés à 0,043 près ; les quatre colonnes de la tâche 0b inchangées.
   Vérif orchestrateur (22:30) : `npm run test:unit` 484 / 484 (29 fichiers) ; typecheck vert ; fichier servi relu (Auch 100 / 42 / 100 / 95 / 75 / 453 ; Bordeaux culture 99, soins 96 ; Saint-Véran culture 45, soins 18 ; Celles, recalée, soins 59 ; villages sans habitant à `null`) ; 206 715 octets en `brotli -q 3` (limite 250 000) ; 4 communes habitées sans culture, 7 sans soins (limite 50) ; fichiers des services et spec non touchés. AC-12, AC-13 et AC-20 passent.
   Heures corrigées : la vérification de 0a a eu lieu à 21:23, celle de 0b à 21:47 (et non 21:35 et 22:05).
+Tâche 0d : interrompue une fois — premier constructeur coupé par la limite d'usage à 23:30, après 66 min et 376 k jetons, sans tableau ni rapport ; ses mesures sont gardées, non commitées, dans captures/T0d-* (détail par sorte, trajets IGN, âges Insee, professions, listes des 10 premières, relevés OpenStreetMap, entreprises, coiffeurs) et une leçon dans docs/solutions/ ; relance d'un constructeur à 23:45, qui repart de ces fichiers.
+Tâche 0d : **arrêt, question à Vincent (23:55)** — commits 7c5e720..d0d931e — tableau écrit et commité : credibilite-vie-locale.md — rapport : taches/T0d.md (statut « question ») — second constructeur : 11 min, 234 k jetons — pas encore vérifiée par un vérificateur neuf.
+  Condition d'arrêt du plan atteinte, comptée à la lettre : 2 des 7 communes connues sont de l'autre côté d'une pastille d'après une autre source (Mende, soins 77 contre 74 par les temps de l'IGN ; Saint-Véran, 9 restaurants contre 11 dans OpenStreetMap, 8 dans l'Annuaire des entreprises, 4 sur le site du village). Aucune des deux n'est prouvée fausse ; 40 valeurs sur 42 concordent. Reprise : après la réponse de Vincent, vérifier la tâche 0d (liens, comptes, listes), puis tâche 1.
 
 ## Décisions prises à la place de Vincent
 - (0c, constructeur) Le contrôle du plan « culture au moins égale à la présence seule » est remplacé par « présence seule recalculée = mesures.md, et note plus basse expliquée » : Bordeaux a 99 pour une présence seule de 100, parce que la moitié de ses habitants est à 11 min de son conservatoire (75 % des 5 points, R66). Conforme à la règle. Coût si c'est faux : si un équipement de la commune doit toujours compter tous ses points, c'est R66 qu'il faut changer ; Bordeaux, Toulouse, Nantes et Rennes passeraient de 99 à 100, sans changer de pastille.
@@ -29,6 +32,11 @@ Tâche 0c : faite — commits bf960df..b3b8ae6 — preuve : captures/T0c-verif-c
 
 ## Retours à traiter à la démo
 - **La culture filtre peu** (mesure de la tâche 0c, 34 736 communes notées) : 99 % des communes ont 30 ou plus (« Limitée » ne retire que 199 communes), 83 % ont 60 ou plus, 48 % ont 75 ou plus. Cause : un cinéma ou une salle à moins de 45 min donne déjà des points (D6). Les soins filtrent mieux : 96 % à 30 ou plus, 37 % à 60 ou plus, 12 % à 75 ou plus. À juger par Vincent : garder, ou resserrer les paliers de temps ou les niveaux (changement de D6, donc de la spec).
+
+- **Culture à 100 dans 23 villages de moins de 500 habitants** (tableau de crédibilité, tâche 0d) : des villages collés à une ville (Comberjon et Coulevon près de Vesoul, Krautwiller près de Brumath) ; conforme à D6 (la note mesure le temps de trajet), confirmé par les temps de l'IGN. À juger : « Culture : 100 » dans un village sans commerce.
+- **Un coiffeur sans salon donne 20 points de services** (entreprise individuelle sans enseigne, comme à Prats-de-Sournia) : conforme à R65 ; à juger.
+- **Deux cas douteux dans les petites communes** : Curel (04067, boulangerie introuvable), Partinello (coiffeur introuvable, Corse) ; trois lignes de retrait proposées par le constructeur (commerces de Curel, du Mont-Saint-Michel 50353, de Champniers 16078), aucune écrite.
+- **Soins non confrontés à l'annuaire santé de l'Assurance maladie** (page illisible sans navigateur) : la moitié « APL » de la note de soins n'est recoupée par aucune source qui mesure la même chose.
 
 ## Preuves
 
