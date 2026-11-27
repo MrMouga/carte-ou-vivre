@@ -1,0 +1,158 @@
+## 1. Les 7 communes connues (valeurs servies, lues par lireVieLocale)
+Auch (32, 32013) · 22428 hab. · ville-et-peripherie · commerces 100 · restaurants 42 · services 100 · culture 95 · soins 75 · âge 45,3
+Le Havre (76, 76351) · 166687 hab. · ville-dense · commerces 100 · restaurants 255 · services 100 · culture 100 · soins 78 · âge 40,8
+Les Sables-d'Olonne (85, 85194) · 49603 hab. · ville-et-peripherie · commerces 100 · restaurants 129 · services 100 · culture 83 · soins 83 · âge 53,3
+Mende (48, 48095) · 12464 hab. · ville-et-peripherie · commerces 100 · restaurants 22 · services 100 · culture 95 · soins 77 · âge 42,2
+Chamonix-Mont-Blanc (74, 74056) · 8705 hab. · ville-et-peripherie · commerces 85 · restaurants 104 · services 100 · culture 80 · soins 85 · âge 45,0
+Saint-Véran (05, 05157) · 160 hab. · bourg-et-village · commerces 30 · restaurants 9 · services 20 · culture 45 · soins 18 · âge 51,1
+Bordeaux (33, 33063) · 267991 hab. · ville-dense · commerces 100 · restaurants 953 · services 100 · culture 99 · soins 96 · âge 37,8
+
+## 2. Extrêmes : commerces « Diversifiée » (75), services « Diversifiée » (75), restaurants « 10 », soins « Bonne » (75)
+communes qui passent les quatre lignes : 665 sur 34746 (dont 0 passent sans chiffre sur une ligne : aucune)
+  seule, la ligne commerces >= 75 garde 4490 communes
+  seule, la ligne services >= 75 garde 3107 communes
+  seule, la ligne restaurants >= 10 garde 1598 communes
+  seule, la ligne soins >= 75 garde 4147 communes
+
+### 2a. Au prix de départ (/?loyer=1200, 52 m², louer un appartement) : les 10 premières de la liste
+classement de départ : 34674 communes classées ; avec les quatre lignes : 642
+1. Mably (42, 42127) · score 64 · 434 € · 7233 hab. · ville-et-peripherie · commerces 95 · restaurants 10 · services 80 · culture 91 · soins 77 · âge 48,0 · rang sans les quatre lignes : 5777
+2. Espalion (12, 12096) · score 62 · 457 € · 4605 hab. · bourg-et-village · commerces 90 · restaurants 11 · services 95 · culture 76 · soins 81 · âge 49,7 · rang sans les quatre lignes : 8751
+3. Revel (31, 31451) · score 61 · 466 € · 9762 hab. · ville-et-peripherie · commerces 100 · restaurants 21 · services 100 · culture 85 · soins 78 · âge 48,7 · rang sans les quatre lignes : 10053
+4. Saint-Dié-des-Vosges (88, 88413) · score 60 · 475 € · 19251 hab. · ville-et-peripherie · commerces 90 · restaurants 30 · services 90 · culture 94 · soins 81 · âge 44,9 · rang sans les quatre lignes : 11347
+5. Saint-Junien (87, 87154) · score 60 · 475 € · 11415 hab. · ville-et-peripherie · commerces 90 · restaurants 15 · services 100 · culture 84 · soins 78 · âge 47,0 · rang sans les quatre lignes : 11351
+6. Champniers (16, 16078) · score 60 · 478 € · 5281 hab. · bourg-et-village · commerces 85 · restaurants 11 · services 100 · culture 84 · soins 75 · âge 45,3 · rang sans les quatre lignes : 11623
+7. Foix (09, 09122) · score 60 · 478 € · 9934 hab. · ville-et-peripherie · commerces 100 · restaurants 29 · services 100 · culture 96 · soins 85 · âge 45,4 · rang sans les quatre lignes : 11646
+8. Le Puy-en-Velay (43, 43157) · score 60 · 482 € · 18540 hab. · ville-et-peripherie · commerces 100 · restaurants 65 · services 100 · culture 100 · soins 91 · âge 44,4 · rang sans les quatre lignes : 12279
+9. Verdun (55, 55545) · score 60 · 482 € · 16890 hab. · ville-et-peripherie · commerces 100 · restaurants 34 · services 100 · culture 70 · soins 82 · âge 44,4 · rang sans les quatre lignes : 12362
+10. Farébersviller (57, 57207) · score 59 · 488 € · 5224 hab. · ville-et-peripherie · commerces 85 · restaurants 10 · services 85 · culture 88 · soins 83 · âge 40,1 · rang sans les quatre lignes : 12975
+
+### 2b. Loyer « Sans limite » : la page n'a pas de classement
+evaluer, loyer null : actif false, classement 0 ; communes qui restent (les quatre lignes) : 665
+les 10 moins peuplées de celles qui restent (à égalité, ordre du code) :
+1. Cargèse (2A, 2A065) · 1150 hab. · bourg-et-village · commerces 80 · restaurants 15 · services 85 · culture 63 · soins 83 · âge 48,9
+2. Besse-et-Saint-Anastaise (63, 63038) · 1442 hab. · bourg-et-village · commerces 85 · restaurants 21 · services 90 · culture 50 · soins 81 · âge 49,2
+3. Saint-Jean-Pied-de-Port (64, 64485) · 1479 hab. · bourg-et-village · commerces 85 · restaurants 18 · services 85 · culture 60 · soins 81 · âge 51,1
+4. Saint-Émilion (33, 33394) · 1608 hab. · bourg-et-village · commerces 80 · restaurants 27 · services 75 · culture 95 · soins 84 · âge 46,1
+5. Vieux-Boucau-les-Bains (40, 40328) · 1685 hab. · bourg-et-village · commerces 85 · restaurants 29 · services 80 · culture 75 · soins 85 · âge 52,2
+6. Saint-Florent (2B, 2B298) · 1694 hab. · bourg-et-village · commerces 100 · restaurants 24 · services 90 · culture 76 · soins 88 · âge 49,3
+7. Font-Romeu-Odeillo-Via (66, 66124) · 1762 hab. · bourg-et-village · commerces 80 · restaurants 22 · services 80 · culture 66 · soins 78 · âge 42,9
+8. Joyeuse (07, 07110) · 1811 hab. · bourg-et-village · commerces 85 · restaurants 11 · services 95 · culture 89 · soins 75 · âge 50,6
+9. Aléria (2B, 2B009) · 2267 hab. · bourg-et-village · commerces 100 · restaurants 12 · services 85 · culture 55 · soins 81 · âge 44,2
+10. Remoulins (30, 30212) · 2278 hab. · bourg-et-village · commerces 80 · restaurants 14 · services 85 · culture 79 · soins 77 · âge 42,3
+par taille, celles qui restent : 0-500 hab. : 0 ; 500-1000 hab. : 0 ; 1000-2000 hab. : 8 ; 2000-5000 hab. : 61 ; 5000-20000 hab. : 353 ; 20000-… hab. : 243
+
+## 3. Communes de moins de 500 habitants : les 1 % de valeurs les plus hautes par réglage (âge : les plus jeunes)
+communes de 1 à 499 habitants : 18246
+
+### commerces — 18246 communes avec un chiffre ; 1 % = 182 communes ; de 90 à 60 (280 communes à cette valeur ou plus)
+valeurs du lot : 90 × 1 ; 85 × 5 ; 80 × 22 ; 75 × 39 ; 70 × 6 ; 65 × 31 ; 60 × 78
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Monpazier (24, 24280) · 441 hab. · bourg-et-village · commerces 90 · restaurants 6 · services 55 · culture 53 · soins 42 · âge 55,7
+  Canari (2B, 2B058) · 305 hab. · bourg-et-village · commerces 85 · restaurants 2 · services 20 · culture 14 · soins 21 · âge 57,1
+  Salers (15, 15219) · 310 hab. · bourg-et-village · commerces 85 · restaurants 5 · services 30 · culture 54 · soins 56 · âge 57,8
+les 3 moins peuplées du lot :
+  Curel (04, 04067) · 65 hab. · campagne-isolee · commerces 60 · restaurants 0 · services 0 · culture 36 · soins 19 · âge 49,9
+  Hœdic (56, 56085) · 104 hab. · bourg-et-village · commerces 60 · restaurants 3 · services 20 · culture 25 · soins null · âge 48,8
+  Béhagnies (62, 62103) · 114 hab. · bourg-et-village · commerces 60 · restaurants 0 · services 0 · culture 64 · soins 62 · âge 44,1
+
+### restaurants — 18246 communes avec un chiffre ; 1 % = 182 communes ; de 26 à 3 (271 communes à cette valeur ou plus)
+valeurs du lot : 26 × 1 ; 23 × 1 ; 19 × 1 ; 17 × 2 ; 16 × 1 ; 14 × 1 ; 13 × 2 ; 12 × 4 ; 11 × 5 ; 10 × 4 ; 9 × 8 ; 8 × 10 ; …
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Ota (2A, 2A198) · 470 hab. · bourg-et-village · commerces 75 · restaurants 26 · services 30 · culture 45 · soins 36 · âge 48,2
+  Uvernet-Fours (04, 04226) · 499 hab. · bourg-et-village · commerces 80 · restaurants 23 · services 30 · culture 60 · soins 73 · âge 47,9
+  Chamrousse (38, 38567) · 453 hab. · bourg-et-village · commerces 80 · restaurants 19 · services 30 · culture 70 · soins 61 · âge 39,9
+les 3 moins peuplées du lot :
+  Le Mont-Saint-Michel (50, 50353) · 23 hab. · campagne-isolee · commerces 30 · restaurants 9 · services 20 · culture 48 · soins 34 · âge 45,0
+  Germ (65, 65199) · 33 hab. · campagne-isolee · commerces 35 · restaurants 10 · services 30 · culture 49 · soins 49 · âge 47,0
+  Gouaux-de-Larboust (31, 31221) · 40 hab. · campagne-isolee · commerces 30 · restaurants 3 · services 0 · culture 46 · soins 30 · âge 53,8
+
+### services — 18246 communes avec un chiffre ; 1 % = 182 communes ; de 75 à 40 (625 communes à cette valeur ou plus)
+valeurs du lot : 75 × 1 ; 70 × 1 ; 65 × 4 ; 60 × 4 ; 55 × 15 ; 50 × 53 ; 45 × 20 ; 40 × 84
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Le Montet (03, 03183) · 472 hab. · bourg-et-village · commerces 75 · restaurants 1 · services 75 · culture 60 · soins 56 · âge 55,4
+  Brides-les-Bains (73, 73057) · 442 hab. · bourg-et-village · commerces 65 · restaurants 7 · services 70 · culture 83 · soins 87 · âge 46,3
+  Buzancy (08, 08089) · 380 hab. · bourg-et-village · commerces 60 · restaurants 0 · services 65 · culture 56 · soins 50 · âge 43,0
+les 3 moins peuplées du lot :
+  Prats-de-Sournia (66, 66151) · 76 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 40 · culture 40 · soins 46 · âge 59,8
+  Le Puley (71, 71363) · 79 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 40 · culture 63 · soins 42 · âge 49,9
+  Partinello (2A, 2A203) · 94 hab. · campagne-isolee · commerces 0 · restaurants 1 · services 40 · culture 33 · soins 14 · âge 59,9
+
+### culture — 18242 communes avec un chiffre ; 1 % = 182 communes ; de 100 à 95 (206 communes à cette valeur ou plus)
+valeurs du lot : 100 × 23 ; 99 × 32 ; 98 × 34 ; 96 × 64 ; 95 × 29
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Comberjon (70, 70166) · 141 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 86 · âge 51,1
+  Coulevon (70, 70179) · 176 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 83 · âge 50,2
+  La Boissière (14, 14082) · 187 hab. · bourg-et-village · commerces 30 · restaurants 0 · services 20 · culture 100 · soins 64 · âge 34,5
+les 3 moins peuplées du lot :
+  Villerserine (39, 39568) · 33 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 96 · soins 65 · âge 46,7
+  Armentieux (32, 32008) · 73 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 96 · soins 56 · âge 58,3
+  Arabaux (09, 09013) · 79 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 96 · soins 58 · âge 45,1
+
+### soins — 18239 communes avec un chiffre ; 1 % = 182 communes ; de 99 à 82 (191 communes à cette valeur ou plus)
+valeurs du lot : 99 × 1 ; 98 × 1 ; 97 × 3 ; 96 × 3 ; 95 × 3 ; 94 × 3 ; 93 × 5 ; 92 × 3 ; 91 × 7 ; 90 × 5 ; 89 × 13 ; 88 × 8 ; …
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Krautwiller (67, 67249) · 220 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 20 · culture 90 · soins 99 · âge 38,4
+  Rottelsheim (67, 67417) · 301 hab. · bourg-et-village · commerces 30 · restaurants 1 · services 0 · culture 90 · soins 98 · âge 44,6
+  Escobecques (59, 59208) · 302 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 97 · âge 45,2
+les 3 moins peuplées du lot :
+  Cardo-Torgia (2A, 2A064) · 32 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 48 · soins 83 · âge 62,1
+  Gibercourt (02, 02345) · 37 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 79 · soins 82 · âge 35,6
+  Saint-Rome (31, 31514) · 57 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 81 · soins 85 · âge 43,7
+
+### age — 18246 communes avec un chiffre ; 1 % = 182 communes ; de 28,3 à 35,4 (183 communes à cet âge ou moins)
+valeurs du lot : 28,3 × 1 ; 28,7 × 1 ; 28,8 × 1 ; 30,1 × 1 ; 30,2 × 2 ; 30,7 × 1 ; 30,9 × 1 ; 31,1 × 1 ; 31,4 × 1 ; 31,5 × 1 ; 31,7 × 2 ; 31,8 × 2 ; …
+les 3 premières du lot (valeur la plus haute, à égalité la moins peuplée) :
+  Vernay (69, 69261) · 124 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 53 · soins 34 · âge 28,3
+  La Chapelle-Saint-Ouen (76, 76171) · 147 hab. · campagne-isolee · commerces 0 · restaurants 1 · services 0 · culture 55 · soins 40 · âge 28,7
+  Montagagne (09, 09196) · 82 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 56 · soins 31 · âge 28,8
+les 3 moins peuplées du lot :
+  Baulny (55, 55033) · 19 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 48 · soins 41 · âge 30,2
+  Le Ménil-Vicomte (61, 61272) · 29 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 63 · soins 35 · âge 30,2
+  Gondrexon (54, 54233) · 31 hab. · campagne-isolee · commerces 0 · restaurants 0 · services 0 · culture 48 · soins 32 · âge 35,0
+
+## 4. « Soins ou culture à 100 dans un village » (le risque de la spec)
+
+culture à 100 : 458 communes ; moins de 500 hab. : 23 ; 500 à 1 999 : 80 ; 2 000 à 9 999 : 111 ; 10 000 ou plus : 244
+plus haute valeur sous 500 habitants : 100 ; sous 2 000 habitants : 100
+les 5 moins peuplées à 100 :
+  Comberjon (70, 70166) · 141 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 86 · âge 51,1
+  Coulevon (70, 70179) · 176 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 83 · âge 50,2
+  La Boissière (14, 14082) · 187 hab. · bourg-et-village · commerces 30 · restaurants 0 · services 20 · culture 100 · soins 64 · âge 34,5
+  Villeparois (70, 70559) · 194 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 82 · âge 44,3
+  Le Louverot (39, 39304) · 234 hab. · bourg-et-village · commerces 0 · restaurants 0 · services 0 · culture 100 · soins 66 · âge 48,3
+moins de 500 habitants à 75 ou plus : 5138 sur 18246
+moins de 500 habitants à 90 ou plus : 514 sur 18246
+
+soins à 100 : 10 communes ; moins de 500 hab. : 0 ; 500 à 1 999 : 1 ; 2 000 à 9 999 : 6 ; 10 000 ou plus : 3
+plus haute valeur sous 500 habitants : 99 ; sous 2 000 habitants : 100
+les 5 moins peuplées à 100 :
+  Vendeville (59, 59609) · 1654 hab. · ville-et-peripherie · commerces 0 · restaurants 4 · services 30 · culture 94 · soins 100 · âge 41,8
+  Capinghem (59, 59128) · 2728 hab. · ville-dense · commerces 60 · restaurants 4 · services 30 · culture 98 · soins 100 · âge 40,7
+  Lezennes (59, 59346) · 2978 hab. · ville-dense · commerces 30 · restaurants 39 · services 80 · culture 100 · soins 100 · âge 41,6
+  Hallennes-lez-Haubourdin (59, 59278) · 4683 hab. · ville-dense · commerces 35 · restaurants 5 · services 55 · culture 100 · soins 100 · âge 39,7
+  Roquefort-la-Bédoule (13, 13085) · 5798 hab. · ville-et-peripherie · commerces 70 · restaurants 5 · services 70 · culture 89 · soins 100 · âge 45,5
+moins de 500 habitants à 75 ou plus : 587 sur 18246
+moins de 500 habitants à 90 ou plus : 34 sur 18246
+
+commerces à 100 : 534 communes ; moins de 500 hab. : 0 ; 500 à 1 999 : 3 ; 2 000 à 9 999 : 149 ; 10 000 ou plus : 382
+plus haute valeur sous 500 habitants : 90 ; sous 2 000 habitants : 100
+les 5 moins peuplées à 100 :
+  Saint-Florent (2B, 2B298) · 1694 hab. · bourg-et-village · commerces 100 · restaurants 24 · services 90 · culture 76 · soins 88 · âge 49,3
+  Bessines (79, 79034) · 1903 hab. · ville-et-peripherie · commerces 100 · restaurants 8 · services 70 · culture 96 · soins 78 · âge 42,8
+  Maubec (84, 84071) · 1915 hab. · bourg-et-village · commerces 100 · restaurants 11 · services 90 · culture 86 · soins 73 · âge 45,3
+  Bagnères-de-Luchon (31, 31042) · 2076 hab. · bourg-et-village · commerces 100 · restaurants 14 · services 90 · culture 58 · soins 70 · âge 55,3
+  Les Mathes (17, 17225) · 2180 hab. · bourg-et-village · commerces 100 · restaurants 29 · services 55 · culture 75 · soins 47 · âge 53,5
+moins de 500 habitants à 75 ou plus : 67 sur 18246
+moins de 500 habitants à 90 ou plus : 1 sur 18246
+
+services à 100 : 643 communes ; moins de 500 hab. : 0 ; 500 à 1 999 : 1 ; 2 000 à 9 999 : 177 ; 10 000 ou plus : 465
+plus haute valeur sous 500 habitants : 75 ; sous 2 000 habitants : 100
+les 5 moins peuplées à 100 :
+  Cormeilles (27, 27170) · 1105 hab. · bourg-et-village · commerces 70 · restaurants 7 · services 100 · culture 75 · soins 52 · âge 46,1
+  Toucy (89, 89419) · 2571 hab. · bourg-et-village · commerces 85 · restaurants 4 · services 100 · culture 83 · soins 46 · âge 48,1
+  Dorlisheim (67, 67101) · 2636 hab. · ville-et-peripherie · commerces 95 · restaurants 12 · services 100 · culture 91 · soins 95 · âge 47,8
+  Morzine (74, 74191) · 2658 hab. · bourg-et-village · commerces 85 · restaurants 73 · services 100 · culture 74 · soins 72 · âge 45,3
+  Argelès-Gazost (65, 65025) · 2761 hab. · bourg-et-village · commerces 85 · restaurants 10 · services 100 · culture 74 · soins 82 · âge 54,2
+moins de 500 habitants à 75 ou plus : 1 sur 18246
+moins de 500 habitants à 90 ou plus : 0 sur 18246

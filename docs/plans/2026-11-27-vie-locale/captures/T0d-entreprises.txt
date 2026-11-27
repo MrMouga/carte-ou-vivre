@@ -1,0 +1,17 @@
+05157 · NAF 47.62Z,47.26Z,47.61Z · 1 entreprise(s) active(s) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    47.26Z · personne (entreprise individuelle) · sans enseigne · créé le 2000-04-01 · ouvert · siège
+05157 · NAF 10.71C,10.71D · 0 entreprise(s) active(s) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+04067 · NAF 10.71C,10.71D · 0 entreprise(s) (ouvertes ou fermées) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+04067 · NAF 47.11B,47.24Z · 1 entreprise(s) active(s) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    47.11B · personne (entreprise individuelle) · enseigne « HELIOTROPE » · créé le 2022-03-08 · ouvert · siège
+62103 · NAF 10.71C,10.71D,47.11B · 2 entreprise(s) active(s) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    47.11B · GRARD · sans enseigne · créé le 1996-05-01 · ouvert · siège
+    10.71C · BOULANGERIE WARNIER · sans enseigne · créé le 2004-06-01 · ouvert · siège
+56085 · NAF 10.71C,10.71D,47.11B · 3 entreprise(s) active(s) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    10.71C · personne (entreprise individuelle) · sans enseigne · créé le 2001-07-01 · ouvert · siège
+    47.11B · KERGAZER · sans enseigne · créé le 2023-02-16 · ouvert · siège
+66151 · NAF 96.02A,96.02B · 1 entreprise(s) (ouvertes ou fermées) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    96.02A · personne (entreprise individuelle) · sans enseigne · créé le 2005-06-01 · ouvert · siège
+71363 · NAF 96.02A,96.02B · 1 entreprise(s) (ouvertes ou fermées) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)
+    96.02A · personne (entreprise individuelle) · enseigne « LIB'HAIR TOI » · créé le 2020-09-01 · ouvert · siège
+2A203 · NAF 96.02A,96.02B · 0 entreprise(s) (ouvertes ou fermées) avec un établissement de cette activité dans la commune (lu le 2026-11-27 22:45)

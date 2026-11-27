@@ -1,0 +1,248 @@
+32013 Auch · 22428 hab. · connue · 254 objets OSM
+  commerces : site 100 / OSM 85 → même côté ; avec les supermarchés d'OSM (7) comptés en supérette : 85 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 3/0, poissonnerie 1/0
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 42 / OSM 34 (restauration rapide OSM, hors compte : 11) → même côté
+76351 Le Havre · 166687 hab. · connue · 1461 objets OSM
+  commerces : site 100 / OSM 100 → même côté ; avec les supermarchés d'OSM (25) comptés en supérette : 100 → même côté
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 255 / OSM 207 (restauration rapide OSM, hors compte : 110) → même côté
+85194 Les Sables-d'Olonne · 49603 hab. · connue · 761 objets OSM
+  commerces : site 100 / OSM 100 → même côté ; avec les supermarchés d'OSM (15) comptés en supérette : 100 → même côté
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 129 / OSM 122 (restauration rapide OSM, hors compte : 31) → même côté
+48095 Mende · 12464 hab. · connue · 136 objets OSM
+  commerces : site 100 / OSM 100 → même côté ; avec les supermarchés d'OSM (4) comptés en supérette : 100 → même côté
+  services : site 100 / OSM 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : presse 1/0
+  restaurants : site 22 / OSM 20 (restauration rapide OSM, hors compte : 5) → même côté
+74056 Chamonix-Mont-Blanc · 8705 hab. · connue · 335 objets OSM
+  commerces : site 85 / OSM 85 → même côté ; avec les supermarchés d'OSM (8) comptés en supérette : 85 → même côté
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 104 / OSM 108 (restauration rapide OSM, hors compte : 19) → même côté
+05157 Saint-Véran · 160 hab. · connue · 23 objets OSM
+  commerces : site 30 / OSM 30 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 30 → même côté
+  services : site 20 / OSM 20 → même côté
+  restaurants : site 9 / OSM 11 (restauration rapide OSM, hors compte : 0) → AUTRE CÔTÉ (pastille 10)
+  OSM : poste : La Poste ; restaurant : (sans nom) ; restaurant : Auberge Costebelle ; restaurant : L'Aigle Blanche ; restaurant : La Fougagno ; restaurant : La Gratinée ; restaurant : La Marmotte ; restaurant : Le Bistrot d'en Ô ; restaurant : Le Bouticari ; restaurant : Le Pain De Sucre ; restaurant : Rocca Bianca ; restaurant : Ô'2040 ; épicerie ou supérette : La Carotto
+33063 Bordeaux · 267991 hab. · connue · 4214 objets OSM
+  commerces : site 100 / OSM 100 → même côté ; avec les supermarchés d'OSM (56) comptés en supérette : 100 → même côté
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 953 / OSM 840 (restauration rapide OSM, hors compte : 301) → même côté
+42127 Mably · 7233 hab. · 10 premières · 59 objets OSM
+  commerces : site 95 / OSM 35 → AUTRE CÔTÉ (pastille 60, 75) ; avec les supermarchés d'OSM (6) comptés en supérette : 65 → AUTRE CÔTÉ (pastille 75) ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 2/0, boucherie 2/0, primeur 1/0, autres alimentaires 3/0
+  services : site 80 / OSM 65 → AUTRE CÔTÉ (pastille 75) ; sortes présentes d'un seul côté (site/OSM) : presse 1/0, librairie 1/0
+  restaurants : site 10 / OSM 6 (restauration rapide OSM, hors compte : 4) → AUTRE CÔTÉ (pastille 10)
+12096 Espalion · 4605 hab. · 10 premières · 116 objets OSM
+  commerces : site 90 / OSM 90 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 90 → même côté
+  services : site 95 / OSM 100 → même côté ; sortes présentes d'un seul côté (site/OSM) : pressing 0/1
+  restaurants : site 11 / OSM 13 (restauration rapide OSM, hors compte : 1) → même côté
+31451 Revel · 9762 hab. · 10 premières · 115 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (7) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : poissonnerie 1/0, boissons 2/0
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 21 / OSM 17 (restauration rapide OSM, hors compte : 6) → même côté
+88413 Saint-Dié-des-Vosges · 19251 hab. · 10 premières · 361 objets OSM
+  commerces : site 90 / OSM 90 → même côté ; avec les supermarchés d'OSM (12) comptés en supérette : 90 → même côté
+  services : site 90 / OSM 100 → même côté ; sortes présentes d'un seul côté (site/OSM) : quincaillerie 0/2
+  restaurants : site 30 / OSM 37 (restauration rapide OSM, hors compte : 16) → même côté
+87154 Saint-Junien · 11415 hab. · 10 premières · 243 objets OSM
+  commerces : site 90 / OSM 90 → même côté ; avec les supermarchés d'OSM (6) comptés en supérette : 90 → même côté
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 15 / OSM 22 (restauration rapide OSM, hors compte : 8) → même côté
+16078 Champniers · 5281 hab. · 10 premières · 166 objets OSM
+  commerces : site 85 / OSM 50 → AUTRE CÔTÉ (pastille 60, 75) ; avec les supermarchés d'OSM (6) comptés en supérette : 80 → même côté ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 2/0, boucherie 1/0, primeur 0/1
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 11 / OSM 9 (restauration rapide OSM, hors compte : 3) → AUTRE CÔTÉ (pastille 10)
+09122 Foix · 9934 hab. · 10 premières · 188 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (7) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 1/0
+  services : site 100 / OSM 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : presse 1/0
+  restaurants : site 29 / OSM 33 (restauration rapide OSM, hors compte : 14) → même côté
+43157 Le Puy-en-Velay · 18540 hab. · 10 premières · 478 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 1/0
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 65 / OSM 86 (restauration rapide OSM, hors compte : 23) → même côté
+55545 Verdun · 16890 hab. · 10 premières · 173 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (8) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 1/0
+  services : site 100 / OSM 100 → même côté
+  restaurants : site 34 / OSM 28 (restauration rapide OSM, hors compte : 10) → même côté
+57207 Farébersviller · 5224 hab. · 10 premières · 57 objets OSM
+  commerces : site 85 / OSM 80 → même côté ; avec les supermarchés d'OSM (2) comptés en supérette : 80 → même côté ; sortes présentes d'un seul côté (site/OSM) : boissons 1/0
+  services : site 85 / OSM 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : presse 0/1, librairie 0/1, pressing 1/0, optique 2/0
+  restaurants : site 10 / OSM 9 (restauration rapide OSM, hors compte : 5) → AUTRE CÔTÉ (pastille 10)
+2A065 Cargèse · 1150 hab. · 10 moins peuplées · 42 objets OSM
+  commerces : site 80 / OSM 85 → même côté ; avec les supermarchés d'OSM (3) comptés en supérette : 85 → même côté ; sortes présentes d'un seul côté (site/OSM) : boissons 0/1
+  services : site 85 / OSM 40 → AUTRE CÔTÉ (pastille 60, 75) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 2/0, banque 1/0, quincaillerie 1/0
+  restaurants : site 15 / OSM 15 (restauration rapide OSM, hors compte : 3) → même côté
+  OSM : autres alimentaires : Terra Corsa ; boissons : A casa di gusto ; boucherie : Maison Rossi ; boulangerie : L'atelier des saveurs ; fleuriste : Nathalie Fleurs ; poste : Cargèse ; presse : (sans nom) ; restaurant : 20130 ; restaurant : A Cantina ; restaurant : A Volta ; restaurant : Aux deux cloches ; restaurant : Bel Mare ; restaurant : Casa di l'Artigiani ; restaurant : Côté Port ; restaurant : L'Agula Marina ; restaurant : L'Ortu ; restaurant : Le Cabanon de Charlotte ; restaurant : Manhattan Café ; restaurant : Maremmiese ; restaurant : U Lustincone ; restaurant : U Tragulinu ; restaurant : U'Rasaghiu ; supermarché : (sans nom) ; supermarché : Carrefour Market ; supermarché : Spar ; épicerie ou supérette : Total
+63038 Besse-et-Saint-Anastaise · 1442 hab. · 10 moins peuplées · 129 objets OSM
+  commerces : site 85 / OSM 85 → même côté ; avec les supermarchés d'OSM (2) comptés en supérette : 85 → même côté
+  services : site 90 / OSM 95 → même côté ; sortes présentes d'un seul côté (site/OSM) : optique 0/1
+  restaurants : site 21 / OSM 31 (restauration rapide OSM, hors compte : 4) → même côté
+  OSM : autres alimentaires : (sans nom) ; autres alimentaires : (sans nom) ; autres alimentaires : Au bon coin de Gaby - Fromagerie Barbat ; autres alimentaires : Chez Chantal ; autres alimentaires : Domaine de Monat ; autres alimentaires : Douceurs et Vitamines ; autres alimentaires : Ferme de l'oiseau ; autres alimentaires : La Ferme de Chaudefour ; autres alimentaires : La Ferme de Ravel ; autres alimentaires : Le Mazot Gourmand ; autres alimentaires : Le refuge gourmand ; autres alimentaires : Les Terres d'Auvergne ; autres alimentaires : Salaisons du Sancy ; banque : Crédit Agricole ; boissons : Cave Vincent ; boucherie : Ferme Hobéniche ; boucherie : La charette ; boulangerie : (sans nom) ; boulangerie : (sans nom) ; boulangerie : Boulangerie Ferreira ; boulangerie : Boulangerie Florian Mestas ; boulangerie : La Grignotte Bessarde ; boulangerie : La grignote Bessard ; boulangerie : Pâtiss
+64485 Saint-Jean-Pied-de-Port · 1479 hab. · 10 moins peuplées · 101 objets OSM
+  commerces : site 85 / OSM 90 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : poissonnerie 0/1
+  services : site 85 / OSM 100 → même côté ; sortes présentes d'un seul côté (site/OSM) : presse 0/1, pressing 0/2
+  restaurants : site 18 / OSM 20 (restauration rapide OSM, hors compte : 2) → même côté
+  OSM : autres alimentaires : Aguerria ; autres alimentaires : Chocolaterie Laia ; autres alimentaires : Crèmerie de Garazi ; autres alimentaires : Gurmantia'K ; autres alimentaires : L'Atelier du Chocolat ; autres alimentaires : Les récoltes du monde ; autres alimentaires : Maison Berthold ; banque : Banque Populaire ; banque : CIC ; banque : Caisse d'Épargne ; banque : Crédit Agricole ; banque : Michel Inchauspé ; boissons : Aihena ; boissons : Brana ; boissons : Caves "Etxea" ; boissons : Sarl Étienne Brana ; boucherie : Etxe Peio ; boucherie : Gastellou ; boucherie : Gastellou ; boucherie : La ferme Elizaldia ; boucherie : Madison Gastellou ; boucherie : Pierre Oteiza ; boulangerie : Barbier-Millox ; boulangerie : La Petite Cuillère ; boulangerie : Labeak ; boulangerie : Les Cannelés du Pays Basque ; boulangerie : Ogitegia ; boulangerie : SARL Artizarre - Barbier Millox ; coiffeur : Coiffure
+33394 Saint-Émilion · 1608 hab. · 10 moins peuplées · 132 objets OSM
+  commerces : site 80 / OSM 55 → AUTRE CÔTÉ (pastille 60, 75) ; avec les supermarchés d'OSM (2) comptés en supérette : 85 → même côté ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 2/0, autres alimentaires 0/5
+  services : site 75 / OSM 45 → AUTRE CÔTÉ (pastille 60, 75) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 1/0, fleuriste 1/0
+  restaurants : site 27 / OSM 25 (restauration rapide OSM, hors compte : 1) → même côté
+  OSM : autres alimentaires : Canelés ; autres alimentaires : Chocolaterie Maëlig ; autres alimentaires : Confitures Artisanales ; autres alimentaires : Domaine Familial Gouzilh ; autres alimentaires : Le Passage ; banque : Crédit Agricole ; boissons : (sans nom) ; boissons : ... Vins ; boissons : Amphoria Vinæ ; boissons : Badon Wine Boutique ; boissons : Bordeaux Classique ; boissons : Boutique Wines ; boissons : Cave de la Fontaine ; boissons : Caveau des Vins ; boissons : Caveau du Château Rozier ; boissons : Cercle des Oenophiles ; boissons : Château Beau-Séjour-Bécot ; boissons : Château Cadet-Pontet ; boissons : Château Cantenac ; boissons : Château Clos Saint-Émilion Philippe ; boissons : Château Haut Maillet ; boissons : Château Haut Segottes ; boissons : Château La Croix Meunier ; boissons : Château Laniote ; boissons : Château Pas de l'Ane ; boissons : Château Pavie ; boissons : Châte
+40328 Vieux-Boucau-les-Bains · 1685 hab. · 10 moins peuplées · 125 objets OSM
+  commerces : site 85 / OSM 100 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 100 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 0/1, poissonnerie 0/1
+  services : site 80 / OSM 85 → même côté ; sortes présentes d'un seul côté (site/OSM) : fleuriste 0/1, quincaillerie 1/0, pressing 0/1
+  restaurants : site 29 / OSM 29 (restauration rapide OSM, hors compte : 15) → même côté
+  OSM : autres alimentaires : Artemeka ; autres alimentaires : Bordevieille, la Grange au foie gras ; autres alimentaires : Terres d'épices ; banque : CIC ; banque : Crédit Agricole ; boissons : Distillerie Havion ; boissons : O'Barricot ; boucherie : Charles et Rachel Trimouillas ; boucherie : Pascal et Lise Claveau ; boulangerie : Le Pain de la Grange ; boulangerie : Le Pain de la Grange ; boulangerie : Lucas ; boulangerie : Lucas ; coiffeur : Anna Coiffure ; coiffeur : L'atelier pour Elle et Lui ; coiffeur : Salon du Port d'Albret ; fleuriste : La grange Fleuriste ; optique : Vieux-Boucau Optique ; poissonnerie : Neptune ; poste : La Poste ; presse : Maison de la Presse ; pressing : (sans nom) ; primeur : Millau fruits et légumes ; restaurant : Bimi Beach ; restaurant : Café de la plage ; restaurant : Cap'tain Bar ; restaurant : Chez coco ; restaurant : Chez cosa ; restaurant : Crêperie Saint
+2B298 Saint-Florent · 1694 hab. · 10 moins peuplées · 81 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 3/0
+  services : site 90 / OSM 75 → même côté ; sortes présentes d'un seul côté (site/OSM) : quincaillerie 1/0, presse 1/0, optique 0/1
+  restaurants : site 24 / OSM 14 (restauration rapide OSM, hors compte : 4) → même côté
+  OSM : autres alimentaires : Fromagerie Olmeta ; autres alimentaires : Le Quaie Des Bonbons ; banque : AXA ; banque : Crédit Agricole ; banque : Société Générale ; boissons : Boutique Aliso Rossi St Florent ; boissons : Clos Teddi ; boissons : Domine Gentille ; boucherie : La Boucherie ; boulangerie : Les Galets ; boulangerie : Maestrali ; boulangerie : U Nebbiusellu ; coiffeur : Le Salon ; fleuriste : Le Jardin de Manon ; optique : Optique Balbi ; poissonnerie : Poissonnere de St Christophe ; poste : Poste de Saint-Florent ; pressing : Laverie Révolution ; restaurant : (sans nom) ; restaurant : A Citadella ; restaurant : Artacos ; restaurant : Cala Roya ; restaurant : Hotel Restaurant l'Europe ; restaurant : L'Orizonte ; restaurant : La Crique ; restaurant : La Maison des Pizzas ; restaurant : La roya ; restaurant : Le four à pizza ; restaurant : Pizzeria Aqua Dolce ; restaurant : Restaurant d
+66124 Font-Romeu-Odeillo-Via · 1762 hab. · 10 moins peuplées · 59 objets OSM
+  commerces : site 80 / OSM 65 → AUTRE CÔTÉ (pastille 75) ; avec les supermarchés d'OSM (1) comptés en supérette : 65 → AUTRE CÔTÉ (pastille 75) ; sortes présentes d'un seul côté (site/OSM) : boucherie 4/0
+  services : site 80 / OSM 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : fleuriste 0/1, presse 1/0, librairie 0/1, pressing 0/1
+  restaurants : site 22 / OSM 19 (restauration rapide OSM, hors compte : 2) → même côté
+  OSM : autres alimentaires : L'univers du bonbon ; banque : Crédit Agricole ; boulangerie : KV Patisserie ; boulangerie : Rouxpaille ; coiffeur : Badass & Co ; coiffeur : ESPACE COIFFURE ; fleuriste : Brindille ; librairie : Old & Co ; optique : Optique Morlot ; poste : Font Romeu Odeillo Via Principal ; pressing : Laverie Revolution Laundry ; quincaillerie : La Quincaillerie ; restaurant : Chalet des Airelles ; restaurant : Chalet du Col de Pam Font Romeu ; restaurant : Chez Gillou ; restaurant : Crêperie La Marmotte ; restaurant : Ermitage ; restaurant : Espace dégustation Rouxpaille ; restaurant : L'Ermitage Café ; restaurant : La Belle Époque ; restaurant : La Chaumière ; restaurant : La Fromagerie ; restaurant : La Grange ; restaurant : La Terrasse ; restaurant : Le Cellier ; restaurant : Pizzeria l'Estrella ; restaurant : Restaurant de la calme ; restaurant : Stars ; restaurant : Tables d
+  07110 : HTTP 504, nouvel essai
+07110 Joyeuse · 1811 hab. · 10 moins peuplées · 53 objets OSM
+  commerces : site 85 / OSM 65 → AUTRE CÔTÉ (pastille 75) ; avec les supermarchés d'OSM (1) comptés en supérette : 95 → même côté ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 1/0, primeur 0/2
+  services : site 95 / OSM 80 → même côté ; sortes présentes d'un seul côté (site/OSM) : presse 1/0, pressing 1/0
+  restaurants : site 11 / OSM 9 (restauration rapide OSM, hors compte : 2) → AUTRE CÔTÉ (pastille 10)
+  OSM : autres alimentaires : La figue sauvage ; autres alimentaires : Les Bourrons Couchus ; banque : Banque Marze ; banque : Caisse d'Épargne ; boissons : Les Sept Pierres ; boucherie : Boucherie Edmont ; boucherie : La boutique des saucissons ; boulangerie : (sans nom) ; boulangerie : (sans nom) ; boulangerie : La valse des pains ; boulangerie : Maison Charaix - Les macarons de Joyeuse ; coiffeur : (sans nom) ; coiffeur : H2O ; coiffeur : Nath Tif ; fleuriste : Végétal ; optique : Les Opticiens Cévenols ; poste : Joyeuse ; primeur : (sans nom) ; primeur : Les Quatre Saisons ; quincaillerie : Samse ; restaurant : Bento ; restaurant : Chez Dirk ; restaurant : L'Europe ; restaurant : La fleur du thym ; restaurant : Le Bouche a Oreille ; restaurant : Le Colibri ; restaurant : Le Ginko Biloba ; restaurant : Le Grain de Malice ; restaurant : Valentina ; supermarché : Carrefour Market
+2B009 Aléria · 2267 hab. · 10 moins peuplées · 31 objets OSM
+  commerces : site 100 / OSM 90 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 90 → même côté ; sortes présentes d'un seul côté (site/OSM) : primeur 1/0
+  services : site 85 / OSM 50 → AUTRE CÔTÉ (pastille 60, 75) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 6/0, fleuriste 1/0, presse 1/0, pressing 0/2
+  restaurants : site 12 / OSM 10 (restauration rapide OSM, hors compte : 1) → même côté
+  OSM : autres alimentaires : Anne-Marie et Joseph Paolacci ; banque : Crédit Agricole ; boissons : Domaine Mavela ; boissons : La boutique ; boucherie : Boucherie de la plaine ; boulangerie : (sans nom) ; boulangerie : Dominici ; poissonnerie : L'Etang de Diana ; poissonnerie : Le Île de Diana ; poissonnerie : Sain Maria de Diana ; poste : La Poste ; pressing : (sans nom) ; pressing : (sans nom) ; quincaillerie : Bricorama ; restaurant : Aux Coquillages de Diana ; restaurant : Bella-Vista ; restaurant : Imprevu ; restaurant : L'Empereur ; restaurant : L'Opus ; restaurant : L'écurie ; restaurant : Le 20270 Chez Mathieu ; restaurant : Le Bounty ; restaurant : Le Cendrillon ; restaurant : Restaurant A. Marina ; supermarché : Centre Commercial E.Leclerc ; épicerie ou supérette : Eni ; épicerie ou supérette : Mini Market ; épicerie ou supérette : Safa Marché ; épicerie ou supérette : U ritornu ; épi
+  30212 : HTTP 502, nouvel essai
+  30212 : HTTP 502, nouvel essai
+30212 Remoulins · 2278 hab. · 10 moins peuplées · 56 objets OSM
+  commerces : site 80 / OSM 75 → même côté ; avec les supermarchés d'OSM (1) comptés en supérette : 75 → même côté ; sortes présentes d'un seul côté (site/OSM) : boucherie 3/0, primeur 0/1, autres alimentaires 2/0, boissons 0/1
+  services : site 85 / OSM 70 → AUTRE CÔTÉ (pastille 75) ; sortes présentes d'un seul côté (site/OSM) : presse 1/0, pressing 1/0
+  restaurants : site 14 / OSM 16 (restauration rapide OSM, hors compte : 5) → même côté
+  OSM : banque : Banque Populaire ; banque : Crédit Agricole ; boissons : Le Vignerons de Remoulins ; boulangerie : (sans nom) ; boulangerie : Boulangerie du Pont du Gard - Remouline ; boulangerie : Marie Blanchene ; coiffeur : (sans nom) ; coiffeur : Marina ; fleuriste : Espace jardin ; fleuriste : Floragil ; optique : Atol ; poste : Remoulins ; primeur : (sans nom) ; restaurant : (sans nom) ; restaurant : (sans nom) ; restaurant : (sans nom) ; restaurant : La Bouche rit ; restaurant : La Crêpe Rit ; restaurant : La Cérière ; restaurant : La Terrasse ; restaurant : Le Bistrot ; restaurant : Le Comptoir des Saisons ; restaurant : Le Jardin d'Emilie ; restaurant : Le Lotus d'Asie ; restaurant : Le Moulin des Artistes ; restaurant : Les Escaravats ; restaurant : Les Glycines ; restaurant : Lou Cigalon ; restaurant : Soko Hotels Pont du Gard ; supermarché : Lidl ; épicerie ou supérette : Carrefour 
+  04067 : HTTP 502, nouvel essai
+  04067 : HTTP 502, nouvel essai
+  04067 : HTTP 502, nouvel essai
+04067 Curel · 65 hab. · 1 % commerces · 0 objets OSM
+  commerces : site 60 / OSM 0 → AUTRE CÔTÉ (pastille 30, 60) ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → AUTRE CÔTÉ (pastille 30, 60) ; sortes présentes d'un seul côté (site/OSM) : boulangerie 1/0, épicerie ou supérette 1/0
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  56085 : HTTP 502, nouvel essai
+56085 Hœdic · 104 hab. · 1 % commerces · 6 objets OSM
+  commerces : site 60 / OSM 60 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 60 → même côté
+  services : site 20 / OSM 20 → même côté
+  restaurants : site 3 / OSM 2 (restauration rapide OSM, hors compte : 1) → AUTRE CÔTÉ (pastille 3)
+  OSM : boulangerie : Le Fourn'île ; poste : (sans nom) ; restaurant : Au Jardin d'Augusta ; restaurant : Chez jean-Paul ; épicerie ou supérette : Cocci Market
+62103 Béhagnies · 114 hab. · 1 % commerces · 3 objets OSM
+  commerces : site 60 / OSM 40 → AUTRE CÔTÉ (pastille 60) ; avec les supermarchés d'OSM (0) comptés en supérette : 40 → AUTRE CÔTÉ (pastille 60) ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 1/0, primeur 0/1
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 1) → même côté
+  OSM : boulangerie : Boulangerie Deruy ; primeur : Ferme Augustine
+50353 Le Mont-Saint-Michel · 23 hab. · 1 % restaurants · 5 objets OSM
+  commerces : site 30 / OSM 0 → AUTRE CÔTÉ (pastille 30) ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 1/0
+  services : site 20 / OSM 0 → même côté ; sortes présentes d'un seul côté (site/OSM) : poste 1/0
+  restaurants : site 9 / OSM 4 (restauration rapide OSM, hors compte : 1) → même côté
+  OSM : restaurant : La digue ; restaurant : Le Relais du Roy ; restaurant : Mercure Le Pré salé ; restaurant : Restaurant Le Pré Salé
+65199 Germ · 33 hab. · 1 % restaurants · 21 objets OSM
+  commerces : site 35 / OSM 60 → AUTRE CÔTÉ (pastille 60) ; avec les supermarchés d'OSM (1) comptés en supérette : 60 → AUTRE CÔTÉ (pastille 60) ; sortes présentes d'un seul côté (site/OSM) : boulangerie 0/1, autres alimentaires 1/0
+  services : site 30 / OSM 20 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : presse 1/0
+  restaurants : site 10 / OSM 5 (restauration rapide OSM, hors compte : 1) → AUTRE CÔTÉ (pastille 10)
+  OSM : boulangerie : Le traineau ; poste : Relais Poste ; restaurant : (sans nom) ; restaurant : (sans nom) ; restaurant : La flamme ; restaurant : Le Cabanou ; restaurant : Snack bar Les Silènes ; supermarché : Sherpa Supermarché Peyragudes ; épicerie ou supérette : Vival
+  31221 : HTTP 502, nouvel essai
+31221 Gouaux-de-Larboust · 40 hab. · 1 % restaurants · 12 objets OSM
+  commerces : site 30 / OSM 30 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 30 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 3 / OSM 5 (restauration rapide OSM, hors compte : 0) → même côté
+  OSM : restaurant : La Planche ; restaurant : Le Schuss ; restaurant : Le Yéti ; restaurant : Les Mirtilles ; restaurant : Mountain Burger ; épicerie ou supérette : Le Hors Pistes
+66151 Prats-de-Sournia · 76 hab. · 1 % services · 1 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 40 / OSM 20 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 1/0
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  OSM : poste : Prats De Sournia
+  71363 : HTTP 502, nouvel essai
+71363 Le Puley · 79 hab. · 1 % services · 4 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 40 / OSM 20 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 1/0
+  restaurants : site 0 / OSM 1 (restauration rapide OSM, hors compte : 0) → AUTRE CÔTÉ (pastille 1)
+  OSM : poste : Le Puley ; restaurant : La Clef des Champs
+2A203 Partinello · 94 hab. · 1 % services · 5 objets OSM
+  commerces : site 0 / OSM 30 → AUTRE CÔTÉ (pastille 30) ; avec les supermarchés d'OSM (0) comptés en supérette : 30 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : épicerie ou supérette 0/2
+  services : site 40 / OSM 20 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : coiffeur 1/0
+  restaurants : site 1 / OSM 3 (restauration rapide OSM, hors compte : 0) → AUTRE CÔTÉ (pastille 3)
+  OSM : poste : Agence Communale ; restaurant : Aria Marina ; restaurant : U Caspiu ; épicerie ou supérette : (sans nom) ; épicerie ou supérette : A Funtanella
+39568 Villerserine · 33 hab. · 1 % culture · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  32008 : HTTP 502, nouvel essai
+32008 Armentieux · 73 hab. · 1 % culture · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  09013 : HTTP 502, nouvel essai
+09013 Arabaux · 79 hab. · 1 % culture · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+2A064 Cardo-Torgia · 32 hab. · 1 % soins · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+02345 Gibercourt · 37 hab. · 1 % soins · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+31514 Saint-Rome · 57 hab. · 1 % soins · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  55033 : HTTP 502, nouvel essai
+55033 Baulny · 19 hab. · 1 % age · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  61272 : HTTP 502, nouvel essai
+  61272 : HTTP 502, nouvel essai
+61272 Le Ménil-Vicomte · 29 hab. · 1 % age · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+54233 Gondrexon · 31 hab. · 1 % age · 1 objets OSM
+  commerces : site 0 / OSM 5 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 5 → même côté ; sortes présentes d'un seul côté (site/OSM) : autres alimentaires 0/1
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  OSM : autres alimentaires : La Ferme du porc qui dore
+70166 Comberjon · 141 hab. · village à 100 · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  70179 : HTTP 502, nouvel essai
+70179 Coulevon · 176 hab. · village à 100 · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+14082 La Boissière · 187 hab. · village à 100 · 0 objets OSM
+  commerces : site 30 / OSM 0 → AUTRE CÔTÉ (pastille 30) ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : boulangerie 1/0
+  services : site 20 / OSM 0 → même côté ; sortes présentes d'un seul côté (site/OSM) : coiffeur 2/0
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+  67249 : HTTP 502, nouvel essai
+  67249 : HTTP 504, nouvel essai
+  67249 : HTTP 502, nouvel essai
+  67249 : HTTP 502, nouvel essai
+  67417 : HTTP 502, nouvel essai
+67249 Krautwiller : pas de réponse d'Overpass
+67417 Rottelsheim · 301 hab. · village à 100 · 1 objets OSM
+  commerces : site 30 / OSM 0 → AUTRE CÔTÉ (pastille 30) ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → AUTRE CÔTÉ (pastille 30) ; sortes présentes d'un seul côté (site/OSM) : boulangerie 1/0
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 1 / OSM 1 (restauration rapide OSM, hors compte : 0) → même côté
+  OSM : restaurant : Im Buerehoft
+59208 Escobecques · 302 hab. · village à 100 · 0 objets OSM
+  commerces : site 0 / OSM 0 → même côté ; avec les supermarchés d'OSM (0) comptés en supérette : 0 → même côté
+  services : site 0 / OSM 0 → même côté
+  restaurants : site 0 / OSM 0 (restauration rapide OSM, hors compte : 0) → même côté
+
+commerces : 12 commune(s) « autre côté » sur 50 : Mably (42127), Champniers (16078), Saint-Émilion (33394), Font-Romeu-Odeillo-Via (66124), Joyeuse (07110), Curel (04067), Béhagnies (62103), Le Mont-Saint-Michel (50353), Germ (65199), Partinello (2A203), La Boissière (14082), Rottelsheim (67417)
+commerces_avec_supermarche : 9 commune(s) « autre côté » sur 50 : Mably (42127), Font-Romeu-Odeillo-Via (66124), Curel (04067), Béhagnies (62103), Le Mont-Saint-Michel (50353), Germ (65199), Partinello (2A203), La Boissière (14082), Rottelsheim (67417)
+services : 9 commune(s) « autre côté » sur 50 : Mably (42127), Cargèse (2A065), Saint-Émilion (33394), Aléria (2B009), Remoulins (30212), Germ (65199), Prats-de-Sournia (66151), Le Puley (71363), Partinello (2A203)
+restaurants : 9 commune(s) « autre côté » sur 50 : Saint-Véran (05157), Mably (42127), Champniers (16078), Farébersviller (57207), Joyeuse (07110), Hœdic (56085), Germ (65199), Le Puley (71363), Partinello (2A203)
+données OpenStreetMap du 2026-11-27T21:33:34Z au 2026-11-27T22:29:25Z

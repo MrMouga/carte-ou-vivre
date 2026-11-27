@@ -374,4 +374,35 @@ Script : [captures/T0c-comparer-colonnes.py](captures/T0c-comparer-colonnes.py) 
 ## Suite après la tâche 0c (22:14)
 - `npm run test:unit` (22:14:18, après la dernière modification du script) : « Test Files  29 passed (29) » ; « Tests  484 passed (484) » (475 au départ, 9 nouveaux, aucun retiré).
 - `npm run typecheck` : `tsc --noEmit -p .`, code de sortie 0, aucune erreur.
+- Suite, tâche 0d : plus bas, « Tâche 0d — le tableau de crédibilité ».
 - Tests rouges avant le code : « Tests  8 failed | 9 passed (17) » ([captures/T0c-tests-rouges-avant-le-code.txt](captures/T0c-tests-rouges-avant-le-code.txt)). Deux fautes volontaires (arrondi remplacé par une troncature ; égalités d'APL comptées l'une pour l'autre), remises ensuite : « Tests  4 failed | 14 passed (18) », dont AC-12 (82 au lieu de 83) et AC-13 ([captures/T0c-fautes-volontaires.txt](captures/T0c-fautes-volontaires.txt)).
+
+# Tâche 0d — le tableau de crédibilité (2026-11-27, 22:29 → 23:52)
+
+## En bref
+- Le tableau : [credibilite-vie-locale.md](credibilite-vie-locale.md). **2 des 7 communes connues ont une valeur de l'autre côté d'une pastille d'après une autre source** (Mende, soins 77 / IGN 74 ; Saint-Véran, restaurants 9 / OpenStreetMap 11) : la condition d'arrêt de H227 est atteinte, comptée à la lettre. Retour à Vincent avant la tâche 1.
+- Rien n'a changé dans `public/data/`, `scripts/data/`, `src/`, `tests/` ni la spec (`git diff --quiet HEAD -- public/data scripts/data src tests docs/specs` : code 0, 23:51) ; `scripts/data/vie-locale-retraits.csv` n'a toujours que sa ligne de titres.
+
+## Ce qui a été mesuré, et par qui
+Le premier constructeur (22:29 → 23:30, coupé par la limite d'usage) a écrit tous les scripts et fait les mesures ; le second (23:42 → 23:52) les a relues, complétées et mises en tableau.
+
+| Mesure | Heure | Résultat | Fichier |
+|---|---|---|---|
+| Recalcul par sorte de 51 communes (7 connues, 10 premières, 10 moins peuplées, 18 petites, 6 villages à 100) | 22:31 | 0 écart avec le fichier servi sur 34 746 communes et 5 colonnes | [T0d-detail.txt](captures/T0d-detail.txt) |
+| Les listes, par `evaluer` de `src/domain/score.ts` chargé par Vite, sur les vrais fichiers | 22:49 | 665 communes passent les quatre lignes (642 classées au prix de départ) ; aucune sous 1 000 habitants | [T0d-listes.txt](captures/T0d-listes.txt) |
+| Culture et soins refaits avec l'itinéraire IGN (GET `data.geopf.fr/navigation/itineraire`) | 22:32 → 22:40 | 1 780 demandes, 48 en erreur ; culture : 7 communes « autre côté » sur 51 ; soins : 6 sur 51 | [T0d-ign.txt](captures/T0d-ign.txt) |
+| Écart d'ensemble site / IGN | 22:48 | 901 temps : IGN plus long 625 fois, égal 102, plus court 174 ; rapport médian 1,17 ; note de culture refaite plus basse 27 fois sur 51 (médiane − 1, pire − 25) ; soins 32 sur 50 (médiane − 2, pire − 9) | [T0d-ecart-ign.txt](captures/T0d-ecart-ign.txt) |
+| Commerces, services, restaurants dans OpenStreetMap (GET `overpass-api.de`, ce serveur seul) | 22:33 → 23:30, Krautwiller redemandé à 23:46 | 51 communes ; « autre côté » : commerces 12, services 9, restaurants 9 | [T0d-osm.txt](captures/T0d-osm.txt), [T0d-osm-reprise.txt](captures/T0d-osm-reprise.txt) |
+| Annuaire des entreprises (GET `recherche-entreprises.api.gouv.fr/search`), pour chaque sorte que le site compte et qu'OpenStreetMap n'a pas | 22:45 (9 demandes à la main), 23:44 → 23:45 (toutes, puis 6 de contrôle) | 28 communes interrogées ; la présence est confirmée partout sauf : Curel (boulangerie), Champniers (boucherie), Le Mont-Saint-Michel (épicerie), Germ (presse) et les 4 communes de Corse, où l'annuaire répond 0 à tout (contrôle : 0 restaurant à Cargèse, qui en a 15) | [T0d-entreprises-osm.txt](captures/T0d-entreprises-osm.txt), [T0d-entreprises-controle.txt](captures/T0d-entreprises-controle.txt), [T0d-entreprises.txt](captures/T0d-entreprises.txt) |
+| Âge d'après la fiche Insee de la commune (GET `insee.fr/fr/statistiques/2011101?geo=COM-<code>`) | 22:37 | 13 communes : les 13 âges dans les bornes sûres ; 5 communes avec un seuil non tranché ; aucun « autre côté » | [T0d-insee-age.txt](captures/T0d-insee-age.txt) |
+| Praticiens installés dans la commune (base des équipements) | 22:39 | 51 communes | [T0d-professions.txt](captures/T0d-professions.txt) |
+| Le coiffeur (A501) dans les villages | 22:45 | 2 917 villages de moins de 500 habitants en ont un ; 657 passent 30 grâce à lui | [T0d-coiffeurs.txt](captures/T0d-coiffeurs.txt) |
+| Annuaire santé de l'Assurance maladie | 23:43 | **non lu** : `annuairesante.ameli.fr` rend une page vide (« Chargement… ») sans navigateur | — |
+| Page « Restaurants » du site de Saint-Véran | 23:44 | 4 restaurants listés | lien dans le tableau |
+
+## Ce que cette mesure ne couvre pas
+Voir la section du même nom dans [credibilite-vie-locale.md](credibilite-vie-locale.md). Surtout : aucune des autres sources ne prouve une absence ; l'âge et les commerces sont recoupés par des sources qui viennent du même recensement et du même répertoire que le site.
+
+## Suite après la tâche 0d (23:51)
+- `npm run test:unit` (23:51:23) : « Test Files  29 passed (29) » ; « Tests  484 passed (484) » (aucun test ajouté ni retiré : la tâche n'a aucun critère).
+- `npm run typecheck` : `tsc --noEmit -p .`, aucune erreur.

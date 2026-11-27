@@ -1,0 +1,4 @@
+tous les temps : 901 couples ; IGN plus long 625, égal 102, plus court 174 ; écart médian +2 min ; rapport IGN / site médian 1.17 ; quartiles 1.00 et 1.33
+temps du site de 10 min ou plus : 529 couples ; IGN plus long 430, égal 24, plus court 75 ; écart médian +4 min ; rapport IGN / site médian 1.18 ; quartiles 1.06 et 1.31
+note de culture : 51 communes ; refaite avec l'IGN : plus basse 27, égale 20, plus haute 4 ; écart médian -1 point(s), le plus grand -25
+note de soins : 50 communes ; refaite avec l'IGN : plus basse 32, égale 14, plus haute 4 ; écart médian -2 point(s), le plus grand -9

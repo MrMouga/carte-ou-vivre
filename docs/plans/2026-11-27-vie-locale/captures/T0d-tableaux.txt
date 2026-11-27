@@ -1,0 +1,206 @@
+## 1. Les 7 communes connues
+
+### Auch (32013) — 22428 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 100 | OSM 85 (7 supermarchés en plus) ; absents d'OSM : primeur (annuaire : 6), poissonnerie (annuaire : 2) | même côté |
+| Restaurants | 42 | OSM 34 (+ 11 en restauration rapide) | même côté |
+| Services | 100 | OSM 100 ;  | même côté |
+| Culture | 95 | IGN 95 · site/IGN : cinéma 4/7 min (Cine 32, Auch) ; bibliothèque 4/2 min (Médiathèque Grand Auch Coeur De Gascogne, Auch) ; spectacle 3/5 min (Cri'Art / Imaj, Auch) ; exposition 4/3 min (Musée Des Amériques - Auch, Auch) ; conservatoire 56/62 min (Conservatoire, Colomiers) ; patrimoine 4/2 min (Square Cuzin, Auch) | même côté |
+| Soins | 75 (APL 25.01 + temps 49.8) | IGN 75 (temps 49.6) · rangs Drees : generalistes 30, dentistes 80, infirmiers 70, kines 52 · site/IGN, min : pharmacie 2/1 ; laboratoire 3/3 ; ophtalmologue 2/2 ; gynecologue 4/4 ; cardiologue 3/4 ; dermatologue 4/4 ; pediatre 3/3 ; radiologue 3/2 ; psychiatre 2/1 ; orl 3/2 ; gastro 26/36 (Gimont) ; pneumologue 4/7 | même côté |
+
+### Le Havre (76351) — 166687 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 100 | OSM 100 (25 supermarchés en plus) ;  | même côté |
+| Restaurants | 255 | OSM 207 (+ 110 en restauration rapide) | même côté |
+| Services | 100 | OSM 100 ;  | même côté |
+| Culture | 100 | IGN 100 · site/IGN : cinéma 5/6 min (Le Studio, Le Havre) ; bibliothèque 2/3 min (Bibliobus, Le Havre) ; spectacle 5/2 min (Théâtres Du Havre, Le Havre) ; exposition 4/4 min (Muséum D'Histoire Naturelle, Le Havre) ; conservatoire 7/9 min (Conservatoire, Le Havre) ; patrimoine 8/9 min (Jardins Suspendus, Le Havre) | même côté |
+| Soins | 78 (APL 28.47 + temps 50.0) | IGN 78 (temps 50.0) · rangs Drees : generalistes 45, dentistes 66, infirmiers 76, kines 58 · site/IGN, min : pharmacie 1/3 ; laboratoire 2/3 ; ophtalmologue 4/3 ; gynecologue 4/2 ; cardiologue 3/2 ; dermatologue 4/3 ; pediatre 4/3 ; radiologue 4/4 ; psychiatre 3/1 ; orl 4/3 ; gastro 5/11 ; pneumologue 4/3 | même côté |
+
+### Les Sables-d'Olonne (85194) — 49603 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 100 | OSM 100 (15 supermarchés en plus) ;  | même côté |
+| Restaurants | 129 | OSM 122 (+ 31 en restauration rapide) | même côté |
+| Services | 100 | OSM 100 ;  | même côté |
+| Culture | 83 | IGN 81 · site/IGN : cinéma 7/6 min (Le Grand Palace, Les Sables-D'Olonne) ; bibliothèque 3/5 min (Médiathèque Le Globe, Les Sables-D'Olonne) ; spectacle 31/42 min (Grand R - Scène Nationale De La Roche-Sur-Yon, La Roche-Sur-Yon) ; exposition 5/4 min (Musée De L'Abbaye Sainte-Croix, Les Sables-D'Olonne) ; conservatoire 5/5 min (Conservatoire, Les Sables-D'Olonne) ; patrimoine 28/42 min (Maison De Georges Clémenceau, Saint-Vincent-Sur-Jard) | même côté |
+| Soins | 83 (APL 33.22 + temps 50.0) | IGN 83 (temps 49.4) · rangs Drees : generalistes 74, dentistes 74, infirmiers 36, kines 74 · site/IGN, min : pharmacie 2/2 ; laboratoire 3/3 ; ophtalmologue 3/3 ; gynecologue 4/9 ; cardiologue 5/7 ; dermatologue 4/2 ; pediatre 8/16 ; radiologue 7/14 ; psychiatre 4/3 ; orl 4/2 ; gastro 5/12 ; pneumologue 5/11 | même côté |
+
+### Mende (48095) — 12464 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 100 | OSM 100 (4 supermarchés en plus) ;  | même côté |
+| Restaurants | 22 | OSM 20 (+ 5 en restauration rapide) | même côté |
+| Services | 100 | OSM 90 ; absents d'OSM : presse (annuaire : 2) | même côté |
+| Culture | 95 | IGN 95 · site/IGN : cinéma 3/1 min (Trianon, Mende) ; bibliothèque 4/2 min (48 - Médiathèque Départementale De Lozère, Mende) ; spectacle 2/1 min (Les Scènes Croisées, Mende) ; exposition 3/2 min (Musée Du Gévaudan, Mende) ; conservatoire 2/1 min (Conservatoire, Mende) ; patrimoine 73/75 min (Jardin Du Mas De L'Abri, Ponteils-Et-Brésis) | même côté |
+| Soins | 77 (APL 28.9 + temps 48.2) | IGN 74 (temps 45.4) · rangs Drees : generalistes 36, dentistes 67, infirmiers 87, kines 92 · site/IGN, min : pharmacie 2/3 ; laboratoire 4/9 ; ophtalmologue 2/4 ; gynecologue 3/3 ; cardiologue 25/33 (Marvejols) ; dermatologue 28/37 (Marvejols) ; pediatre 2/3 ; radiologue 3/4 ; psychiatre 3/3 ; orl 2/1 ; gastro 28/38 (Marvejols) ; pneumologue 3/5 | **autre côté de 75** |
+
+### Chamonix-Mont-Blanc (74056) — 8705 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 85 | OSM 85 (8 supermarchés en plus) ;  | même côté |
+| Restaurants | 104 | OSM 108 (+ 19 en restauration rapide) | même côté |
+| Services | 100 | OSM 100 ;  | même côté |
+| Culture | 80 | IGN 75 · site/IGN : cinéma 4/1 min (Vox, Chamonix-Mont-Blanc) ; bibliothèque 3/1 min (Bibliothèque Argentière De Chamonix-Mont-Blan, Chamonix-Mont-Blanc) ; spectacle 29/33 min (Centre Culturel Léon Curral, Sallanches) ; exposition 5/3 min (Musée Alpin, Chamonix-Mont-Blanc) ; conservatoire 57/63 min (Conservatoire, Annemasse) ; patrimoine 57/70 min (La Jaÿsinia, Samoëns) | même côté |
+| Soins | 85 (APL 39.62 + temps 45.4) | IGN 84 (temps 44.4) · rangs Drees : generalistes 97, dentistes 77, infirmiers 33, kines 88 · site/IGN, min : pharmacie 2/1 ; laboratoire 4/4 ; ophtalmologue 9/13 (Les Houches) ; gynecologue 35/41 (Megève) ; cardiologue 4/4 ; dermatologue 22/28 (Saint-Gervais-Les-Bains) ; pediatre 25/30 (Saint-Gervais-Les-Bains) ; radiologue 28/34 (Sallanches) ; psychiatre 4/4 ; orl 22/28 (Saint-Gervais-Les-Bains) ; gastro 28/32 (Sallanches) ; pneumologue 28/32 (Sallanches) | même côté |
+
+### Saint-Véran (05157) — 160 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 30 | OSM 30 (0 supermarchés en plus) ;  | même côté |
+| Restaurants | 9 | OSM 11 (+ 0 en restauration rapide) ; annuaire : 8 actifs | **autre côté de 10** |
+| Services | 20 | OSM 20 ;  | même côté |
+| Culture | 45 | IGN 44 · site/IGN : cinéma 34/37 min (Le Rioubel, Guillestre) ; bibliothèque 1/3 min (Bibliothèque De Saint-Véran, Saint-Véran) ; spectacle 95/127 min (Théâtre La Passerelle - Scène Nationale De Ga, Gap) ; exposition 18/20 min (Musée Du Vieux Queyras, Aiguilles) ; conservatoire 57/59 min (Conservatoire, Briançon) ; patrimoine 44/47 min (Place Forte, Mont-Dauphin) | même côté |
+| Soins | 18 (APL 3.22 + temps 15.0) | IGN 15 (temps 12.2) · rangs Drees : generalistes 7, dentistes 7, infirmiers 2, kines 12 · site/IGN, min : pharmacie 17/19 (Aiguilles) ; laboratoire 56/59 (Briançon) ; ophtalmologue 55/63 (Embrun) ; gynecologue 56/66 (Embrun) ; cardiologue 57/59 (Briançon) ; dermatologue 89/96 (Barcelonnette) ; pediatre 90/95 (Barcelonnette) ; radiologue 60/64 (Briançon) ; psychiatre 50/55 (La Roche-De-Rame) ; orl 57/58 (Briançon) ; gastro 63/77 (Savines-Le-Lac) ; pneumologue 139/129 (Saint-Étienne-De-Tinée) | même côté |
+
+### Bordeaux (33063) — 267991 habitants
+
+| Réglage | Site | Autre source | Côté |
+|---|---|---|---|
+| Commerces | 100 | OSM 100 (56 supermarchés en plus) ;  | même côté |
+| Restaurants | 953 | OSM 840 (+ 301 en restauration rapide) | même côté |
+| Services | 100 | OSM 100 ;  | même côté |
+| Culture | 99 | IGN 99 · site/IGN : cinéma 4/3 min (Ugc Cine Cite, Bordeaux) ; bibliothèque 3/3 min (Bibliothèque Mériadeck, Bordeaux) ; spectacle 4/5 min (Orchestre National De Bordeaux-Aquitaine, Bordeaux) ; exposition 5/1 min (Musée Des Beaux-Arts, Bordeaux) ; conservatoire 11/16 min (Conservatoire, Bordeaux) ; patrimoine 6/3 min (Tour De La Cathédrale - Pey-Berland, Bordeaux) | même côté |
+| Soins | 96 (APL 46.11 + temps 50.0) | IGN 96 (temps 50.0) · rangs Drees : generalistes 97, dentistes 89, infirmiers 84, kines 90 · site/IGN, min : pharmacie 1/2 ; laboratoire 2/5 ; ophtalmologue 3/1 ; gynecologue 3/2 ; cardiologue 3/4 ; dermatologue 3/5 ; pediatre 4/4 ; radiologue 3/5 ; psychiatre 1/5 ; orl 3/5 ; gastro 4/5 ; pneumologue 4/8 | même côté |
+
+## 2a. Les 10 premières au prix de départ
+
+| # | Commune | Hab. | Loyer 52 m² | Commerces site / OSM | Services site / OSM | Restaurants site / OSM | Soins site / IGN | Culture site / IGN | Drapeaux |
+|---:|---|---:|---:|---|---|---|---|---|---|
+| 1 | Mably (42, 42127) | 7233 | 434 | 95 / 35 (65 avec supermarchés) | 80 / 65 | 10 / 6 (annuaire 17) | 77 / 71 | 91 / 79 | commerces **autre côté de 60, 75** (OSM en a moins) ; services **autre côté de 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN) |
+| 2 | Espalion (12, 12096) | 4605 | 457 | 90 / 90 | 95 / 100 | 11 / 13 | 81 / 80 | 76 / 71 | culture **autre côté de 75** (IGN) |
+| 3 | Revel (31, 31451) | 9762 | 466 | 100 / 90 | 100 / 100 | 21 / 17 | 78 / 77 | 85 / 81 | aucun |
+| 4 | Saint-Dié-des-Vosges (88, 88413) | 19251 | 475 | 90 / 90 | 90 / 100 | 30 / 37 | 81 / 81 | 94 / 94 | aucun |
+| 5 | Saint-Junien (87, 87154) | 11415 | 475 | 90 / 90 | 100 / 100 | 15 / 22 | 78 / 76 | 84 / 79 | aucun |
+| 6 | Champniers (16, 16078) | 5281 | 478 | 85 / 50 (80 avec supermarchés) | 100 / 100 | 11 / 9 (annuaire 22) | 75 / 71 | 84 / 73 | commerces **autre côté de 60, 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN) ; culture **autre côté de 75** (IGN) |
+| 7 | Foix (09, 09122) | 9934 | 478 | 100 / 90 | 100 / 90 | 29 / 33 | 85 / 85 | 96 / 96 | aucun |
+| 8 | Le Puy-en-Velay (43, 43157) | 18540 | 482 | 100 / 90 | 100 / 100 | 65 / 86 | 91 / 91 | 100 / 100 | aucun |
+| 9 | Verdun (55, 55545) | 16890 | 482 | 100 / 90 | 100 / 100 | 34 / 28 | 82 / 82 | 70 / 70 | aucun |
+| 10 | Farébersviller (57, 57207) | 5224 | 488 | 85 / 80 | 85 / 90 | 10 / 9 (annuaire 11) | 83 / 79 | 88 / 63 | restaurants **autre côté de 10** (OSM en a moins) ; culture **autre côté de 75** (IGN) |
+
+- Mably : absents d'OSM : épicerie ou supérette (annuaire : 4), boucherie (annuaire : 2), primeur (annuaire : 2), autres alimentaires (annuaire : 4) · absents d'OSM : presse (annuaire : 1), librairie (annuaire : 3)
+- Mably, paliers de temps différents : cinema site 7 min / IGN 17 min (30 pts × 1.00 → 0.75) ; spectacle site 7 min / IGN 20 min (20 pts × 1.00 → 0.75) ; pharmacie site 3 min / IGN 8 min (15 pts × 1.00 → 0.80) ; laboratoire site 6 min / IGN 14 min (5 pts × 0.80 → 0.60) ; gynecologue site 5 min / IGN 16 min (5 pts × 1.00 → 0.80) ; dermatologue site 7 min / IGN 18 min (3 pts × 1.00 → 0.80) ; orl site 8 min / IGN 20 min (2 pts × 1.00 → 0.80) ; gastro site 8 min / IGN 20 min (1 pts × 1.00 → 0.80) ; pneumologue site 10 min / IGN 22 min (1 pts × 1.00 → 0.80)
+- Espalion : **dans OSM, pas sur le site : pressing**
+- Espalion, paliers de temps différents : spectacle site 42 min / IGN 53 min (20 pts × 0.25 → 0.00) ; radiologue site 28 min / IGN 33 min (3 pts × 0.80 → 0.60)
+- Revel : absents d'OSM : poissonnerie (annuaire : 2), boissons (annuaire : 3)
+- Revel, paliers de temps différents : conservatoire site 30 min / IGN 46 min (5 pts × 0.50 → 0.00) ; patrimoine site 26 min / IGN 35 min (5 pts × 0.50 → 0.25) ; pediatre site 26 min / IGN 41 min (3 pts × 0.80 → 0.60)
+- Saint-Dié-des-Vosges : **dans OSM, pas sur le site : quincaillerie**
+- Saint-Junien, paliers de temps différents : spectacle site 26 min / IGN 38 min (20 pts × 0.50 → 0.25) ; cardiologue site 26 min / IGN 38 min (5 pts × 0.80 → 0.60) ; pediatre site 26 min / IGN 38 min (3 pts × 0.80 → 0.60) ; gastro site 26 min / IGN 38 min (1 pts × 0.80 → 0.60) ; pneumologue site 26 min / IGN 38 min (1 pts × 0.80 → 0.60)
+- Champniers : absents d'OSM : épicerie ou supérette (annuaire : 3), boucherie (annuaire : 0) ; **dans OSM, pas sur le site : primeur**
+- Champniers, paliers de temps différents : spectacle site 14 min / IGN 21 min (20 pts × 0.75 → 0.50) ; exposition site 10 min / IGN 14 min (15 pts × 1.00 → 0.75) ; conservatoire site 15 min / IGN 23 min (5 pts × 0.75 → 0.50) ; patrimoine site 28 min / IGN 33 min (5 pts × 0.50 → 0.25) ; ophtalmologue site 13 min / IGN 20 min (5 pts × 1.00 → 0.80) ; gynecologue site 13 min / IGN 23 min (5 pts × 1.00 → 0.80) ; dermatologue site 15 min / IGN 21 min (3 pts × 1.00 → 0.80) ; pediatre site 12 min / IGN 17 min (3 pts × 1.00 → 0.80) ; radiologue site 15 min / IGN 21 min (3 pts × 1.00 → 0.80) ; psychiatre site 13 min / IGN 21 min (2 pts × 1.00 → 0.80) ; pneumologue site 12 min / IGN 18 min (1 pts × 1.00 → 0.80)
+- Foix : absents d'OSM : primeur (annuaire : 2) · absents d'OSM : presse (annuaire : 2)
+- Foix, paliers de temps différents : dermatologue site 44 min / IGN 51 min (3 pts × 0.60 → 0.40)
+- Le Puy-en-Velay : absents d'OSM : primeur (annuaire : 5)
+- Verdun : absents d'OSM : primeur (annuaire : 4)
+- Verdun, paliers de temps différents : pneumologue site 66 min / IGN 82 min (1 pts × 0.20 → 0.00)
+- Farébersviller : absents d'OSM : boissons (annuaire : 1) · absents d'OSM : pressing (annuaire : 1), optique (annuaire : 2) ; **dans OSM, pas sur le site : presse, librairie**
+- Farébersviller, paliers de temps différents : cinema site 10 min / IGN 13 min (30 pts × 1.00 → 0.75) ; bibliotheque site 8 min / IGN 13 min (25 pts × 1.00 → 0.75) ; spectacle site 14 min / IGN 22 min (20 pts × 0.75 → 0.50) ; exposition site 17 min / IGN 24 min (15 pts × 0.75 → 0.50) ; conservatoire site 15 min / IGN 23 min (5 pts × 0.75 → 0.50) ; patrimoine site 21 min / IGN 36 min (5 pts × 0.50 → 0.25) ; ophtalmologue site 13 min / IGN 19 min (5 pts × 1.00 → 0.80) ; cardiologue site 12 min / IGN 18 min (5 pts × 1.00 → 0.80) ; dermatologue site 15 min / IGN 24 min (3 pts × 1.00 → 0.80) ; psychiatre site 14 min / IGN 22 min (2 pts × 1.00 → 0.80) ; orl site 14 min / IGN 22 min (2 pts × 1.00 → 0.80) ; gastro site 15 min / IGN 20 min (1 pts × 1.00 → 0.80) ; pneumologue site 18 min / IGN 31 min (1 pts × 0.80 → 0.60)
+
+## 2b. Loyer « Sans limite » : les 10 moins peuplées
+
+| # | Commune | Hab. | Loyer 52 m² | Commerces site / OSM | Services site / OSM | Restaurants site / OSM | Soins site / IGN | Culture site / IGN | Drapeaux |
+|---:|---|---:|---:|---|---|---|---|---|---|
+| 1 | Cargèse (2A, 2A065) | 1150 |  | 80 / 85 | 85 / 40 | 15 / 15 | 83 / 79 | 63 / 63 | services **autre côté de 60, 75** (OSM en a moins) |
+| 2 | Besse-et-Saint-Anastaise (63, 63038) | 1442 |  | 85 / 85 | 90 / 95 | 21 / 31 | 81 / 78 | 50 / 45 | aucun |
+| 3 | Saint-Jean-Pied-de-Port (64, 64485) | 1479 |  | 85 / 90 | 85 / 100 | 18 / 20 | 81 / 81 | 60 / 60 | aucun |
+| 4 | Saint-Émilion (33, 33394) | 1608 |  | 80 / 55 (85 avec supermarchés) | 75 / 45 | 27 / 25 | 84 / 82 | 95 / 83 | commerces **autre côté de 60, 75** (OSM en a moins) ; services **autre côté de 60, 75** (OSM en a moins) |
+| 5 | Vieux-Boucau-les-Bains (40, 40328) | 1685 |  | 85 / 100 | 80 / 85 | 29 / 29 | 85 / 81 | 75 / 68 | culture **autre côté de 75** (IGN) |
+| 6 | Saint-Florent (2B, 2B298) | 1694 |  | 100 / 90 | 90 / 75 | 24 / 14 | 88 / 84 | 76 / 66 | culture **autre côté de 75** (IGN) |
+| 7 | Font-Romeu-Odeillo-Via (66, 66124) | 1762 |  | 80 / 65 | 80 / 90 | 22 / 19 | 78 / 75 | 66 / 66 | commerces **autre côté de 75** (OSM en a moins) |
+| 8 | Joyeuse (07, 07110) | 1811 |  | 85 / 65 (95 avec supermarchés) | 95 / 80 | 11 / 9 (annuaire 14) | 75 / 74 | 89 / 89 | commerces **autre côté de 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN) |
+| 9 | Aléria (2B, 2B009) | 2267 |  | 100 / 90 | 85 / 50 | 12 / 10 | 81 / 75 | 55 / 55 | services **autre côté de 60, 75** (OSM en a moins) |
+| 10 | Remoulins (30, 30212) | 2278 |  | 80 / 75 | 85 / 70 | 14 / 16 | 77 / 77 | 79 / 66 | services **autre côté de 75** (OSM en a moins) ; culture **autre côté de 75** (IGN) |
+
+- Cargèse : **dans OSM, pas sur le site : boissons** · absents d'OSM : coiffeur, banque, quincaillerie
+- Cargèse, paliers de temps différents : ophtalmologue site 53 min / IGN 64 min (5 pts × 0.40 → 0.20) ; gynecologue site 51 min / IGN 62 min (5 pts × 0.40 → 0.20) ; pediatre site 53 min / IGN 62 min (3 pts × 0.40 → 0.20) ; radiologue site 54 min / IGN 66 min (3 pts × 0.40 → 0.20) ; orl site 52 min / IGN 63 min (2 pts × 0.40 → 0.20) ; gastro site 53 min / IGN 64 min (1 pts × 0.40 → 0.20) ; pneumologue site 56 min / IGN 71 min (1 pts × 0.40 → 0.20)
+- Besse-et-Saint-Anastaise : **dans OSM, pas sur le site : optique**
+- Besse-et-Saint-Anastaise, paliers de temps différents : spectacle site 44 min / IGN 47 min (20 pts × 0.25 → 0.00) ; ophtalmologue site 37 min / IGN 46 min (5 pts × 0.60 → 0.40) ; cardiologue site 38 min / IGN 48 min (5 pts × 0.60 → 0.40) ; psychiatre site 38 min / IGN 47 min (2 pts × 0.60 → 0.40) ; gastro site 38 min / IGN 48 min (1 pts × 0.60 → 0.40) ; pneumologue site 44 min / IGN 47 min (1 pts × 0.60 → 0.40)
+- Saint-Jean-Pied-de-Port : **dans OSM, pas sur le site : poissonnerie** · **dans OSM, pas sur le site : presse, pressing**
+- Saint-Émilion : absents d'OSM : épicerie ou supérette (annuaire : 4) ; **dans OSM, pas sur le site : autres alimentaires** · absents d'OSM : coiffeur (annuaire : 4), fleuriste (annuaire : 3)
+- Saint-Émilion, paliers de temps différents : cinema site 10 min / IGN 14 min (30 pts × 1.00 → 0.75) ; spectacle site 10 min / IGN 14 min (20 pts × 1.00 → 0.75) ; laboratoire site 9 min / IGN 14 min (5 pts × 0.80 → 0.60) ; dermatologue site 11 min / IGN 16 min (3 pts × 1.00 → 0.80)
+- Vieux-Boucau-les-Bains : **dans OSM, pas sur le site : primeur, poissonnerie** · absents d'OSM : quincaillerie (annuaire : 1) ; **dans OSM, pas sur le site : fleuriste, pressing**
+- Vieux-Boucau-les-Bains, paliers de temps différents : spectacle site 44 min / IGN 58 min (20 pts × 0.25 → 0.00) ; conservatoire site 43 min / IGN 62 min (5 pts × 0.25 → 0.00) ; patrimoine site 26 min / IGN 34 min (5 pts × 0.50 → 0.25) ; laboratoire site 10 min / IGN 14 min (5 pts × 0.80 → 0.60) ; gynecologue site 12 min / IGN 17 min (5 pts × 1.00 → 0.80) ; dermatologue site 39 min / IGN 54 min (3 pts × 0.60 → 0.40) ; pediatre site 25 min / IGN 31 min (3 pts × 0.80 → 0.60) ; psychiatre site 11 min / IGN 16 min (2 pts × 1.00 → 0.80) ; pneumologue site 25 min / IGN 31 min (1 pts × 0.80 → 0.60)
+- Saint-Florent : absents d'OSM : primeur · absents d'OSM : quincaillerie, presse ; **dans OSM, pas sur le site : optique**
+- Saint-Florent, paliers de temps différents : spectacle site 24 min / IGN 33 min (20 pts × 0.50 → 0.25) ; exposition site 26 min / IGN 37 min (15 pts × 0.50 → 0.25) ; conservatoire site 28 min / IGN 40 min (5 pts × 0.50 → 0.25) ; ophtalmologue site 26 min / IGN 36 min (5 pts × 0.80 → 0.60) ; gynecologue site 24 min / IGN 33 min (5 pts × 0.80 → 0.60) ; cardiologue site 12 min / IGN 16 min (5 pts × 1.00 → 0.80) ; dermatologue site 28 min / IGN 41 min (3 pts × 0.80 → 0.60) ; psychiatre site 8 min / IGN 16 min (2 pts × 1.00 → 0.80) ; orl site 26 min / IGN 34 min (2 pts × 0.80 → 0.60) ; gastro site 24 min / IGN 31 min (1 pts × 0.80 → 0.60) ; pneumologue site 24 min / IGN 32 min (1 pts × 0.80 → 0.60)
+- Font-Romeu-Odeillo-Via : absents d'OSM : boucherie (annuaire : 4) · absents d'OSM : presse (annuaire : 3) ; **dans OSM, pas sur le site : fleuriste, librairie, pressing**
+- Font-Romeu-Odeillo-Via, paliers de temps différents : pharmacie site 3 min / IGN 6 min (15 pts × 1.00 → 0.80)
+- Joyeuse : absents d'OSM : épicerie ou supérette (annuaire : 2) ; **dans OSM, pas sur le site : primeur** · absents d'OSM : presse (annuaire : 1), pressing (annuaire : 1)
+- Joyeuse, paliers de temps différents : dermatologue site 26 min / IGN 34 min (3 pts × 0.80 → 0.60) ; pediatre site 24 min / IGN 31 min (3 pts × 0.80 → 0.60) ; pneumologue site 26 min / IGN 34 min (1 pts × 0.80 → 0.60)
+- Aléria : absents d'OSM : primeur · absents d'OSM : coiffeur, fleuriste, presse ; **dans OSM, pas sur le site : pressing**
+- Aléria, paliers de temps différents : ophtalmologue site 44 min / IGN 46 min (5 pts × 0.60 → 0.40) ; gynecologue site 56 min / IGN 94 min (5 pts × 0.40 → 0.00) ; cardiologue site 44 min / IGN 46 min (5 pts × 0.60 → 0.40) ; dermatologue site 37 min / IGN 49 min (3 pts × 0.60 → 0.40) ; orl site 56 min / IGN 99 min (2 pts × 0.40 → 0.00) ; gastro site 67 min / IGN 110 min (1 pts × 0.20 → 0.00) ; pneumologue site 56 min / IGN 99 min (1 pts × 0.40 → 0.00)
+- Remoulins : absents d'OSM : boucherie (annuaire : 2), autres alimentaires (annuaire : 2) ; **dans OSM, pas sur le site : primeur, boissons** · absents d'OSM : presse (annuaire : 2), pressing (annuaire : 1)
+- Remoulins, paliers de temps différents : cinema site 19 min / IGN 27 min (30 pts × 0.75 → 0.50) ; spectacle site 18 min / IGN 21 min (20 pts × 0.75 → 0.50)
+
+## 3. Moins de 500 habitants, 1 % par réglage : les 3 moins peuplées
+
+### commerces — 18246 communes, 1 % = 182, de 90 à 60 (280 à ce niveau ou au-delà)
+
+- Curel (04, 04067), 65 hab. : commerces 60 · site : {'boulangerie': 1, 'épicerie ou supérette': 1} · OSM 0 {'boulangerie': 0, 'épicerie ou supérette': 0, 'boucherie': 0, 'primeur': 0, 'autres alimentaires': 0, 'poissonnerie': 0, 'boissons': 0} · absents d'OSM : boulangerie (annuaire : 0), épicerie ou supérette (annuaire : 1) · **autre côté de 30, 60** · OSM : 
+- Hœdic (56, 56085), 104 hab. : commerces 60 · site : {'boulangerie': 1, 'épicerie ou supérette': 1} · OSM 60 {'boulangerie': 1, 'épicerie ou supérette': 1, 'boucherie': 0, 'primeur': 0, 'autres alimentaires': 0, 'poissonnerie': 0, 'boissons': 0} ·  · même côté · OSM : boulangerie : Le Fourn'île ; poste : (sans nom) ; restaurant : Au Jardin d'Augusta ; restaurant : Chez jean-Paul ; épicerie ou supérette : Cocci Market
+- Béhagnies (62, 62103), 114 hab. : commerces 60 · site : {'boulangerie': 1, 'épicerie ou supérette': 1} · OSM 40 {'boulangerie': 1, 'épicerie ou supérette': 0, 'boucherie': 0, 'primeur': 1, 'autres alimentaires': 0, 'poissonnerie': 0, 'boissons': 0} · absents d'OSM : épicerie ou supérette (annuaire : 1) ; **dans OSM, pas sur le site : primeur** · **autre côté de 60** · OSM : boulangerie : Boulangerie Deruy ; primeur : Ferme Augustine
+
+### restaurants — 18246 communes, 1 % = 182, de 26 à 3 (271 à ce niveau ou au-delà)
+
+- Le Mont-Saint-Michel (50, 50353), 23 hab. : restaurants 9 · site : {'5610A': 9, '5610B': 0, '5610C': 5, 'autre': 0} · OSM 4 restaurants (+ 1 rapides) · même côté · OSM : restaurant : La digue ; restaurant : Le Relais du Roy ; restaurant : Mercure Le Pré salé ; restaurant : Restaurant Le Pré Salé
+- Germ (65, 65199), 33 hab. : restaurants 10 · site : {'5610A': 10, '5610B': 0, '5610C': 4, 'autre': 0} · OSM 5 restaurants (+ 1 rapides) · **autre côté de 10** · OSM : restaurant : (sans nom) ; restaurant : (sans nom) ; restaurant : La flamme ; restaurant : Le Cabanou ; restaurant : Snack bar Les Silènes
+- Gouaux-de-Larboust (31, 31221), 40 hab. : restaurants 3 · site : {'5610A': 3, '5610B': 0, '5610C': 0, 'autre': 0} · OSM 5 restaurants (+ 0 rapides) · même côté · OSM : restaurant : La Planche ; restaurant : Le Schuss ; restaurant : Le Yéti ; restaurant : Les Mirtilles ; restaurant : Mountain Burger
+
+### services — 18246 communes, 1 % = 182, de 75 à 40 (625 à ce niveau ou au-delà)
+
+- Prats-de-Sournia (66, 66151), 76 hab. : services 40 · site : {'poste': 1, 'coiffeur': 1} · OSM 20 {'poste': 1, 'coiffeur': 0, 'banque': 0, 'fleuriste': 0, 'quincaillerie': 0, 'presse': 0, 'librairie': 0, 'pressing': 0, 'optique': 0} · absents d'OSM : coiffeur (annuaire : 1) · **autre côté de 30** · OSM : poste : Prats De Sournia
+- Le Puley (71, 71363), 79 hab. : services 40 · site : {'poste': 1, 'coiffeur': 1} · OSM 20 {'poste': 1, 'coiffeur': 0, 'banque': 0, 'fleuriste': 0, 'quincaillerie': 0, 'presse': 0, 'librairie': 0, 'pressing': 0, 'optique': 0} · absents d'OSM : coiffeur (annuaire : 1) · **autre côté de 30** · OSM : poste : Le Puley ; restaurant : La Clef des Champs
+- Partinello (2A, 2A203), 94 hab. : services 40 · site : {'poste': 1, 'coiffeur': 1} · OSM 20 {'poste': 1, 'coiffeur': 0, 'banque': 0, 'fleuriste': 0, 'quincaillerie': 0, 'presse': 0, 'librairie': 0, 'pressing': 0, 'optique': 0} · absents d'OSM : coiffeur · **autre côté de 30** · OSM : poste : Agence Communale ; restaurant : Aria Marina ; restaurant : U Caspiu ; épicerie ou supérette : (sans nom) ; épicerie ou supérette : A Funtanella
+
+### culture — 18242 communes, 1 % = 182, de 100 à 95 (206 à ce niveau ou au-delà)
+
+- Villerserine (39, 39568), 33 hab. : culture 96 · IGN 93 · même côté · site/IGN : cinéma 8/8 min (Cine Comte, Poligny) ; bibliothèque 8/8 min (Médiathèque Bernard Clavel, Poligny) ; spectacle 5/5 min (Le Moulin De Brainans, Brainans) ; exposition 10/11 min (Musée Municipal, Poligny) ; conservatoire 22/27 min (Conservatoire, Lons-Le-Saunier) ; patrimoine 15/14 min (Parc Du Château D’Arlay Et Jardin Des Je, Arlay)
+- Armentieux (32, 32008), 73 hab. : culture 96 · IGN 95 · même côté · site/IGN : cinéma 10/9 min (Cine Jim 32, Marciac) ; bibliothèque 8/7 min (Marciac, Marciac) ; spectacle 6/5 min (Compagnie De La Rose / Théâtre Les 7 Cha, Auriébat) ; exposition 9/7 min (Musée Joseph Abeilhe, Marciac) ; conservatoire 39/49 min (Conservatoire, Tarbes) ; patrimoine 10/10 min (Jardin De La Seigneurie, Maubourguet)
+- Arabaux (09, 09013), 79 hab. : culture 96 · IGN 81 · même côté · site/IGN : cinéma 7/8 min (Rex, Foix) ; bibliothèque 9/11 min (Médiathèque De Foix, Foix) ; spectacle 9/11 min (Estive - Scène Nationale De Foix Et De L, Foix) ; exposition 9/11 min (Musée Départemental De L'Ariège, Foix) ; conservatoire 8/10 min (École De Musique Et De Théâtre, Foix) ; patrimoine 35/38 min (Parc Aux Bambous, Lapenne)
+
+### soins — 18239 communes, 1 % = 182, de 99 à 82 (191 à ce niveau ou au-delà)
+
+- Cardo-Torgia (2A, 2A064), 32 hab. : soins 83 (APL 46.8 + temps 36.4) · IGN 80 (temps 33.2) · même côté · rangs Drees {'generalistes': 89.83, 'dentistes': 93.48, 'infirmiers': 99.92, 'kines': 99.97} · pharmacie 2/3 min (Santa-Maria-Siché)
+- Gibercourt (02, 02345), 37 hab. : soins 82 (APL 37.06 + temps 45.0) · IGN 77 (temps 40.2) · même côté · rangs Drees {'generalistes': 81.08, 'dentistes': 62.17, 'infirmiers': 88.29, 'kines': 34.92} · pharmacie 6/6 min (Montescourt-Lizerolles)
+- Saint-Rome (31, 31514), 57 hab. : soins 85 (APL 39.8 + temps 45.6) · IGN 85 (temps 45.6) · même côté · rangs Drees {'generalistes': 92.28, 'dentistes': 58.36, 'infirmiers': 68.27, 'kines': 81.37} · pharmacie 6/7 min (Villefranche-De-Lauragais)
+
+### age — 18246 communes, 1 % = 182, de 283 à 354 (183 à ce niveau ou au-delà)
+
+- Baulny (55, 55033), 19 hab. : age 302 · voir T0d-insee-age.txt
+- Le Ménil-Vicomte (61, 61272), 29 hab. : age 302 · voir T0d-insee-age.txt
+- Gondrexon (54, 54233), 31 hab. : age 350 · voir T0d-insee-age.txt
+
+## 4. Villages à 100 (ou presque) en culture et en soins
+
+- Comberjon (70166), 141 hab. : culture 100 / IGN 89 (même côté) · soins 86 (APL 38.64 + temps 47.8) / IGN 83 (même côté) · rangs Drees {'generalistes': 92.09, 'dentistes': 79.54, 'infirmiers': 46.71, 'kines': 59.9} · dans la commune : commerces 0, services 0, restaurants 0 · culture site/IGN min : cinéma 6/8 (Vesoul) ; bibliothèque 3/5 (Colombier) ; spectacle 7/11 (Vesoul) ; exposition 8/12 (Vesoul) ; conservatoire 7/11 (Vesoul) ; patrimoine 8/11 (Vesoul)
+- Coulevon (70179), 176 hab. : culture 100 / IGN 96 (même côté) · soins 83 (APL 34.59 + temps 48.8) / IGN 83 (même côté) · rangs Drees {'generalistes': 78.69, 'dentistes': 79.54, 'infirmiers': 42.43, 'kines': 54.36} · dans la commune : commerces 0, services 0, restaurants 0 · culture site/IGN min : cinéma 3/4 (Vesoul) ; bibliothèque 3/3 (Vesoul) ; spectacle 6/9 (Vesoul) ; exposition 6/11 (Vesoul) ; conservatoire 6/9 (Vesoul) ; patrimoine 6/10 (Vesoul)
+- La Boissière (14082), 187 hab. : culture 100 / IGN 83 (même côté) · soins 64 (APL 19.01 + temps 45.2) / IGN 63 (même côté) · rangs Drees {'generalistes': 29.46, 'dentistes': 63.11, 'infirmiers': 41.82, 'kines': 23.01} · dans la commune : commerces 30, services 20, restaurants 0 · culture site/IGN min : cinéma 10/12 (Lisieux) ; bibliothèque 9/10 (Cambremer) ; spectacle 10/11 (Beuvillers) ; exposition 8/11 (Lisieux) ; conservatoire 10/13 (Lisieux) ; patrimoine 9/8 (Cambremer)
+- Krautwiller (67249), 220 hab. : culture 90 / IGN 90 (même côté) · soins 99 (APL 49.15 + temps 50.0) / IGN 98 (même côté) · rangs Drees {'generalistes': 98.71, 'dentistes': 99.67, 'infirmiers': 96.04, 'kines': 98.12} · dans la commune : commerces 0, services 20, restaurants 0 · culture site/IGN min : cinéma 3/4 (Brumath) ; bibliothèque 4/5 (Brumath) ; spectacle 13/17 (Haguenau) ; exposition 13/18 (Haguenau) ; conservatoire 18/20 (Strasbourg) ; patrimoine 5/8 (Brumath)
+- Rottelsheim (67417), 301 hab. : culture 90 / IGN 89 (même côté) · soins 98 (APL 48.86 + temps 49.0) / IGN 94 (même côté) · rangs Drees {'generalistes': 98.03, 'dentistes': 99.64, 'infirmiers': 95.21, 'kines': 97.37} · dans la commune : commerces 30, services 0, restaurants 1 · culture site/IGN min : cinéma 7/8 (Brumath) ; bibliothèque 6/8 (Brumath) ; spectacle 11/15 (Haguenau) ; exposition 11/16 (Haguenau) ; conservatoire 20/21 (Strasbourg) ; patrimoine 7/9 (Brumath)
+- Escobecques (59208), 302 hab. : culture 100 / IGN 89 (même côté) · soins 97 (APL 46.6 + temps 50.0) / IGN 92 (même côté) · rangs Drees {'generalistes': 99.13, 'dentistes': 80.33, 'infirmiers': 88.31, 'kines': 99.03} · dans la commune : commerces 0, services 0, restaurants 0 · culture site/IGN min : cinéma 7/10 (Santes) ; bibliothèque 2/1 (Escobecques) ; spectacle 10/14 (Lille) ; exposition 10/13 (Fromelles) ; conservatoire 10/18 (Loos) ; patrimoine 10/15 (Houplin-Ancoisne)
+
+## Comptes
+
+7 connues : 2 commune(s) avec au moins un drapeau sur 7
+    Mende : soins **autre côté de 75** (IGN)
+    Saint-Véran : restaurants **autre côté de 10** (OSM en a plus)
+10 premières : 4 commune(s) avec au moins un drapeau sur 10
+    Mably : commerces **autre côté de 60, 75** (OSM en a moins) ; services **autre côté de 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN)
+    Espalion : culture **autre côté de 75** (IGN)
+    Champniers : commerces **autre côté de 60, 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN) ; culture **autre côté de 75** (IGN)
+    Farébersviller : restaurants **autre côté de 10** (OSM en a moins) ; culture **autre côté de 75** (IGN)
+10 moins peuplées : 8 commune(s) avec au moins un drapeau sur 10
+    Cargèse : services **autre côté de 60, 75** (OSM en a moins)
+    Saint-Émilion : commerces **autre côté de 60, 75** (OSM en a moins) ; services **autre côté de 60, 75** (OSM en a moins)
+    Vieux-Boucau-les-Bains : culture **autre côté de 75** (IGN)
+    Saint-Florent : culture **autre côté de 75** (IGN)
+    Font-Romeu-Odeillo-Via : commerces **autre côté de 75** (OSM en a moins)
+    Joyeuse : commerces **autre côté de 75** (OSM en a moins) ; restaurants **autre côté de 10** (OSM en a moins) ; soins **autre côté de 75** (IGN)
+    Aléria : services **autre côté de 60, 75** (OSM en a moins)
+    Remoulins : services **autre côté de 75** (OSM en a moins) ; culture **autre côté de 75** (IGN)

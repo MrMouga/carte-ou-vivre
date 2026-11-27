@@ -1,0 +1,13 @@
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+toutes les communes habitées : 34740 communes ; avec un coiffeur (A501) : 15969 ; dont le coiffeur est le seul service compté (note 20) : 4226 ; dont la note est 40 = poste + coiffeur : 3701
+    passent la pastille 30 grâce aux 20 points du coiffeur : 4811
+    passent la pastille 60 grâce aux 20 points du coiffeur : 2136
+    passent la pastille 75 grâce aux 20 points du coiffeur : 2149
+moins de 500 habitants : 18246 communes ; avec un coiffeur (A501) : 2917 ; dont le coiffeur est le seul service compté (note 20) : 2151 ; dont la note est 40 = poste + coiffeur : 521
+    passent la pastille 30 grâce aux 20 points du coiffeur : 657
+    passent la pastille 60 grâce aux 20 points du coiffeur : 10
+    passent la pastille 75 grâce aux 20 points du coiffeur : 1
+500 à 1 999 habitants : 11097 communes ; avec un coiffeur (A501) : 7689 ; dont le coiffeur est le seul service compté (note 20) : 1994 ; dont la note est 40 = poste + coiffeur : 2762
+    passent la pastille 30 grâce aux 20 points du coiffeur : 3493
+    passent la pastille 60 grâce aux 20 points du coiffeur : 682
+    passent la pastille 75 grâce aux 20 points du coiffeur : 287

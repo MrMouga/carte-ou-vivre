@@ -1,0 +1,4023 @@
+{
+ "32013": {
+  "nom": "Auch",
+  "population": 22428,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 254,
+  "date_osm": "2026-11-27T21:33:34Z",
+  "heure": "2026-11-27 22:34:42",
+  "commerces_site": 100,
+  "commerces_osm": 85,
+  "commerces_osm_avec_supermarche": 85,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 42,
+  "restaurants_osm": 34,
+  "restauration_rapide_osm": 11,
+  "supermarches_osm": 7,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 12,
+    "épicerie ou supérette": 7,
+    "boucherie": 3,
+    "primeur": 0,
+    "autres alimentaires": 4,
+    "poissonnerie": 0,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 13,
+    "banque": 14,
+    "fleuriste": 6,
+    "quincaillerie": 5,
+    "presse": 4,
+    "librairie": 4,
+    "pressing": 3,
+    "optique": 6
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 17,
+    "épicerie ou supérette": 19,
+    "boucherie": 10,
+    "primeur": 3,
+    "autres alimentaires": 8,
+    "poissonnerie": 1,
+    "boissons": 4
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 46,
+    "banque": 16,
+    "fleuriste": 9,
+    "quincaillerie": 6,
+    "presse": 4,
+    "librairie": 3,
+    "pressing": 4,
+    "optique": 14
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "76351": {
+  "nom": "Le Havre",
+  "population": 166687,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 1461,
+  "date_osm": "2026-11-27T21:33:34Z",
+  "heure": "2026-11-27 22:35:23",
+  "commerces_site": 100,
+  "commerces_osm": 100,
+  "commerces_osm_avec_supermarche": 100,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 255,
+  "restaurants_osm": 207,
+  "restauration_rapide_osm": 110,
+  "supermarches_osm": 25,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 78,
+    "épicerie ou supérette": 66,
+    "boucherie": 29,
+    "primeur": 11,
+    "autres alimentaires": 32,
+    "poissonnerie": 4,
+    "boissons": 13
+   },
+   "services": {
+    "poste": 20,
+    "coiffeur": 115,
+    "banque": 52,
+    "fleuriste": 17,
+    "quincaillerie": 12,
+    "presse": 24,
+    "librairie": 11,
+    "pressing": 19,
+    "optique": 26
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 134,
+    "épicerie ou supérette": 95,
+    "boucherie": 34,
+    "primeur": 17,
+    "autres alimentaires": 35,
+    "poissonnerie": 7,
+    "boissons": 16
+   },
+   "services": {
+    "poste": 19,
+    "coiffeur": 216,
+    "banque": 59,
+    "fleuriste": 25,
+    "quincaillerie": 8,
+    "presse": 17,
+    "librairie": 12,
+    "pressing": 19,
+    "optique": 34
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "85194": {
+  "nom": "Les Sables-d'Olonne",
+  "population": 49603,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 761,
+  "date_osm": "2026-11-27T21:34:36Z",
+  "heure": "2026-11-27 22:36:13",
+  "commerces_site": 100,
+  "commerces_osm": 100,
+  "commerces_osm_avec_supermarche": 100,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 129,
+  "restaurants_osm": 122,
+  "restauration_rapide_osm": 31,
+  "supermarches_osm": 15,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 33,
+    "épicerie ou supérette": 7,
+    "boucherie": 9,
+    "primeur": 2,
+    "autres alimentaires": 25,
+    "poissonnerie": 4,
+    "boissons": 13
+   },
+   "services": {
+    "poste": 6,
+    "coiffeur": 49,
+    "banque": 26,
+    "fleuriste": 18,
+    "quincaillerie": 4,
+    "presse": 9,
+    "librairie": 6,
+    "pressing": 8,
+    "optique": 15
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 47,
+    "épicerie ou supérette": 22,
+    "boucherie": 23,
+    "primeur": 10,
+    "autres alimentaires": 18,
+    "poissonnerie": 14,
+    "boissons": 8
+   },
+   "services": {
+    "poste": 6,
+    "coiffeur": 86,
+    "banque": 25,
+    "fleuriste": 19,
+    "quincaillerie": 3,
+    "presse": 10,
+    "librairie": 7,
+    "pressing": 5,
+    "optique": 21
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "48095": {
+  "nom": "Mende",
+  "population": 12464,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 136,
+  "date_osm": "2026-11-27T21:35:36Z",
+  "heure": "2026-11-27 22:36:52",
+  "commerces_site": 100,
+  "commerces_osm": 100,
+  "commerces_osm_avec_supermarche": 100,
+  "services_site": 100,
+  "services_osm": 90,
+  "restaurants_site": 22,
+  "restaurants_osm": 20,
+  "restauration_rapide_osm": 5,
+  "supermarches_osm": 4,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 9,
+    "épicerie ou supérette": 4,
+    "boucherie": 2,
+    "primeur": 1,
+    "autres alimentaires": 6,
+    "poissonnerie": 1,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 8,
+    "banque": 8,
+    "fleuriste": 3,
+    "quincaillerie": 4,
+    "presse": 0,
+    "librairie": 1,
+    "pressing": 2,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 11,
+    "épicerie ou supérette": 5,
+    "boucherie": 5,
+    "primeur": 2,
+    "autres alimentaires": 7,
+    "poissonnerie": 1,
+    "boissons": 3
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 17,
+    "banque": 10,
+    "fleuriste": 5,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 2,
+    "pressing": 4,
+    "optique": 6
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "74056": {
+  "nom": "Chamonix-Mont-Blanc",
+  "population": 8705,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 335,
+  "date_osm": "2026-11-27T21:36:35Z",
+  "heure": "2026-11-27 22:37:25",
+  "commerces_site": 85,
+  "commerces_osm": 85,
+  "commerces_osm_avec_supermarche": 85,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 104,
+  "restaurants_osm": 108,
+  "restauration_rapide_osm": 19,
+  "supermarches_osm": 8,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 15,
+    "épicerie ou supérette": 8,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 11,
+    "poissonnerie": 0,
+    "boissons": 5
+   },
+   "services": {
+    "poste": 5,
+    "coiffeur": 5,
+    "banque": 9,
+    "fleuriste": 1,
+    "quincaillerie": 2,
+    "presse": 3,
+    "librairie": 3,
+    "pressing": 6,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 17,
+    "épicerie ou supérette": 14,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 5,
+    "poissonnerie": 0,
+    "boissons": 6
+   },
+   "services": {
+    "poste": 4,
+    "coiffeur": 14,
+    "banque": 12,
+    "fleuriste": 5,
+    "quincaillerie": 1,
+    "presse": 2,
+    "librairie": 4,
+    "pressing": 4,
+    "optique": 6
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "05157": {
+  "nom": "Saint-Véran",
+  "population": 160,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 23,
+  "date_osm": "2026-11-27T21:36:35Z",
+  "heure": "2026-11-27 22:38:05",
+  "commerces_site": 30,
+  "commerces_osm": 30,
+  "commerces_osm_avec_supermarche": 30,
+  "services_site": 20,
+  "services_osm": 20,
+  "restaurants_site": 9,
+  "restaurants_osm": 11,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 2,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": [
+   "poste : La Poste",
+   "restaurant : (sans nom)",
+   "restaurant : Auberge Costebelle",
+   "restaurant : L'Aigle Blanche",
+   "restaurant : La Fougagno",
+   "restaurant : La Gratinée",
+   "restaurant : La Marmotte",
+   "restaurant : Le Bistrot d'en Ô",
+   "restaurant : Le Bouticari",
+   "restaurant : Le Pain De Sucre",
+   "restaurant : Rocca Bianca",
+   "restaurant : Ô'2040",
+   "épicerie ou supérette : La Carotto"
+  ]
+ },
+ "33063": {
+  "nom": "Bordeaux",
+  "population": 267991,
+  "pourquoi": [
+   "connue"
+  ],
+  "elements": 4214,
+  "date_osm": "2026-11-27T21:37:35Z",
+  "heure": "2026-11-27 22:38:51",
+  "commerces_site": 100,
+  "commerces_osm": 100,
+  "commerces_osm_avec_supermarche": 100,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 953,
+  "restaurants_osm": 840,
+  "restauration_rapide_osm": 301,
+  "supermarches_osm": 56,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 176,
+    "épicerie ou supérette": 167,
+    "boucherie": 54,
+    "primeur": 31,
+    "autres alimentaires": 128,
+    "poissonnerie": 20,
+    "boissons": 59
+   },
+   "services": {
+    "poste": 29,
+    "coiffeur": 288,
+    "banque": 110,
+    "fleuriste": 55,
+    "quincaillerie": 18,
+    "presse": 50,
+    "librairie": 37,
+    "pressing": 73,
+    "optique": 77
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 213,
+    "épicerie ou supérette": 178,
+    "boucherie": 63,
+    "primeur": 24,
+    "autres alimentaires": 88,
+    "poissonnerie": 20,
+    "boissons": 78
+   },
+   "services": {
+    "poste": 29,
+    "coiffeur": 470,
+    "banque": 141,
+    "fleuriste": 75,
+    "quincaillerie": 14,
+    "presse": 60,
+    "librairie": 37,
+    "pressing": 56,
+    "optique": 88
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "42127": {
+  "nom": "Mably",
+  "population": 7233,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 59,
+  "date_osm": "2026-11-27T21:37:35Z",
+  "heure": "2026-11-27 22:39:28",
+  "commerces_site": 95,
+  "commerces_osm": 35,
+  "commerces_osm_avec_supermarche": 65,
+  "services_site": 80,
+  "services_osm": 65,
+  "restaurants_site": 10,
+  "restaurants_osm": 6,
+  "restauration_rapide_osm": 4,
+  "supermarches_osm": 6,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 1,
+    "banque": 0,
+    "fleuriste": 2,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 2,
+    "épicerie ou supérette": 2,
+    "boucherie": 2,
+    "primeur": 1,
+    "autres alimentaires": 3,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 8,
+    "banque": 0,
+    "fleuriste": 6,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 0,
+    "optique": 4
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 75)",
+  "cote_services": "AUTRE CÔTÉ (pastille 75)",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": []
+ },
+ "12096": {
+  "nom": "Espalion",
+  "population": 4605,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 116,
+  "date_osm": "2026-11-27T21:38:36Z",
+  "heure": "2026-11-27 22:40:13",
+  "commerces_site": 90,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 95,
+  "services_osm": 100,
+  "restaurants_site": 11,
+  "restaurants_osm": 13,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 7,
+    "épicerie ou supérette": 4,
+    "boucherie": 5,
+    "primeur": 1,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 8,
+    "banque": 6,
+    "fleuriste": 5,
+    "quincaillerie": 2,
+    "presse": 2,
+    "librairie": 1,
+    "pressing": 1,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 5,
+    "épicerie ou supérette": 5,
+    "boucherie": 5,
+    "primeur": 1,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 10,
+    "banque": 7,
+    "fleuriste": 2,
+    "quincaillerie": 1,
+    "presse": 3,
+    "librairie": 1,
+    "pressing": 0,
+    "optique": 3
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "31451": {
+  "nom": "Revel",
+  "population": 9762,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 115,
+  "date_osm": "2026-11-27T21:47:47Z",
+  "heure": "2026-11-27 22:48:52",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 21,
+  "restaurants_osm": 17,
+  "restauration_rapide_osm": 6,
+  "supermarches_osm": 7,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 9,
+    "épicerie ou supérette": 1,
+    "boucherie": 5,
+    "primeur": 3,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 8,
+    "banque": 4,
+    "fleuriste": 3,
+    "quincaillerie": 2,
+    "presse": 2,
+    "librairie": 2,
+    "pressing": 2,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 14,
+    "épicerie ou supérette": 6,
+    "boucherie": 7,
+    "primeur": 3,
+    "autres alimentaires": 3,
+    "poissonnerie": 1,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 19,
+    "banque": 11,
+    "fleuriste": 7,
+    "quincaillerie": 3,
+    "presse": 3,
+    "librairie": 1,
+    "pressing": 3,
+    "optique": 5
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "88413": {
+  "nom": "Saint-Dié-des-Vosges",
+  "population": 19251,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 361,
+  "date_osm": "2026-11-27T21:47:47Z",
+  "heure": "2026-11-27 22:49:30",
+  "commerces_site": 90,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 90,
+  "services_osm": 100,
+  "restaurants_site": 30,
+  "restaurants_osm": 37,
+  "restauration_rapide_osm": 16,
+  "supermarches_osm": 12,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 11,
+    "épicerie ou supérette": 10,
+    "boucherie": 3,
+    "primeur": 0,
+    "autres alimentaires": 4,
+    "poissonnerie": 1,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 25,
+    "banque": 10,
+    "fleuriste": 6,
+    "quincaillerie": 2,
+    "presse": 5,
+    "librairie": 2,
+    "pressing": 5,
+    "optique": 7
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 18,
+    "épicerie ou supérette": 10,
+    "boucherie": 5,
+    "primeur": 0,
+    "autres alimentaires": 10,
+    "poissonnerie": 1,
+    "boissons": 3
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 42,
+    "banque": 11,
+    "fleuriste": 7,
+    "quincaillerie": 0,
+    "presse": 4,
+    "librairie": 2,
+    "pressing": 2,
+    "optique": 8
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "87154": {
+  "nom": "Saint-Junien",
+  "population": 11415,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 243,
+  "date_osm": "2026-11-27T21:42:49Z",
+  "heure": "2026-11-27 22:43:58",
+  "commerces_site": 90,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 15,
+  "restaurants_osm": 22,
+  "restauration_rapide_osm": 8,
+  "supermarches_osm": 6,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 11,
+    "épicerie ou supérette": 8,
+    "boucherie": 3,
+    "primeur": 0,
+    "autres alimentaires": 4,
+    "poissonnerie": 1,
+    "boissons": 5
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 17,
+    "banque": 8,
+    "fleuriste": 6,
+    "quincaillerie": 5,
+    "presse": 2,
+    "librairie": 4,
+    "pressing": 5,
+    "optique": 7
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 15,
+    "épicerie ou supérette": 3,
+    "boucherie": 5,
+    "primeur": 0,
+    "autres alimentaires": 6,
+    "poissonnerie": 1,
+    "boissons": 3
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 21,
+    "banque": 8,
+    "fleuriste": 4,
+    "quincaillerie": 3,
+    "presse": 1,
+    "librairie": 2,
+    "pressing": 3,
+    "optique": 6
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "16078": {
+  "nom": "Champniers",
+  "population": 5281,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 166,
+  "date_osm": "2026-11-27T21:43:50Z",
+  "heure": "2026-11-27 22:44:51",
+  "commerces_site": 85,
+  "commerces_osm": 50,
+  "commerces_osm_avec_supermarche": 80,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 11,
+  "restaurants_osm": 9,
+  "restauration_rapide_osm": 3,
+  "supermarches_osm": 6,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 2,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 1,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 2,
+    "banque": 1,
+    "fleuriste": 4,
+    "quincaillerie": 6,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 1,
+    "optique": 6
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 6,
+    "épicerie ou supérette": 2,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 14,
+    "banque": 1,
+    "fleuriste": 4,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 3,
+    "optique": 5
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": []
+ },
+ "09122": {
+  "nom": "Foix",
+  "population": 9934,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 188,
+  "date_osm": "2026-11-27T21:51:46Z",
+  "heure": "2026-11-27 22:53:22",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 100,
+  "services_osm": 90,
+  "restaurants_site": 29,
+  "restaurants_osm": 33,
+  "restauration_rapide_osm": 14,
+  "supermarches_osm": 7,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 9,
+    "épicerie ou supérette": 5,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 1,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 10,
+    "banque": 6,
+    "fleuriste": 3,
+    "quincaillerie": 3,
+    "presse": 0,
+    "librairie": 4,
+    "pressing": 4,
+    "optique": 3
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 15,
+    "épicerie ou supérette": 6,
+    "boucherie": 4,
+    "primeur": 1,
+    "autres alimentaires": 2,
+    "poissonnerie": 2,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 25,
+    "banque": 11,
+    "fleuriste": 4,
+    "quincaillerie": 2,
+    "presse": 1,
+    "librairie": 3,
+    "pressing": 2,
+    "optique": 5
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "43157": {
+  "nom": "Le Puy-en-Velay",
+  "population": 18540,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 478,
+  "date_osm": "2026-11-27T21:55:50Z",
+  "heure": "2026-11-27 22:57:31",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 65,
+  "restaurants_osm": 86,
+  "restauration_rapide_osm": 23,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 18,
+    "épicerie ou supérette": 15,
+    "boucherie": 12,
+    "primeur": 0,
+    "autres alimentaires": 16,
+    "poissonnerie": 1,
+    "boissons": 6
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 41,
+    "banque": 15,
+    "fleuriste": 6,
+    "quincaillerie": 1,
+    "presse": 3,
+    "librairie": 5,
+    "pressing": 5,
+    "optique": 7
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 25,
+    "épicerie ou supérette": 19,
+    "boucherie": 11,
+    "primeur": 1,
+    "autres alimentaires": 12,
+    "poissonnerie": 1,
+    "boissons": 5
+   },
+   "services": {
+    "poste": 4,
+    "coiffeur": 53,
+    "banque": 13,
+    "fleuriste": 7,
+    "quincaillerie": 2,
+    "presse": 8,
+    "librairie": 7,
+    "pressing": 6,
+    "optique": 7
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "55545": {
+  "nom": "Verdun",
+  "population": 16890,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 173,
+  "date_osm": "2026-11-27T21:56:50Z",
+  "heure": "2026-11-27 22:58:11",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 100,
+  "services_osm": 100,
+  "restaurants_site": 34,
+  "restaurants_osm": 28,
+  "restauration_rapide_osm": 10,
+  "supermarches_osm": 8,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 11,
+    "épicerie ou supérette": 4,
+    "boucherie": 3,
+    "primeur": 0,
+    "autres alimentaires": 3,
+    "poissonnerie": 1,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 5,
+    "banque": 8,
+    "fleuriste": 4,
+    "quincaillerie": 4,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 1,
+    "optique": 6
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 24,
+    "épicerie ou supérette": 8,
+    "boucherie": 3,
+    "primeur": 1,
+    "autres alimentaires": 7,
+    "poissonnerie": 1,
+    "boissons": 3
+   },
+   "services": {
+    "poste": 3,
+    "coiffeur": 37,
+    "banque": 12,
+    "fleuriste": 10,
+    "quincaillerie": 3,
+    "presse": 2,
+    "librairie": 2,
+    "pressing": 6,
+    "optique": 10
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "57207": {
+  "nom": "Farébersviller",
+  "population": 5224,
+  "pourquoi": [
+   "10 premières"
+  ],
+  "elements": 57,
+  "date_osm": "2026-11-27T21:56:50Z",
+  "heure": "2026-11-27 22:58:48",
+  "commerces_site": 85,
+  "commerces_osm": 80,
+  "commerces_osm_avec_supermarche": 80,
+  "services_site": 85,
+  "services_osm": 90,
+  "restaurants_site": 10,
+  "restaurants_osm": 9,
+  "restauration_rapide_osm": 5,
+  "supermarches_osm": 2,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 3,
+    "épicerie ou supérette": 1,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 3,
+    "banque": 2,
+    "fleuriste": 2,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 6,
+    "épicerie ou supérette": 1,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 8,
+    "banque": 2,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 2
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": []
+ },
+ "2A065": {
+  "nom": "Cargèse",
+  "population": 1150,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 42,
+  "date_osm": "2026-11-27T21:57:56Z",
+  "heure": "2026-11-27 22:59:40",
+  "commerces_site": 80,
+  "commerces_osm": 85,
+  "commerces_osm_avec_supermarche": 85,
+  "services_site": 85,
+  "services_osm": 40,
+  "restaurants_site": 15,
+  "restaurants_osm": 15,
+  "restauration_rapide_osm": 3,
+  "supermarches_osm": 3,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 1,
+    "quincaillerie": 0,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 3,
+    "épicerie ou supérette": 2,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 2,
+    "banque": 1,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Terra Corsa",
+   "boissons : A casa di gusto",
+   "boucherie : Maison Rossi",
+   "boulangerie : L'atelier des saveurs",
+   "fleuriste : Nathalie Fleurs",
+   "poste : Cargèse",
+   "presse : (sans nom)",
+   "restaurant : 20130",
+   "restaurant : A Cantina",
+   "restaurant : A Volta",
+   "restaurant : Aux deux cloches",
+   "restaurant : Bel Mare",
+   "restaurant : Casa di l'Artigiani",
+   "restaurant : Côté Port",
+   "restaurant : L'Agula Marina",
+   "restaurant : L'Ortu",
+   "restaurant : Le Cabanon de Charlotte",
+   "restaurant : Manhattan Café",
+   "restaurant : Maremmiese",
+   "restaurant : U Lustincone",
+   "restaurant : U Tragulinu",
+   "restaurant : U'Rasaghiu",
+   "supermarché : (sans nom)",
+   "supermarché : Carrefour Market",
+   "supermarché : Spar",
+   "épicerie ou supérette : Total"
+  ]
+ },
+ "63038": {
+  "nom": "Besse-et-Saint-Anastaise",
+  "population": 1442,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 129,
+  "date_osm": "2026-11-27T22:01:06Z",
+  "heure": "2026-11-27 23:02:20",
+  "commerces_site": 85,
+  "commerces_osm": 85,
+  "commerces_osm_avec_supermarche": 85,
+  "services_site": 90,
+  "services_osm": 95,
+  "restaurants_site": 21,
+  "restaurants_osm": 31,
+  "restauration_rapide_osm": 4,
+  "supermarches_osm": 2,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 8,
+    "épicerie ou supérette": 2,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 13,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 2,
+    "banque": 1,
+    "fleuriste": 5,
+    "quincaillerie": 1,
+    "presse": 2,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 9,
+    "épicerie ou supérette": 3,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 6,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 5,
+    "banque": 2,
+    "fleuriste": 3,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : (sans nom)",
+   "autres alimentaires : (sans nom)",
+   "autres alimentaires : Au bon coin de Gaby - Fromagerie Barbat",
+   "autres alimentaires : Chez Chantal",
+   "autres alimentaires : Domaine de Monat",
+   "autres alimentaires : Douceurs et Vitamines",
+   "autres alimentaires : Ferme de l'oiseau",
+   "autres alimentaires : La Ferme de Chaudefour",
+   "autres alimentaires : La Ferme de Ravel",
+   "autres alimentaires : Le Mazot Gourmand",
+   "autres alimentaires : Le refuge gourmand",
+   "autres alimentaires : Les Terres d'Auvergne",
+   "autres alimentaires : Salaisons du Sancy",
+   "banque : Crédit Agricole",
+   "boissons : Cave Vincent",
+   "boucherie : Ferme Hobéniche",
+   "boucherie : La charette",
+   "boulangerie : (sans nom)",
+   "boulangerie : (sans nom)",
+   "boulangerie : Boulangerie Ferreira",
+   "boulangerie : Boulangerie Florian Mestas",
+   "boulangerie : La Grignotte Bessarde",
+   "boulangerie : La grignote Bessard",
+   "boulangerie : Pâtisserie Chocolaterie lJuillard",
+   "boulangerie : À la reine Margot",
+   "coiffeur : Anne-Marie Verny",
+   "coiffeur : Les Ciseaux du Beffroy",
+   "fleuriste : (sans nom)",
+   "fleuriste : (sans nom)",
+   "fleuriste : (sans nom)",
+   "fleuriste : Au Muguet",
+   "fleuriste : Graine de fée",
+   "optique : Optic P. Braunhausen",
+   "poste : Besse-et-Saint-Anastaise",
+   "poste : Besse-et-Saint-Anastaise",
+   "presse : La Poterne",
+   "presse : Le Bessard",
+   "pressing : Laverie Sancy Snow",
+   "quincaillerie : BigMat",
+   "restaurant : Auberge de la Petite Ferme",
+   "restaurant : Auberge des Pèlerins",
+   "restaurant : Bar de la Gayme",
+   "restaurant : Brasserie Les Planches",
+   "restaurant : Chez Katie",
+   "restaurant : HoFlocon",
+   "restaurant : Hostellerie du Beffroy",
+   "restaurant : Hôtel La Gazelle",
+   "restaurant : Hôtel de la Providence et de la Poste",
+   "restaurant : L'Oustaou",
+   "restaurant : L'Oustaou",
+   "restaurant : La Bergerie",
+   "restaurant : La Ferme du Gelat",
+   "restaurant : La Grange à Ludo",
+   "restaurant : La Rando",
+   "restaurant : La Souillarde",
+   "restaurant : La Tanière des Loups",
+   "restaurant : La Tantine",
+   "restaurant : La Trattoria",
+   "restaurant : Le Baroudeur",
+   "restaurant : Le Bessard",
+   "restaurant : Le Bessoi",
+   "restaurant : Le Chalet",
+   "restaurant : Le Clos",
+   "restaurant : Le Paillaret",
+   "restaurant : Le Sancy",
+   "restaurant : Le slalom",
+   "restaurant : Les Fondu(e)s du Sancy",
+   "restaurant : Lou Cantou",
+   "restaurant : Mémé Joe",
+   "restaurant : Tourna bouta quo",
+   "supermarché : Auchan Supermarché",
+   "supermarché : Bio Massif",
+   "épicerie ou supérette : Proxi",
+   "épicerie ou supérette : Vival"
+  ]
+ },
+ "64485": {
+  "nom": "Saint-Jean-Pied-de-Port",
+  "population": 1479,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 101,
+  "date_osm": "2026-11-27T22:02:06Z",
+  "heure": "2026-11-27 23:03:14",
+  "commerces_site": 85,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 85,
+  "services_osm": 100,
+  "restaurants_site": 18,
+  "restaurants_osm": 20,
+  "restauration_rapide_osm": 2,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 6,
+    "épicerie ou supérette": 5,
+    "boucherie": 6,
+    "primeur": 0,
+    "autres alimentaires": 7,
+    "poissonnerie": 1,
+    "boissons": 4
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 5,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 1,
+    "pressing": 2,
+    "optique": 2
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 5,
+    "épicerie ou supérette": 6,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 7,
+    "banque": 4,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 1,
+    "pressing": 0,
+    "optique": 2
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Aguerria",
+   "autres alimentaires : Chocolaterie Laia",
+   "autres alimentaires : Crèmerie de Garazi",
+   "autres alimentaires : Gurmantia'K",
+   "autres alimentaires : L'Atelier du Chocolat",
+   "autres alimentaires : Les récoltes du monde",
+   "autres alimentaires : Maison Berthold",
+   "banque : Banque Populaire",
+   "banque : CIC",
+   "banque : Caisse d'Épargne",
+   "banque : Crédit Agricole",
+   "banque : Michel Inchauspé",
+   "boissons : Aihena",
+   "boissons : Brana",
+   "boissons : Caves \"Etxea\"",
+   "boissons : Sarl Étienne Brana",
+   "boucherie : Etxe Peio",
+   "boucherie : Gastellou",
+   "boucherie : Gastellou",
+   "boucherie : La ferme Elizaldia",
+   "boucherie : Madison Gastellou",
+   "boucherie : Pierre Oteiza",
+   "boulangerie : Barbier-Millox",
+   "boulangerie : La Petite Cuillère",
+   "boulangerie : Labeak",
+   "boulangerie : Les Cannelés du Pays Basque",
+   "boulangerie : Ogitegia",
+   "boulangerie : SARL Artizarre - Barbier Millox",
+   "coiffeur : Coiffure Babé",
+   "fleuriste : Fleurs Luro",
+   "librairie : Librairie ancienne",
+   "optique : Optique Errea",
+   "optique : Zure Begientzat",
+   "poissonnerie : Tinta",
+   "poste : Saint-Jean-Pied-de-Port",
+   "presse : Maison de la Presse",
+   "pressing : Lavomatic",
+   "pressing : Whash me",
+   "quincaillerie : Garicoix",
+   "restaurant : Amatto",
+   "restaurant : Café Ttipia",
+   "restaurant : Café de la Paix",
+   "restaurant : Comme a la maison",
+   "restaurant : Damico's",
+   "restaurant : Hurrup eta Klik",
+   "restaurant : Kantina",
+   "restaurant : Kuka",
+   "restaurant : La Vieille Auberge - Chez Dédé",
+   "restaurant : Le Chat Perché",
+   "restaurant : Le Kawa",
+   "restaurant : Le Relais de la Nive",
+   "restaurant : Lily Woks and Sushis",
+   "restaurant : Paxkal Oillarburu",
+   "restaurant : Pizza K",
+   "restaurant : Pizza One Garaxi",
+   "restaurant : Ramuntcho",
+   "restaurant : Restaurant Les Pyrénées",
+   "restaurant : Ziripot",
+   "restaurant : Zuharpeta",
+   "supermarché : Carrefour Market",
+   "épicerie ou supérette : Alimentation Paris",
+   "épicerie ou supérette : Etxea",
+   "épicerie ou supérette : Eztika",
+   "épicerie ou supérette : Le Relais des Mousquetaires",
+   "épicerie ou supérette : Relai des Mousquetaires"
+  ]
+ },
+ "33394": {
+  "nom": "Saint-Émilion",
+  "population": 1608,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 132,
+  "date_osm": "2026-11-27T22:02:06Z",
+  "heure": "2026-11-27 23:03:51",
+  "commerces_site": 80,
+  "commerces_osm": 55,
+  "commerces_osm_avec_supermarche": 85,
+  "services_site": 75,
+  "services_osm": 45,
+  "restaurants_site": 27,
+  "restaurants_osm": 25,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 2,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 0,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 5,
+    "poissonnerie": 0,
+    "boissons": 59
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 1,
+    "fleuriste": 0,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 6,
+    "épicerie ou supérette": 2,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 29
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 4,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Canelés",
+   "autres alimentaires : Chocolaterie Maëlig",
+   "autres alimentaires : Confitures Artisanales",
+   "autres alimentaires : Domaine Familial Gouzilh",
+   "autres alimentaires : Le Passage",
+   "banque : Crédit Agricole",
+   "boissons : (sans nom)",
+   "boissons : ... Vins",
+   "boissons : Amphoria Vinæ",
+   "boissons : Badon Wine Boutique",
+   "boissons : Bordeaux Classique",
+   "boissons : Boutique Wines",
+   "boissons : Cave de la Fontaine",
+   "boissons : Caveau des Vins",
+   "boissons : Caveau du Château Rozier",
+   "boissons : Cercle des Oenophiles",
+   "boissons : Château Beau-Séjour-Bécot",
+   "boissons : Château Cadet-Pontet",
+   "boissons : Château Cantenac",
+   "boissons : Château Clos Saint-Émilion Philippe",
+   "boissons : Château Haut Maillet",
+   "boissons : Château Haut Segottes",
+   "boissons : Château La Croix Meunier",
+   "boissons : Château Laniote",
+   "boissons : Château Pas de l'Ane",
+   "boissons : Château Pavie",
+   "boissons : Château Queyron Pindefleurs",
+   "boissons : Château la Grâce Dieu",
+   "boissons : Château la Grâce Dieu Les Menuts",
+   "boissons : Chäteau Cadet-Bon",
+   "boissons : Clos Fourtet",
+   "boissons : Clos des Menuts",
+   "boissons : Clos des jacobins",
+   "boissons : Comptoir des Vignobles",
+   "boissons : Direct Château",
+   "boissons : Etablissement Martin",
+   "boissons : L'Essentiel",
+   "boissons : L'Émilion",
+   "boissons : La Boutique du Tertre",
+   "boissons : La Cave du Marché",
+   "boissons : La Gaffelière",
+   "boissons : La Grande Cave",
+   "boissons : La Petite boutique",
+   "boissons : Le Cellier de Saint-Émilion",
+   "boissons : Le Cellier des Châteaux",
+   "boissons : Le Dôme",
+   "boissons : Le Jardin d'Amélie",
+   "boissons : Les Caves Natures",
+   "boissons : Les Caves de la Tour du Roy",
+   "boissons : Les Producteurs Associés",
+   "boissons : Les délices du Roy",
+   "boissons : Maison du vin",
+   "boissons : Marchand de Soif",
+   "boissons : Nicole Tapon",
+   "boissons : O Tour du 20",
+   "boissons : Orge et Terroir",
+   "boissons : Petit Gravet",
+   "boissons : Terres Millésimées",
+   "boissons : Union de Producteurs de Saint-Émilion",
+   "boissons : Vieux Chateau Vachon",
+   "boissons : Vignobles & Châteaux",
+   "boissons : Vini Shop",
+   "boissons : Why not ...",
+   "boissons : Will Wine",
+   "boissons : Établissements Lauret",
+   "boucherie : (sans nom)",
+   "boucherie : (sans nom)",
+   "boulangerie : Boulangerie Premier",
+   "boulangerie : Canelés Baillardran",
+   "boulangerie : Mie And Merlot",
+   "boulangerie : Mouliérac",
+   "poste : Saint-Émilion",
+   "quincaillerie : Point P",
+   "restaurant : Amélia - Canta",
+   "restaurant : Bar de la Poste",
+   "restaurant : Café Blanc",
+   "restaurant : Café Saigon",
+   "restaurant : Camille & Soufiane",
+   "restaurant : Chai Pascal",
+   "restaurant : Jambon Fromage",
+   "restaurant : L'Absolu",
+   "restaurant : L'Envers du Décor",
+   "restaurant : La Côte Braisee",
+   "restaurant : La Table 38",
+   "restaurant : La Terrasse Rouge",
+   "restaurant : Le Bis",
+   "restaurant : Le Bouchon",
+   "restaurant : Le Comptoir du Passage",
+   "restaurant : Le Jardin d'Amélie",
+   "restaurant : Le Tertre",
+   "restaurant : Le bouchon",
+   "restaurant : Le médiéval",
+   "restaurant : Les Giron' Dines",
+   "restaurant : Les délices du Roy",
+   "restaurant : Logis de la Cadène",
+   "restaurant : Pizzeria Le Vieux Lavoir",
+   "restaurant : Restaurant Le Clos du Roy",
+   "restaurant : Restovin",
+   "supermarché : Mercado de los domingos",
+   "supermarché : Utile"
+  ]
+ },
+ "40328": {
+  "nom": "Vieux-Boucau-les-Bains",
+  "population": 1685,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 125,
+  "date_osm": "2026-11-27T22:03:05Z",
+  "heure": "2026-11-27 23:04:31",
+  "commerces_site": 85,
+  "commerces_osm": 100,
+  "commerces_osm_avec_supermarche": 100,
+  "services_site": 80,
+  "services_osm": 85,
+  "restaurants_site": 29,
+  "restaurants_osm": 29,
+  "restauration_rapide_osm": 15,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 4,
+    "boucherie": 2,
+    "primeur": 1,
+    "autres alimentaires": 3,
+    "poissonnerie": 1,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 3,
+    "banque": 2,
+    "fleuriste": 1,
+    "quincaillerie": 0,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 7,
+    "épicerie ou supérette": 6,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 3,
+    "banque": 1,
+    "fleuriste": 0,
+    "quincaillerie": 1,
+    "presse": 2,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 1
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Artemeka",
+   "autres alimentaires : Bordevieille, la Grange au foie gras",
+   "autres alimentaires : Terres d'épices",
+   "banque : CIC",
+   "banque : Crédit Agricole",
+   "boissons : Distillerie Havion",
+   "boissons : O'Barricot",
+   "boucherie : Charles et Rachel Trimouillas",
+   "boucherie : Pascal et Lise Claveau",
+   "boulangerie : Le Pain de la Grange",
+   "boulangerie : Le Pain de la Grange",
+   "boulangerie : Lucas",
+   "boulangerie : Lucas",
+   "coiffeur : Anna Coiffure",
+   "coiffeur : L'atelier pour Elle et Lui",
+   "coiffeur : Salon du Port d'Albret",
+   "fleuriste : La grange Fleuriste",
+   "optique : Vieux-Boucau Optique",
+   "poissonnerie : Neptune",
+   "poste : La Poste",
+   "presse : Maison de la Presse",
+   "pressing : (sans nom)",
+   "primeur : Millau fruits et légumes",
+   "restaurant : Bimi Beach",
+   "restaurant : Café de la plage",
+   "restaurant : Cap'tain Bar",
+   "restaurant : Chez coco",
+   "restaurant : Chez cosa",
+   "restaurant : Crêperie Saint Jours",
+   "restaurant : Côté Sable",
+   "restaurant : Gypsy Kitchen",
+   "restaurant : Jack's Burger",
+   "restaurant : L'Emporté",
+   "restaurant : L'O.DI.CE",
+   "restaurant : L'instant",
+   "restaurant : La Crêperie",
+   "restaurant : La Crêperie du Pub",
+   "restaurant : La Dolce Vita",
+   "restaurant : La table de P'tit Ju",
+   "restaurant : Le Bistrot",
+   "restaurant : Le Calicoba",
+   "restaurant : Le Poisson Rouge",
+   "restaurant : Le Tivoli",
+   "restaurant : Le p'ti resto",
+   "restaurant : Le wharf",
+   "restaurant : Les Têtes d'Ail",
+   "restaurant : Lou Resto D'aqui",
+   "restaurant : Lumaa",
+   "restaurant : Miss côte",
+   "restaurant : Noolie’s Pizza",
+   "restaurant : Saudade",
+   "restaurant : Z'océane",
+   "supermarché : Spar",
+   "épicerie ou supérette : (sans nom)",
+   "épicerie ou supérette : Chez Darriau Y'a tout ce qu'il faut",
+   "épicerie ou supérette : Proxi",
+   "épicerie ou supérette : Spar"
+  ]
+ },
+ "2B298": {
+  "nom": "Saint-Florent",
+  "population": 1694,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 81,
+  "date_osm": "2026-11-27T22:04:05Z",
+  "heure": "2026-11-27 23:05:14",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 90,
+  "services_osm": 75,
+  "restaurants_site": 24,
+  "restaurants_osm": 14,
+  "restauration_rapide_osm": 4,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 3,
+    "épicerie ou supérette": 4,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 1,
+    "boissons": 3
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 3,
+    "fleuriste": 1,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 2,
+    "boucherie": 1,
+    "primeur": 3,
+    "autres alimentaires": 3,
+    "poissonnerie": 1,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 5,
+    "banque": 3,
+    "fleuriste": 2,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Fromagerie Olmeta",
+   "autres alimentaires : Le Quaie Des Bonbons",
+   "banque : AXA",
+   "banque : Crédit Agricole",
+   "banque : Société Générale",
+   "boissons : Boutique Aliso Rossi St Florent",
+   "boissons : Clos Teddi",
+   "boissons : Domine Gentille",
+   "boucherie : La Boucherie",
+   "boulangerie : Les Galets",
+   "boulangerie : Maestrali",
+   "boulangerie : U Nebbiusellu",
+   "coiffeur : Le Salon",
+   "fleuriste : Le Jardin de Manon",
+   "optique : Optique Balbi",
+   "poissonnerie : Poissonnere de St Christophe",
+   "poste : Poste de Saint-Florent",
+   "pressing : Laverie Révolution",
+   "restaurant : (sans nom)",
+   "restaurant : A Citadella",
+   "restaurant : Artacos",
+   "restaurant : Cala Roya",
+   "restaurant : Hotel Restaurant l'Europe",
+   "restaurant : L'Orizonte",
+   "restaurant : La Crique",
+   "restaurant : La Maison des Pizzas",
+   "restaurant : La roya",
+   "restaurant : Le four à pizza",
+   "restaurant : Pizzeria Aqua Dolce",
+   "restaurant : Restaurant de l’Europe",
+   "restaurant : Toi et Moi",
+   "restaurant : l’Auberge du Pêcheur",
+   "supermarché : Spar",
+   "épicerie ou supérette : Domarchi",
+   "épicerie ou supérette : Marché du Nebbiu",
+   "épicerie ou supérette : Produits Corse Angeli",
+   "épicerie ou supérette : Utile"
+  ]
+ },
+ "66124": {
+  "nom": "Font-Romeu-Odeillo-Via",
+  "population": 1762,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 59,
+  "date_osm": "2026-11-27T22:05:05Z",
+  "heure": "2026-11-27 23:05:56",
+  "commerces_site": 80,
+  "commerces_osm": 65,
+  "commerces_osm_avec_supermarche": 65,
+  "services_site": 80,
+  "services_osm": 90,
+  "restaurants_site": 22,
+  "restaurants_osm": 19,
+  "restauration_rapide_osm": 2,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 2,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 2,
+    "banque": 1,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 1,
+    "pressing": 1,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 2,
+    "boucherie": 4,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 4,
+    "banque": 2,
+    "fleuriste": 0,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 2
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 75)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 75)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : L'univers du bonbon",
+   "banque : Crédit Agricole",
+   "boulangerie : KV Patisserie",
+   "boulangerie : Rouxpaille",
+   "coiffeur : Badass & Co",
+   "coiffeur : ESPACE COIFFURE",
+   "fleuriste : Brindille",
+   "librairie : Old & Co",
+   "optique : Optique Morlot",
+   "poste : Font Romeu Odeillo Via Principal",
+   "pressing : Laverie Revolution Laundry",
+   "quincaillerie : La Quincaillerie",
+   "restaurant : Chalet des Airelles",
+   "restaurant : Chalet du Col de Pam Font Romeu",
+   "restaurant : Chez Gillou",
+   "restaurant : Crêperie La Marmotte",
+   "restaurant : Ermitage",
+   "restaurant : Espace dégustation Rouxpaille",
+   "restaurant : L'Ermitage Café",
+   "restaurant : La Belle Époque",
+   "restaurant : La Chaumière",
+   "restaurant : La Fromagerie",
+   "restaurant : La Grange",
+   "restaurant : La Terrasse",
+   "restaurant : Le Cellier",
+   "restaurant : Pizzeria l'Estrella",
+   "restaurant : Restaurant de la calme",
+   "restaurant : Stars",
+   "restaurant : Tables des Saveurs",
+   "restaurant : Thaï Food Saveurs",
+   "supermarché : Carrefour Contact",
+   "épicerie ou supérette : La ferme Lloses"
+  ]
+ },
+ "07110": {
+  "nom": "Joyeuse",
+  "population": 1811,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 53,
+  "date_osm": "2026-11-27T22:06:06Z",
+  "heure": "2026-11-27 23:07:53",
+  "commerces_site": 85,
+  "commerces_osm": 65,
+  "commerces_osm_avec_supermarche": 95,
+  "services_site": 95,
+  "services_osm": 80,
+  "restaurants_site": 11,
+  "restaurants_osm": 9,
+  "restauration_rapide_osm": 2,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 0,
+    "boucherie": 2,
+    "primeur": 2,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 3,
+    "banque": 2,
+    "fleuriste": 1,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 1,
+    "boucherie": 2,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 4,
+    "banque": 2,
+    "fleuriste": 4,
+    "quincaillerie": 1,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 1
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 75)",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": [
+   "autres alimentaires : La figue sauvage",
+   "autres alimentaires : Les Bourrons Couchus",
+   "banque : Banque Marze",
+   "banque : Caisse d'Épargne",
+   "boissons : Les Sept Pierres",
+   "boucherie : Boucherie Edmont",
+   "boucherie : La boutique des saucissons",
+   "boulangerie : (sans nom)",
+   "boulangerie : (sans nom)",
+   "boulangerie : La valse des pains",
+   "boulangerie : Maison Charaix - Les macarons de Joyeuse",
+   "coiffeur : (sans nom)",
+   "coiffeur : H2O",
+   "coiffeur : Nath Tif",
+   "fleuriste : Végétal",
+   "optique : Les Opticiens Cévenols",
+   "poste : Joyeuse",
+   "primeur : (sans nom)",
+   "primeur : Les Quatre Saisons",
+   "quincaillerie : Samse",
+   "restaurant : Bento",
+   "restaurant : Chez Dirk",
+   "restaurant : L'Europe",
+   "restaurant : La fleur du thym",
+   "restaurant : Le Bouche a Oreille",
+   "restaurant : Le Colibri",
+   "restaurant : Le Ginko Biloba",
+   "restaurant : Le Grain de Malice",
+   "restaurant : Valentina",
+   "supermarché : Carrefour Market"
+  ]
+ },
+ "2B009": {
+  "nom": "Aléria",
+  "population": 2267,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 31,
+  "date_osm": "2026-11-27T22:07:05Z",
+  "heure": "2026-11-27 23:08:31",
+  "commerces_site": 100,
+  "commerces_osm": 90,
+  "commerces_osm_avec_supermarche": 90,
+  "services_site": 85,
+  "services_osm": 50,
+  "restaurants_site": 12,
+  "restaurants_osm": 10,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 2,
+    "épicerie ou supérette": 5,
+    "boucherie": 1,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 3,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 1,
+    "fleuriste": 0,
+    "quincaillerie": 1,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 2,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 2,
+    "épicerie ou supérette": 1,
+    "boucherie": 1,
+    "primeur": 1,
+    "autres alimentaires": 1,
+    "poissonnerie": 1,
+    "boissons": 2
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 6,
+    "banque": 1,
+    "fleuriste": 1,
+    "quincaillerie": 2,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 60, 75)",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : Anne-Marie et Joseph Paolacci",
+   "banque : Crédit Agricole",
+   "boissons : Domaine Mavela",
+   "boissons : La boutique",
+   "boucherie : Boucherie de la plaine",
+   "boulangerie : (sans nom)",
+   "boulangerie : Dominici",
+   "poissonnerie : L'Etang de Diana",
+   "poissonnerie : Le Île de Diana",
+   "poissonnerie : Sain Maria de Diana",
+   "poste : La Poste",
+   "pressing : (sans nom)",
+   "pressing : (sans nom)",
+   "quincaillerie : Bricorama",
+   "restaurant : Aux Coquillages de Diana",
+   "restaurant : Bella-Vista",
+   "restaurant : Imprevu",
+   "restaurant : L'Empereur",
+   "restaurant : L'Opus",
+   "restaurant : L'écurie",
+   "restaurant : Le 20270 Chez Mathieu",
+   "restaurant : Le Bounty",
+   "restaurant : Le Cendrillon",
+   "restaurant : Restaurant A. Marina",
+   "supermarché : Centre Commercial E.Leclerc",
+   "épicerie ou supérette : Eni",
+   "épicerie ou supérette : Mini Market",
+   "épicerie ou supérette : Safa Marché",
+   "épicerie ou supérette : U ritornu",
+   "épicerie ou supérette : Vito"
+  ]
+ },
+ "30212": {
+  "nom": "Remoulins",
+  "population": 2278,
+  "pourquoi": [
+   "10 moins peuplées"
+  ],
+  "elements": 56,
+  "date_osm": "2026-11-27T22:08:06Z",
+  "heure": "2026-11-27 23:09:38",
+  "commerces_site": 80,
+  "commerces_osm": 75,
+  "commerces_osm_avec_supermarche": 75,
+  "services_site": 85,
+  "services_osm": 70,
+  "restaurants_site": 14,
+  "restaurants_osm": 16,
+  "restauration_rapide_osm": 5,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 3,
+    "épicerie ou supérette": 2,
+    "boucherie": 0,
+    "primeur": 1,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 1
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 2,
+    "banque": 2,
+    "fleuriste": 2,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 1
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 4,
+    "épicerie ou supérette": 4,
+    "boucherie": 3,
+    "primeur": 0,
+    "autres alimentaires": 2,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 2,
+    "coiffeur": 7,
+    "banque": 3,
+    "fleuriste": 3,
+    "quincaillerie": 0,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 1,
+    "optique": 2
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 75)",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "banque : Banque Populaire",
+   "banque : Crédit Agricole",
+   "boissons : Le Vignerons de Remoulins",
+   "boulangerie : (sans nom)",
+   "boulangerie : Boulangerie du Pont du Gard - Remouline",
+   "boulangerie : Marie Blanchene",
+   "coiffeur : (sans nom)",
+   "coiffeur : Marina",
+   "fleuriste : Espace jardin",
+   "fleuriste : Floragil",
+   "optique : Atol",
+   "poste : Remoulins",
+   "primeur : (sans nom)",
+   "restaurant : (sans nom)",
+   "restaurant : (sans nom)",
+   "restaurant : (sans nom)",
+   "restaurant : La Bouche rit",
+   "restaurant : La Crêpe Rit",
+   "restaurant : La Cérière",
+   "restaurant : La Terrasse",
+   "restaurant : Le Bistrot",
+   "restaurant : Le Comptoir des Saisons",
+   "restaurant : Le Jardin d'Emilie",
+   "restaurant : Le Lotus d'Asie",
+   "restaurant : Le Moulin des Artistes",
+   "restaurant : Les Escaravats",
+   "restaurant : Les Glycines",
+   "restaurant : Lou Cigalon",
+   "restaurant : Soko Hotels Pont du Gard",
+   "supermarché : Lidl",
+   "épicerie ou supérette : Carrefour Express",
+   "épicerie ou supérette : Fruits et légumes Produits régionaux"
+  ]
+ },
+ "04067": {
+  "nom": "Curel",
+  "population": 65,
+  "pourquoi": [
+   "1 % commerces"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:10:06Z",
+  "heure": "2026-11-27 23:11:20",
+  "commerces_site": 60,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 30, 60)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 30, 60)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "56085": {
+  "nom": "Hœdic",
+  "population": 104,
+  "pourquoi": [
+   "1 % commerces"
+  ],
+  "elements": 6,
+  "date_osm": "2026-11-27T22:11:06Z",
+  "heure": "2026-11-27 23:12:08",
+  "commerces_site": 60,
+  "commerces_osm": 60,
+  "commerces_osm_avec_supermarche": 60,
+  "services_site": 20,
+  "services_osm": 20,
+  "restaurants_site": 3,
+  "restaurants_osm": 2,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 3)",
+  "noms_osm": [
+   "boulangerie : Le Fourn'île",
+   "poste : (sans nom)",
+   "restaurant : Au Jardin d'Augusta",
+   "restaurant : Chez jean-Paul",
+   "épicerie ou supérette : Cocci Market"
+  ]
+ },
+ "62103": {
+  "nom": "Béhagnies",
+  "population": 114,
+  "pourquoi": [
+   "1 % commerces"
+  ],
+  "elements": 3,
+  "date_osm": "2026-11-27T22:12:05Z",
+  "heure": "2026-11-27 23:12:58",
+  "commerces_site": 60,
+  "commerces_osm": 40,
+  "commerces_osm_avec_supermarche": 40,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 1,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 60)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 60)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "boulangerie : Boulangerie Deruy",
+   "primeur : Ferme Augustine"
+  ]
+ },
+ "50353": {
+  "nom": "Le Mont-Saint-Michel",
+  "population": 23,
+  "pourquoi": [
+   "1 % restaurants"
+  ],
+  "elements": 5,
+  "date_osm": "2026-11-27T22:12:05Z",
+  "heure": "2026-11-27 23:13:35",
+  "commerces_site": 30,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 20,
+  "services_osm": 0,
+  "restaurants_site": 9,
+  "restaurants_osm": 4,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 30)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 30)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "restaurant : La digue",
+   "restaurant : Le Relais du Roy",
+   "restaurant : Mercure Le Pré salé",
+   "restaurant : Restaurant Le Pré Salé"
+  ]
+ },
+ "65199": {
+  "nom": "Germ",
+  "population": 33,
+  "pourquoi": [
+   "1 % restaurants"
+  ],
+  "elements": 21,
+  "date_osm": "2026-11-27T22:13:08Z",
+  "heure": "2026-11-27 23:14:23",
+  "commerces_site": 35,
+  "commerces_osm": 60,
+  "commerces_osm_avec_supermarche": 60,
+  "services_site": 30,
+  "services_osm": 20,
+  "restaurants_site": 10,
+  "restaurants_osm": 5,
+  "restauration_rapide_osm": 1,
+  "supermarches_osm": 1,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 1,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 60)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 60)",
+  "cote_services": "AUTRE CÔTÉ (pastille 30)",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 10)",
+  "noms_osm": [
+   "boulangerie : Le traineau",
+   "poste : Relais Poste",
+   "restaurant : (sans nom)",
+   "restaurant : (sans nom)",
+   "restaurant : La flamme",
+   "restaurant : Le Cabanou",
+   "restaurant : Snack bar Les Silènes",
+   "supermarché : Sherpa Supermarché Peyragudes",
+   "épicerie ou supérette : Vival"
+  ]
+ },
+ "31221": {
+  "nom": "Gouaux-de-Larboust",
+  "population": 40,
+  "pourquoi": [
+   "1 % restaurants"
+  ],
+  "elements": 12,
+  "date_osm": "2026-11-27T22:14:08Z",
+  "heure": "2026-11-27 23:15:05",
+  "commerces_site": 30,
+  "commerces_osm": 30,
+  "commerces_osm_avec_supermarche": 30,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 3,
+  "restaurants_osm": 5,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 1,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 2,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "restaurant : La Planche",
+   "restaurant : Le Schuss",
+   "restaurant : Le Yéti",
+   "restaurant : Les Mirtilles",
+   "restaurant : Mountain Burger",
+   "épicerie ou supérette : Le Hors Pistes"
+  ]
+ },
+ "66151": {
+  "nom": "Prats-de-Sournia",
+  "population": 76,
+  "pourquoi": [
+   "1 % services"
+  ],
+  "elements": 1,
+  "date_osm": "2026-11-27T22:14:08Z",
+  "heure": "2026-11-27 23:15:45",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 40,
+  "services_osm": 20,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 30)",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "poste : Prats De Sournia"
+  ]
+ },
+ "71363": {
+  "nom": "Le Puley",
+  "population": 79,
+  "pourquoi": [
+   "1 % services"
+  ],
+  "elements": 4,
+  "date_osm": "2026-11-27T22:15:06Z",
+  "heure": "2026-11-27 23:16:41",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 40,
+  "services_osm": 20,
+  "restaurants_site": 0,
+  "restaurants_osm": 1,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "AUTRE CÔTÉ (pastille 30)",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 1)",
+  "noms_osm": [
+   "poste : Le Puley",
+   "restaurant : La Clef des Champs"
+  ]
+ },
+ "2A203": {
+  "nom": "Partinello",
+  "population": 94,
+  "pourquoi": [
+   "1 % services"
+  ],
+  "elements": 5,
+  "date_osm": "2026-11-27T22:16:13Z",
+  "heure": "2026-11-27 23:17:24",
+  "commerces_site": 0,
+  "commerces_osm": 30,
+  "commerces_osm_avec_supermarche": 30,
+  "services_site": 40,
+  "services_osm": 20,
+  "restaurants_site": 1,
+  "restaurants_osm": 3,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 2,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 1,
+    "coiffeur": 1,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 30)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 30)",
+  "cote_services": "AUTRE CÔTÉ (pastille 30)",
+  "cote_restaurants": "AUTRE CÔTÉ (pastille 3)",
+  "noms_osm": [
+   "poste : Agence Communale",
+   "restaurant : Aria Marina",
+   "restaurant : U Caspiu",
+   "épicerie ou supérette : (sans nom)",
+   "épicerie ou supérette : A Funtanella"
+  ]
+ },
+ "39568": {
+  "nom": "Villerserine",
+  "population": 33,
+  "pourquoi": [
+   "1 % culture"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:17:17Z",
+  "heure": "2026-11-27 23:18:00",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "32008": {
+  "nom": "Armentieux",
+  "population": 73,
+  "pourquoi": [
+   "1 % culture"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:17:17Z",
+  "heure": "2026-11-27 23:18:54",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "09013": {
+  "nom": "Arabaux",
+  "population": 79,
+  "pourquoi": [
+   "1 % culture"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:18:15Z",
+  "heure": "2026-11-27 23:19:37",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "2A064": {
+  "nom": "Cardo-Torgia",
+  "population": 32,
+  "pourquoi": [
+   "1 % soins"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:19:21Z",
+  "heure": "2026-11-27 23:20:19",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "02345": {
+  "nom": "Gibercourt",
+  "population": 37,
+  "pourquoi": [
+   "1 % soins"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:19:21Z",
+  "heure": "2026-11-27 23:21:07",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "31514": {
+  "nom": "Saint-Rome",
+  "population": 57,
+  "pourquoi": [
+   "1 % soins"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:20:20Z",
+  "heure": "2026-11-27 23:22:05",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "55033": {
+  "nom": "Baulny",
+  "population": 19,
+  "pourquoi": [
+   "1 % age"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:21:20Z",
+  "heure": "2026-11-27 23:22:50",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "61272": {
+  "nom": "Le Ménil-Vicomte",
+  "population": 29,
+  "pourquoi": [
+   "1 % age"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:22:21Z",
+  "heure": "2026-11-27 23:24:00",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "54233": {
+  "nom": "Gondrexon",
+  "population": 31,
+  "pourquoi": [
+   "1 % age"
+  ],
+  "elements": 1,
+  "date_osm": "2026-11-27T22:23:20Z",
+  "heure": "2026-11-27 23:24:36",
+  "commerces_site": 0,
+  "commerces_osm": 5,
+  "commerces_osm_avec_supermarche": 5,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 1,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "autres alimentaires : La Ferme du porc qui dore"
+  ]
+ },
+ "70166": {
+  "nom": "Comberjon",
+  "population": 141,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:23:20Z",
+  "heure": "2026-11-27 23:25:16",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "70179": {
+  "nom": "Coulevon",
+  "population": 176,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:24:20Z",
+  "heure": "2026-11-27 23:26:03",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "14082": {
+  "nom": "La Boissière",
+  "population": 187,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:25:21Z",
+  "heure": "2026-11-27 23:26:41",
+  "commerces_site": 30,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 20,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 2,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 30)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 30)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "67249": {
+  "nom": "Krautwiller",
+  "population": 220,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:46:51Z",
+  "heure": "2026-11-27 23:48:10",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 20,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 1,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ },
+ "67417": {
+  "nom": "Rottelsheim",
+  "population": 301,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 1,
+  "date_osm": "2026-11-27T22:28:20Z",
+  "heure": "2026-11-27 23:29:26",
+  "commerces_site": 30,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 1,
+  "restaurants_osm": 1,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 1,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "AUTRE CÔTÉ (pastille 30)",
+  "cote_commerces_avec_supermarche": "AUTRE CÔTÉ (pastille 30)",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": [
+   "restaurant : Im Buerehoft"
+  ]
+ },
+ "59208": {
+  "nom": "Escobecques",
+  "population": 302,
+  "pourquoi": [
+   "village à 100"
+  ],
+  "elements": 0,
+  "date_osm": "2026-11-27T22:29:25Z",
+  "heure": "2026-11-27 23:30:18",
+  "commerces_site": 0,
+  "commerces_osm": 0,
+  "commerces_osm_avec_supermarche": 0,
+  "services_site": 0,
+  "services_osm": 0,
+  "restaurants_site": 0,
+  "restaurants_osm": 0,
+  "restauration_rapide_osm": 0,
+  "supermarches_osm": 0,
+  "comptes_osm": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "comptes_site": {
+   "commerces": {
+    "boulangerie": 0,
+    "épicerie ou supérette": 0,
+    "boucherie": 0,
+    "primeur": 0,
+    "autres alimentaires": 0,
+    "poissonnerie": 0,
+    "boissons": 0
+   },
+   "services": {
+    "poste": 0,
+    "coiffeur": 0,
+    "banque": 0,
+    "fleuriste": 0,
+    "quincaillerie": 0,
+    "presse": 0,
+    "librairie": 0,
+    "pressing": 0,
+    "optique": 0
+   }
+  },
+  "cote_commerces": "même côté",
+  "cote_commerces_avec_supermarche": "même côté",
+  "cote_services": "même côté",
+  "cote_restaurants": "même côté",
+  "noms_osm": []
+ }
+}

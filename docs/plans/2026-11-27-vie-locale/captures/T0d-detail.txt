@@ -1,0 +1,470 @@
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+  ok   communes de l'extrait des temps toutes sur la carte (hors carte : [])
+  ok   équipements de métropole tous dans une commune de la carte (hors carte : [])
+commerces : 0 écart(s) entre le recalcul et le fichier servi sur 34746 communes []
+restaurants : 0 écart(s) entre le recalcul et le fichier servi sur 34746 communes []
+services : 0 écart(s) entre le recalcul et le fichier servi sur 34746 communes []
+culture : 0 écart(s) entre le recalcul et le fichier servi sur 34746 communes []
+soins : 0 écart(s) entre le recalcul et le fichier servi sur 34746 communes []
+
+32013 Auch · 22428 hab. · connue
+  servi : commerces 100 · restaurants 42 · services 100 · culture 95 · soins 75 · age 453
+  commerces : boulangerie 17 ; épicerie ou supérette 19 ; boucherie 10 ; primeur 3 ; autres alimentaires 8 ; poissonnerie 1 ; boissons 4 ; (supermarchés, hors note : 9)
+  restaurants : 5610A 42 ; 5610B 2 ; 5610C 48 ; autre 0
+  services : poste 3 ; coiffeur 46 ; banque 16 ; fleuriste 9 ; quincaillerie 6 ; presse 4 ; librairie 3 ; pressing 4 ; optique 14
+  culture (min Insee, dans la commune) : cinema 4 (1) ; bibliotheque 4 (3) ; spectacle 3 (3) ; exposition 4 (1) ; conservatoire 56 (0) ; patrimoine 4 (1)
+  soins (min Insee, dans la commune) : pharmacie 2 (9) ; laboratoire 3 (3) ; ophtalmologue 2 (16) ; gynecologue 4 (1) ; cardiologue 3 (33) ; dermatologue 4 (1) ; pediatre 3 (2) ; radiologue 3 (7) ; psychiatre 2 (9) ; orl 3 (2) ; gastro 26 (0) ; pneumologue 4 (1)
+  rangs : {'generalistes': 29.6, 'dentistes': 79.63, 'infirmiers': 70.39, 'kines': 52.09} ; APL : {'generalistes': 2.52, 'dentistes': 87.93, 'infirmiers': 176.19, 'kines': 112.6} ; moitiés des soins : {'apl': 25.01, 'temps': 49.8}
+
+76351 Le Havre · 166687 hab. · connue
+  servi : commerces 100 · restaurants 255 · services 100 · culture 100 · soins 78 · age 408
+  commerces : boulangerie 134 ; épicerie ou supérette 95 ; boucherie 34 ; primeur 17 ; autres alimentaires 35 ; poissonnerie 7 ; boissons 16 ; (supermarchés, hors note : 35)
+  restaurants : 5610A 255 ; 5610B 2 ; 5610C 346 ; autre 0
+  services : poste 19 ; coiffeur 216 ; banque 59 ; fleuriste 25 ; quincaillerie 8 ; presse 17 ; librairie 12 ; pressing 19 ; optique 34
+  culture (min Insee, dans la commune) : cinema 5 (3) ; bibliotheque 2 (17) ; spectacle 5 (7) ; exposition 4 (5) ; conservatoire 7 (1) ; patrimoine 8 (1)
+  soins (min Insee, dans la commune) : pharmacie 1 (45) ; laboratoire 2 (12) ; ophtalmologue 4 (14) ; gynecologue 4 (14) ; cardiologue 3 (30) ; dermatologue 4 (6) ; pediatre 4 (8) ; radiologue 4 (108) ; psychiatre 3 (20) ; orl 4 (10) ; gastro 5 (12) ; pneumologue 4 (4)
+  rangs : {'generalistes': 45.25, 'dentistes': 66.35, 'infirmiers': 76.33, 'kines': 57.87} ; APL : {'generalistes': 3.04, 'dentistes': 74.68, 'infirmiers': 191.61, 'kines': 125.19} ; moitiés des soins : {'apl': 28.47, 'temps': 50.0}
+
+85194 Les Sables-d'Olonne · 49603 hab. · connue
+  servi : commerces 100 · restaurants 129 · services 100 · culture 83 · soins 83 · age 533
+  commerces : boulangerie 47 ; épicerie ou supérette 22 ; boucherie 23 ; primeur 10 ; autres alimentaires 18 ; poissonnerie 14 ; boissons 8 ; (supermarchés, hors note : 13)
+  restaurants : 5610A 129 ; 5610B 1 ; 5610C 94 ; autre 0
+  services : poste 6 ; coiffeur 86 ; banque 25 ; fleuriste 19 ; quincaillerie 3 ; presse 10 ; librairie 7 ; pressing 5 ; optique 21
+  culture (min Insee, dans la commune) : cinema 7 (1) ; bibliotheque 3 (4) ; spectacle 31 (0) ; exposition 5 (1) ; conservatoire 5 (1) ; patrimoine 28 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (19) ; laboratoire 3 (6) ; ophtalmologue 3 (16) ; gynecologue 4 (2) ; cardiologue 5 (6) ; dermatologue 4 (4) ; pediatre 8 (3) ; radiologue 7 (5) ; psychiatre 4 (2) ; orl 4 (4) ; gastro 5 (7) ; pneumologue 5 (5)
+  rangs : {'generalistes': 74.36, 'dentistes': 73.84, 'infirmiers': 35.52, 'kines': 73.88} ; APL : {'generalistes': 4.12, 'dentistes': 82.04, 'infirmiers': 102.72, 'kines': 157.37} ; moitiés des soins : {'apl': 33.22, 'temps': 50.0}
+
+48095 Mende · 12464 hab. · connue
+  servi : commerces 100 · restaurants 22 · services 100 · culture 95 · soins 77 · age 422
+  commerces : boulangerie 11 ; épicerie ou supérette 5 ; boucherie 5 ; primeur 2 ; autres alimentaires 7 ; poissonnerie 1 ; boissons 3 ; (supermarchés, hors note : 5)
+  restaurants : 5610A 22 ; 5610B 0 ; 5610C 18 ; autre 0
+  services : poste 2 ; coiffeur 17 ; banque 10 ; fleuriste 5 ; quincaillerie 1 ; presse 1 ; librairie 2 ; pressing 4 ; optique 6
+  culture (min Insee, dans la commune) : cinema 3 (1) ; bibliotheque 4 (2) ; spectacle 2 (3) ; exposition 3 (2) ; conservatoire 2 (1) ; patrimoine 73 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (5) ; laboratoire 4 (1) ; ophtalmologue 2 (3) ; gynecologue 3 (1) ; cardiologue 25 (0) ; dermatologue 28 (0) ; pediatre 2 (2) ; radiologue 3 (1) ; psychiatre 3 (4) ; orl 2 (1) ; gastro 28 (0) ; pneumologue 3 (1)
+  rangs : {'generalistes': 35.71, 'dentistes': 67.03, 'infirmiers': 86.62, 'kines': 92.13} ; APL : {'generalistes': 2.71, 'dentistes': 75.26, 'infirmiers': 225.53, 'kines': 217.07} ; moitiés des soins : {'apl': 28.9, 'temps': 48.2}
+
+74056 Chamonix-Mont-Blanc · 8705 hab. · connue
+  servi : commerces 85 · restaurants 104 · services 100 · culture 80 · soins 85 · age 450
+  commerces : boulangerie 17 ; épicerie ou supérette 14 ; boucherie 1 ; primeur 0 ; autres alimentaires 5 ; poissonnerie 0 ; boissons 6 ; (supermarchés, hors note : 3)
+  restaurants : 5610A 104 ; 5610B 3 ; 5610C 57 ; autre 0
+  services : poste 4 ; coiffeur 14 ; banque 12 ; fleuriste 5 ; quincaillerie 1 ; presse 2 ; librairie 4 ; pressing 4 ; optique 6
+  culture (min Insee, dans la commune) : cinema 4 (1) ; bibliotheque 3 (3) ; spectacle 29 (0) ; exposition 5 (1) ; conservatoire 57 (0) ; patrimoine 57 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (6) ; laboratoire 4 (1) ; ophtalmologue 9 (0) ; gynecologue 35 (0) ; cardiologue 4 (1) ; dermatologue 22 (0) ; pediatre 25 (0) ; radiologue 28 (0) ; psychiatre 4 (1) ; orl 22 (0) ; gastro 28 (0) ; pneumologue 28 (0)
+  rangs : {'generalistes': 96.64, 'dentistes': 77.38, 'infirmiers': 32.99, 'kines': 88.4} ; APL : {'generalistes': 5.64, 'dentistes': 85.73, 'infirmiers': 99.34, 'kines': 203.72} ; moitiés des soins : {'apl': 39.62, 'temps': 45.4}
+
+05157 Saint-Véran · 160 hab. · connue
+  servi : commerces 30 · restaurants 9 · services 20 · culture 45 · soins 18 · age 511
+  commerces : boulangerie 0 ; épicerie ou supérette 2 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 9 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 1 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 34 (0) ; bibliotheque 1 (1) ; spectacle 95 (0) ; exposition 18 (0) ; conservatoire 57 (0) ; patrimoine 44 (0)
+  soins (min Insee, dans la commune) : pharmacie 17 (0) ; laboratoire 56 (0) ; ophtalmologue 55 (0) ; gynecologue 56 (0) ; cardiologue 57 (0) ; dermatologue 89 (0) ; pediatre 90 (0) ; radiologue 60 (0) ; psychiatre 50 (0) ; orl 57 (0) ; gastro 63 (0) ; pneumologue 139 (0)
+  rangs : {'generalistes': 6.86, 'dentistes': 6.98, 'infirmiers': 2.0, 'kines': 12.12} ; APL : {'generalistes': 1.58, 'dentistes': 19.77, 'infirmiers': 48.63, 'kines': 55.54} ; moitiés des soins : {'apl': 3.22, 'temps': 15.0}
+
+33063 Bordeaux · 267991 hab. · connue
+  servi : commerces 100 · restaurants 953 · services 100 · culture 99 · soins 96 · age 378
+  commerces : boulangerie 213 ; épicerie ou supérette 178 ; boucherie 63 ; primeur 24 ; autres alimentaires 88 ; poissonnerie 20 ; boissons 78 ; (supermarchés, hors note : 83)
+  restaurants : 5610A 953 ; 5610B 2 ; 5610C 1010 ; autre 0
+  services : poste 29 ; coiffeur 470 ; banque 141 ; fleuriste 75 ; quincaillerie 14 ; presse 60 ; librairie 37 ; pressing 56 ; optique 88
+  culture (min Insee, dans la commune) : cinema 4 (5) ; bibliotheque 3 (13) ; spectacle 4 (9) ; exposition 5 (9) ; conservatoire 11 (1) ; patrimoine 6 (1)
+  soins (min Insee, dans la commune) : pharmacie 1 (107) ; laboratoire 2 (37) ; ophtalmologue 3 (60) ; gynecologue 3 (70) ; cardiologue 3 (170) ; dermatologue 3 (35) ; pediatre 4 (41) ; radiologue 3 (218) ; psychiatre 1 (173) ; orl 3 (33) ; gastro 4 (53) ; pneumologue 4 (17)
+  rangs : {'generalistes': 97.19, 'dentistes': 88.71, 'infirmiers': 84.45, 'kines': 89.97} ; APL : {'generalistes': 5.72, 'dentistes': 100.11, 'infirmiers': 217.72, 'kines': 205.77} ; moitiés des soins : {'apl': 46.11, 'temps': 50.0}
+
+42127 Mably · 7233 hab. · 10 premières
+  servi : commerces 95 · restaurants 10 · services 80 · culture 91 · soins 77 · age 480
+  commerces : boulangerie 2 ; épicerie ou supérette 2 ; boucherie 2 ; primeur 1 ; autres alimentaires 3 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 4)
+  restaurants : 5610A 10 ; 5610B 1 ; 5610C 6 ; autre 0
+  services : poste 2 ; coiffeur 8 ; banque 0 ; fleuriste 6 ; quincaillerie 1 ; presse 1 ; librairie 1 ; pressing 0 ; optique 4
+  culture (min Insee, dans la commune) : cinema 7 (0) ; bibliotheque 3 (1) ; spectacle 7 (0) ; exposition 4 (1) ; conservatoire 53 (0) ; patrimoine 41 (0)
+  soins (min Insee, dans la commune) : pharmacie 3 (2) ; laboratoire 6 (0) ; ophtalmologue 6 (0) ; gynecologue 5 (0) ; cardiologue 4 (0) ; dermatologue 7 (0) ; pediatre 4 (0) ; radiologue 5 (0) ; psychiatre 4 (1) ; orl 8 (0) ; gastro 8 (0) ; pneumologue 10 (0)
+  rangs : {'generalistes': 49.81, 'dentistes': 65.13, 'infirmiers': 68.03, 'kines': 51.12} ; APL : {'generalistes': 3.19, 'dentistes': 73.46, 'infirmiers': 169.44, 'kines': 110.9} ; moitiés des soins : {'apl': 28.32, 'temps': 49.0}
+
+12096 Espalion · 4605 hab. · 10 premières
+  servi : commerces 90 · restaurants 11 · services 95 · culture 76 · soins 81 · age 497
+  commerces : boulangerie 5 ; épicerie ou supérette 5 ; boucherie 5 ; primeur 1 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 2)
+  restaurants : 5610A 11 ; 5610B 0 ; 5610C 8 ; autre 0
+  services : poste 1 ; coiffeur 10 ; banque 7 ; fleuriste 2 ; quincaillerie 1 ; presse 3 ; librairie 1 ; pressing 0 ; optique 3
+  culture (min Insee, dans la commune) : cinema 2 (1) ; bibliotheque 1 (2) ; spectacle 42 (0) ; exposition 2 (3) ; conservatoire 34 (0) ; patrimoine 63 (0)
+  soins (min Insee, dans la commune) : pharmacie 1 (2) ; laboratoire 2 (1) ; ophtalmologue 32 (0) ; gynecologue 61 (0) ; cardiologue 2 (1) ; dermatologue 33 (0) ; pediatre 31 (0) ; radiologue 28 (0) ; psychiatre 2 (2) ; orl 33 (0) ; gastro 32 (0) ; pneumologue 32 (0)
+  rangs : {'generalistes': 84.37, 'dentistes': 83.53, 'infirmiers': 91.26, 'kines': 60.91} ; APL : {'generalistes': 4.53, 'dentistes': 92.77, 'infirmiers': 256.24, 'kines': 131.81} ; moitiés des soins : {'apl': 41.62, 'temps': 39.4}
+
+31451 Revel · 9762 hab. · 10 premières
+  servi : commerces 100 · restaurants 21 · services 100 · culture 85 · soins 78 · age 487
+  commerces : boulangerie 14 ; épicerie ou supérette 6 ; boucherie 7 ; primeur 3 ; autres alimentaires 3 ; poissonnerie 1 ; boissons 2 ; (supermarchés, hors note : 6)
+  restaurants : 5610A 21 ; 5610B 0 ; 5610C 36 ; autre 0
+  services : poste 1 ; coiffeur 19 ; banque 11 ; fleuriste 7 ; quincaillerie 3 ; presse 3 ; librairie 1 ; pressing 3 ; optique 5
+  culture (min Insee, dans la commune) : cinema 3 (1) ; bibliotheque 2 (1) ; spectacle 22 (0) ; exposition 9 (0) ; conservatoire 30 (0) ; patrimoine 26 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (3) ; laboratoire 2 (2) ; ophtalmologue 23 (0) ; gynecologue 22 (0) ; cardiologue 4 (19) ; dermatologue 4 (1) ; pediatre 26 (0) ; radiologue 3 (3) ; psychiatre 3 (1) ; orl 35 (0) ; gastro 3 (1) ; pneumologue 18 (0)
+  rangs : {'generalistes': 69.58, 'dentistes': 41.5, 'infirmiers': 62.72, 'kines': 76.94} ; APL : {'generalistes': 3.87, 'dentistes': 54.34, 'infirmiers': 156.85, 'kines': 166.61} ; moitiés des soins : {'apl': 31.66, 'temps': 46.4}
+
+88413 Saint-Dié-des-Vosges · 19251 hab. · 10 premières
+  servi : commerces 90 · restaurants 30 · services 90 · culture 94 · soins 81 · age 449
+  commerces : boulangerie 18 ; épicerie ou supérette 10 ; boucherie 5 ; primeur 0 ; autres alimentaires 10 ; poissonnerie 1 ; boissons 3 ; (supermarchés, hors note : 9)
+  restaurants : 5610A 30 ; 5610B 1 ; 5610C 38 ; autre 0
+  services : poste 3 ; coiffeur 42 ; banque 11 ; fleuriste 7 ; quincaillerie 0 ; presse 4 ; librairie 2 ; pressing 2 ; optique 8
+  culture (min Insee, dans la commune) : cinema 3 (2) ; bibliotheque 3 (2) ; spectacle 3 (1) ; exposition 8 (1) ; conservatoire 57 (0) ; patrimoine 17 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (9) ; laboratoire 3 (2) ; ophtalmologue 3 (1) ; gynecologue 3 (2) ; cardiologue 3 (4) ; dermatologue 3 (2) ; pediatre 6 (0) ; radiologue 4 (1) ; psychiatre 3 (1) ; orl 3 (1) ; gastro 3 (1) ; pneumologue 4 (1)
+  rangs : {'generalistes': 64.64, 'dentistes': 59.66, 'infirmiers': 64.21, 'kines': 46.9} ; APL : {'generalistes': 3.69, 'dentistes': 67.9, 'infirmiers': 160.5, 'kines': 103.93} ; moitiés des soins : {'apl': 30.89, 'temps': 50.0}
+
+87154 Saint-Junien · 11415 hab. · 10 premières
+  servi : commerces 90 · restaurants 15 · services 100 · culture 84 · soins 78 · age 470
+  commerces : boulangerie 15 ; épicerie ou supérette 3 ; boucherie 5 ; primeur 0 ; autres alimentaires 6 ; poissonnerie 1 ; boissons 3 ; (supermarchés, hors note : 5)
+  restaurants : 5610A 15 ; 5610B 0 ; 5610C 25 ; autre 0
+  services : poste 1 ; coiffeur 21 ; banque 8 ; fleuriste 4 ; quincaillerie 3 ; presse 1 ; librairie 2 ; pressing 3 ; optique 6
+  culture (min Insee, dans la commune) : cinema 3 (1) ; bibliotheque 3 (1) ; spectacle 26 (0) ; exposition 14 (0) ; conservatoire 4 (1) ; patrimoine 28 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (5) ; laboratoire 3 (1) ; ophtalmologue 2 (16) ; gynecologue 2 (1) ; cardiologue 26 (0) ; dermatologue 3 (3) ; pediatre 26 (0) ; radiologue 3 (45) ; psychiatre 2 (1) ; orl 2 (1) ; gastro 26 (0) ; pneumologue 26 (0)
+  rangs : {'generalistes': 70.78, 'dentistes': 29.67, 'infirmiers': 65.78, 'kines': 54.71} ; APL : {'generalistes': 3.93, 'dentistes': 44.89, 'infirmiers': 163.4, 'kines': 118.38} ; moitiés des soins : {'apl': 29.98, 'temps': 48.0}
+
+16078 Champniers · 5281 hab. · 10 premières
+  servi : commerces 85 · restaurants 11 · services 100 · culture 84 · soins 75 · age 453
+  commerces : boulangerie 6 ; épicerie ou supérette 2 ; boucherie 1 ; primeur 0 ; autres alimentaires 2 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 4)
+  restaurants : 5610A 11 ; 5610B 1 ; 5610C 13 ; autre 0
+  services : poste 2 ; coiffeur 14 ; banque 1 ; fleuriste 4 ; quincaillerie 1 ; presse 1 ; librairie 1 ; pressing 3 ; optique 5
+  culture (min Insee, dans la commune) : cinema 13 (0) ; bibliotheque 6 (1) ; spectacle 14 (0) ; exposition 10 (0) ; conservatoire 15 (0) ; patrimoine 28 (0)
+  soins (min Insee, dans la commune) : pharmacie 5 (2) ; laboratoire 12 (0) ; ophtalmologue 13 (0) ; gynecologue 13 (0) ; cardiologue 10 (0) ; dermatologue 15 (0) ; pediatre 12 (0) ; radiologue 15 (0) ; psychiatre 13 (0) ; orl 14 (0) ; gastro 10 (0) ; pneumologue 12 (0)
+  rangs : {'generalistes': 65.57, 'dentistes': 42.31, 'infirmiers': 44.44, 'kines': 45.6} ; APL : {'generalistes': 3.71, 'dentistes': 55.12, 'infirmiers': 116.94, 'kines': 102.19} ; moitiés des soins : {'apl': 27.35, 'temps': 48.0}
+
+09122 Foix · 9934 hab. · 10 premières
+  servi : commerces 100 · restaurants 29 · services 100 · culture 96 · soins 85 · age 454
+  commerces : boulangerie 15 ; épicerie ou supérette 6 ; boucherie 4 ; primeur 1 ; autres alimentaires 2 ; poissonnerie 2 ; boissons 1 ; (supermarchés, hors note : 9)
+  restaurants : 5610A 29 ; 5610B 0 ; 5610C 44 ; autre 0
+  services : poste 1 ; coiffeur 25 ; banque 11 ; fleuriste 4 ; quincaillerie 2 ; presse 1 ; librairie 3 ; pressing 2 ; optique 5
+  culture (min Insee, dans la commune) : cinema 3 (2) ; bibliotheque 3 (2) ; spectacle 4 (1) ; exposition 4 (1) ; conservatoire 3 (1) ; patrimoine 32 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (5) ; laboratoire 3 (1) ; ophtalmologue 18 (0) ; gynecologue 3 (2) ; cardiologue 3 (4) ; dermatologue 44 (0) ; pediatre 9 (0) ; radiologue 3 (3) ; psychiatre 2 (1) ; orl 4 (1) ; gastro 50 (0) ; pneumologue 3 (3)
+  rangs : {'generalistes': 72.24, 'dentistes': 70.07, 'infirmiers': 89.72, 'kines': 78.73} ; APL : {'generalistes': 4.02, 'dentistes': 77.73, 'infirmiers': 244.84, 'kines': 170.38} ; moitiés des soins : {'apl': 37.98, 'temps': 47.2}
+
+43157 Le Puy-en-Velay · 18540 hab. · 10 premières
+  servi : commerces 100 · restaurants 65 · services 100 · culture 100 · soins 91 · age 444
+  commerces : boulangerie 25 ; épicerie ou supérette 19 ; boucherie 11 ; primeur 1 ; autres alimentaires 12 ; poissonnerie 1 ; boissons 5 ; (supermarchés, hors note : 3)
+  restaurants : 5610A 65 ; 5610B 1 ; 5610C 65 ; autre 0
+  services : poste 4 ; coiffeur 53 ; banque 13 ; fleuriste 7 ; quincaillerie 2 ; presse 8 ; librairie 7 ; pressing 6 ; optique 7
+  culture (min Insee, dans la commune) : cinema 2 (1) ; bibliotheque 2 (3) ; spectacle 2 (2) ; exposition 2 (2) ; conservatoire 5 (1) ; patrimoine 5 (1)
+  soins (min Insee, dans la commune) : pharmacie 1 (9) ; laboratoire 2 (2) ; ophtalmologue 3 (6) ; gynecologue 3 (1) ; cardiologue 2 (6) ; dermatologue 3 (2) ; pediatre 3 (2) ; radiologue 2 (18) ; psychiatre 2 (9) ; orl 2 (1) ; gastro 3 (3) ; pneumologue 3 (4)
+  rangs : {'generalistes': 83.1, 'dentistes': 91.03, 'infirmiers': 71.45, 'kines': 74.9} ; APL : {'generalistes': 4.45, 'dentistes': 104.92, 'infirmiers': 180.07, 'kines': 160.45} ; moitiés des soins : {'apl': 40.77, 'temps': 50.0}
+
+55545 Verdun · 16890 hab. · 10 premières
+  servi : commerces 100 · restaurants 34 · services 100 · culture 70 · soins 82 · age 444
+  commerces : boulangerie 24 ; épicerie ou supérette 8 ; boucherie 3 ; primeur 1 ; autres alimentaires 7 ; poissonnerie 1 ; boissons 3 ; (supermarchés, hors note : 9)
+  restaurants : 5610A 34 ; 5610B 0 ; 5610C 49 ; autre 0
+  services : poste 3 ; coiffeur 37 ; banque 12 ; fleuriste 10 ; quincaillerie 3 ; presse 2 ; librairie 2 ; pressing 6 ; optique 10
+  culture (min Insee, dans la commune) : cinema 3 (1) ; bibliotheque 4 (1) ; spectacle 59 (0) ; exposition 4 (2) ; conservatoire 55 (0) ; patrimoine 60 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (8) ; laboratoire 3 (3) ; ophtalmologue 3 (2) ; gynecologue 3 (1) ; cardiologue 3 (4) ; dermatologue 4 (1) ; pediatre 4 (1) ; radiologue 3 (3) ; psychiatre 4 (1) ; orl 5 (2) ; gastro 37 (0) ; pneumologue 66 (0)
+  rangs : {'generalistes': 67.26, 'dentistes': 78.68, 'infirmiers': 57.79, 'kines': 50.72} ; APL : {'generalistes': 3.77, 'dentistes': 86.66, 'infirmiers': 144.65, 'kines': 109.92} ; moitiés des soins : {'apl': 33.0, 'temps': 48.8}
+
+57207 Farébersviller · 5224 hab. · 10 premières
+  servi : commerces 85 · restaurants 10 · services 85 · culture 88 · soins 83 · age 401
+  commerces : boulangerie 6 ; épicerie ou supérette 1 ; boucherie 2 ; primeur 0 ; autres alimentaires 1 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 2)
+  restaurants : 5610A 10 ; 5610B 0 ; 5610C 17 ; autre 0
+  services : poste 1 ; coiffeur 8 ; banque 2 ; fleuriste 1 ; quincaillerie 1 ; presse 0 ; librairie 0 ; pressing 1 ; optique 2
+  culture (min Insee, dans la commune) : cinema 10 (0) ; bibliotheque 8 (0) ; spectacle 14 (0) ; exposition 17 (0) ; conservatoire 15 (0) ; patrimoine 21 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (2) ; laboratoire 3 (0) ; ophtalmologue 13 (0) ; gynecologue 10 (0) ; cardiologue 12 (0) ; dermatologue 15 (0) ; pediatre 10 (0) ; radiologue 10 (0) ; psychiatre 14 (0) ; orl 14 (0) ; gastro 15 (0) ; pneumologue 18 (0)
+  rangs : {'generalistes': 53.05, 'dentistes': 70.39, 'infirmiers': 97.37, 'kines': 54.21} ; APL : {'generalistes': 3.3, 'dentistes': 77.94, 'infirmiers': 341.06, 'kines': 117.32} ; moitiés des soins : {'apl': 32.75, 'temps': 49.8}
+
+2A065 Cargèse · 1150 hab. · 10 moins peuplées
+  servi : commerces 80 · restaurants 15 · services 85 · culture 63 · soins 83 · age 489
+  commerces : boulangerie 3 ; épicerie ou supérette 2 ; boucherie 2 ; primeur 0 ; autres alimentaires 2 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 15 ; 5610B 0 ; 5610C 6 ; autre 0
+  services : poste 1 ; coiffeur 2 ; banque 1 ; fleuriste 1 ; quincaillerie 1 ; presse 1 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 16 (0) ; bibliotheque 1 (1) ; spectacle 56 (0) ; exposition 2 (1) ; conservatoire 55 (0) ; patrimoine 137 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (1) ; laboratoire 51 (0) ; ophtalmologue 53 (0) ; gynecologue 51 (0) ; cardiologue 1 (3) ; dermatologue 5 (1) ; pediatre 53 (0) ; radiologue 54 (0) ; psychiatre 20 (0) ; orl 52 (0) ; gastro 53 (0) ; pneumologue 56 (0)
+  rangs : {'generalistes': 99.97, 'dentistes': 99.82, 'infirmiers': 99.68, 'kines': 99.98} ; APL : {'generalistes': 9.32, 'dentistes': 132.41, 'infirmiers': 462.96, 'kines': 406.04} ; moitiés des soins : {'apl': 49.94, 'temps': 32.6}
+
+63038 Besse-et-Saint-Anastaise · 1442 hab. · 10 moins peuplées
+  servi : commerces 85 · restaurants 21 · services 90 · culture 50 · soins 81 · age 492
+  commerces : boulangerie 9 ; épicerie ou supérette 3 ; boucherie 1 ; primeur 0 ; autres alimentaires 6 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 21 ; 5610B 0 ; 5610C 9 ; autre 0
+  services : poste 2 ; coiffeur 5 ; banque 2 ; fleuriste 3 ; quincaillerie 1 ; presse 1 ; librairie 0 ; pressing 1 ; optique 0
+  culture (min Insee, dans la commune) : cinema 32 (0) ; bibliotheque 2 (1) ; spectacle 44 (0) ; exposition 12 (0) ; conservatoire 48 (0) ; patrimoine 41 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (2) ; laboratoire 38 (0) ; ophtalmologue 37 (0) ; gynecologue 37 (0) ; cardiologue 38 (0) ; dermatologue 33 (0) ; pediatre 11 (0) ; radiologue 36 (0) ; psychiatre 38 (0) ; orl 32 (0) ; gastro 38 (0) ; pneumologue 44 (0)
+  rangs : {'generalistes': 99.94, 'dentistes': 99.99, 'infirmiers': 77.6, 'kines': 86.13} ; APL : {'generalistes': 8.34, 'dentistes': 155.6, 'infirmiers': 195.61, 'kines': 193.3} ; moitiés des soins : {'apl': 47.05, 'temps': 34.2}
+
+64485 Saint-Jean-Pied-de-Port · 1479 hab. · 10 moins peuplées
+  servi : commerces 85 · restaurants 18 · services 85 · culture 60 · soins 81 · age 511
+  commerces : boulangerie 5 ; épicerie ou supérette 6 ; boucherie 2 ; primeur 0 ; autres alimentaires 2 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 18 ; 5610B 0 ; 5610C 7 ; autre 0
+  services : poste 1 ; coiffeur 7 ; banque 4 ; fleuriste 1 ; quincaillerie 1 ; presse 0 ; librairie 1 ; pressing 0 ; optique 2
+  culture (min Insee, dans la commune) : cinema 1 (1) ; bibliotheque 2 (1) ; spectacle 53 (0) ; exposition 35 (0) ; conservatoire 50 (0) ; patrimoine 38 (0)
+  soins (min Insee, dans la commune) : pharmacie 1 (3) ; laboratoire 2 (1) ; ophtalmologue 2 (2) ; gynecologue 45 (0) ; cardiologue 2 (0) ; dermatologue 3 (0) ; pediatre 53 (0) ; radiologue 3 (0) ; psychiatre 32 (0) ; orl 32 (0) ; gastro 55 (0) ; pneumologue 35 (0)
+  rangs : {'generalistes': 67.41, 'dentistes': 70.39, 'infirmiers': 85.41, 'kines': 95.75} ; APL : {'generalistes': 3.77, 'dentistes': 77.93, 'infirmiers': 219.82, 'kines': 251.73} ; moitiés des soins : {'apl': 37.22, 'temps': 43.6}
+
+33394 Saint-Émilion · 1608 hab. · 10 moins peuplées
+  servi : commerces 80 · restaurants 27 · services 75 · culture 95 · soins 84 · age 461
+  commerces : boulangerie 6 ; épicerie ou supérette 2 ; boucherie 1 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 29 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 27 ; 5610B 0 ; 5610C 6 ; autre 0
+  services : poste 1 ; coiffeur 1 ; banque 4 ; fleuriste 1 ; quincaillerie 1 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 10 (0) ; bibliotheque 6 (0) ; spectacle 10 (0) ; exposition 6 (1) ; conservatoire 38 (0) ; patrimoine 13 (0)
+  soins (min Insee, dans la commune) : pharmacie 4 (1) ; laboratoire 9 (0) ; ophtalmologue 8 (0) ; gynecologue 8 (0) ; cardiologue 8 (0) ; dermatologue 11 (0) ; pediatre 10 (0) ; radiologue 8 (0) ; psychiatre 8 (0) ; orl 9 (0) ; gastro 8 (0) ; pneumologue 31 (0)
+  rangs : {'generalistes': 72.59, 'dentistes': 56.68, 'infirmiers': 88.27, 'kines': 52.02} ; APL : {'generalistes': 4.04, 'dentistes': 65.23, 'infirmiers': 234.6, 'kines': 112.4} ; moitiés des soins : {'apl': 35.24, 'temps': 48.6}
+
+40328 Vieux-Boucau-les-Bains · 1685 hab. · 10 moins peuplées
+  servi : commerces 85 · restaurants 29 · services 80 · culture 75 · soins 85 · age 522
+  commerces : boulangerie 7 ; épicerie ou supérette 6 ; boucherie 2 ; primeur 0 ; autres alimentaires 2 ; poissonnerie 0 ; boissons 1 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 29 ; 5610B 0 ; 5610C 33 ; autre 0
+  services : poste 1 ; coiffeur 3 ; banque 1 ; fleuriste 0 ; quincaillerie 1 ; presse 2 ; librairie 0 ; pressing 0 ; optique 1
+  culture (min Insee, dans la commune) : cinema 2 (1) ; bibliotheque 2 (1) ; spectacle 44 (0) ; exposition 12 (0) ; conservatoire 43 (0) ; patrimoine 26 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (1) ; laboratoire 10 (0) ; ophtalmologue 21 (0) ; gynecologue 12 (0) ; cardiologue 23 (0) ; dermatologue 39 (0) ; pediatre 25 (0) ; radiologue 23 (0) ; psychiatre 11 (0) ; orl 23 (0) ; gastro 23 (0) ; pneumologue 25 (0)
+  rangs : {'generalistes': 94.31, 'dentistes': 55.28, 'infirmiers': 72.49, 'kines': 91.58} ; APL : {'generalistes': 5.24, 'dentistes': 64.23, 'infirmiers': 181.59, 'kines': 213.44} ; moitiés des soins : {'apl': 40.93, 'temps': 43.8}
+
+2B298 Saint-Florent · 1694 hab. · 10 moins peuplées
+  servi : commerces 100 · restaurants 24 · services 90 · culture 76 · soins 88 · age 493
+  commerces : boulangerie 4 ; épicerie ou supérette 2 ; boucherie 1 ; primeur 3 ; autres alimentaires 3 ; poissonnerie 1 ; boissons 1 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 24 ; 5610B 0 ; 5610C 14 ; autre 0
+  services : poste 1 ; coiffeur 5 ; banque 3 ; fleuriste 2 ; quincaillerie 1 ; presse 1 ; librairie 0 ; pressing 1 ; optique 0
+  culture (min Insee, dans la commune) : cinema 1 (1) ; bibliotheque 1 (1) ; spectacle 24 (0) ; exposition 26 (0) ; conservatoire 28 (0) ; patrimoine 45 (0)
+  soins (min Insee, dans la commune) : pharmacie 1 (2) ; laboratoire 1 (1) ; ophtalmologue 26 (0) ; gynecologue 24 (0) ; cardiologue 12 (0) ; dermatologue 28 (0) ; pediatre 9 (0) ; radiologue 22 (0) ; psychiatre 8 (0) ; orl 26 (0) ; gastro 24 (0) ; pneumologue 24 (0)
+  rangs : {'generalistes': 99.42, 'dentistes': 30.96, 'infirmiers': 97.99, 'kines': 92.79} ; APL : {'generalistes': 6.8, 'dentistes': 45.67, 'infirmiers': 387.21, 'kines': 221.1} ; moitiés des soins : {'apl': 42.39, 'temps': 46.0}
+
+66124 Font-Romeu-Odeillo-Via · 1762 hab. · 10 moins peuplées
+  servi : commerces 80 · restaurants 22 · services 80 · culture 66 · soins 78 · age 429
+  commerces : boulangerie 4 ; épicerie ou supérette 2 ; boucherie 4 ; primeur 0 ; autres alimentaires 1 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 22 ; 5610B 0 ; 5610C 9 ; autre 0
+  services : poste 1 ; coiffeur 4 ; banque 2 ; fleuriste 0 ; quincaillerie 1 ; presse 1 ; librairie 0 ; pressing 0 ; optique 2
+  culture (min Insee, dans la commune) : cinema 3 (1) ; bibliotheque 3 (1) ; spectacle 81 (0) ; exposition 17 (0) ; conservatoire 84 (0) ; patrimoine 96 (0)
+  soins (min Insee, dans la commune) : pharmacie 3 (1) ; laboratoire 10 (0) ; ophtalmologue 3 (1) ; gynecologue 8 (1) ; cardiologue 47 (0) ; dermatologue 48 (0) ; pediatre 12 (0) ; radiologue 47 (0) ; psychiatre 2 (1) ; orl 82 (0) ; gastro 48 (0) ; pneumologue 98 (0)
+  rangs : {'generalistes': 98.09, 'dentistes': 58.59, 'infirmiers': 38.89, 'kines': 98.07} ; APL : {'generalistes': 5.95, 'dentistes': 66.81, 'infirmiers': 107.52, 'kines': 269.0} ; moitiés des soins : {'apl': 39.17, 'temps': 38.8}
+
+07110 Joyeuse · 1811 hab. · 10 moins peuplées
+  servi : commerces 85 · restaurants 11 · services 95 · culture 89 · soins 75 · age 506
+  commerces : boulangerie 4 ; épicerie ou supérette 1 ; boucherie 2 ; primeur 0 ; autres alimentaires 1 ; poissonnerie 0 ; boissons 2 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 11 ; 5610B 0 ; 5610C 7 ; autre 0
+  services : poste 1 ; coiffeur 4 ; banque 2 ; fleuriste 4 ; quincaillerie 1 ; presse 1 ; librairie 0 ; pressing 1 ; optique 1
+  culture (min Insee, dans la commune) : cinema 4 (0) ; bibliotheque 2 (1) ; spectacle 17 (0) ; exposition 3 (1) ; conservatoire 51 (0) ; patrimoine 14 (0)
+  soins (min Insee, dans la commune) : pharmacie 3 (2) ; laboratoire 3 (1) ; ophtalmologue 23 (0) ; gynecologue 17 (0) ; cardiologue 24 (0) ; dermatologue 26 (0) ; pediatre 24 (0) ; radiologue 24 (0) ; psychiatre 24 (0) ; orl 24 (0) ; gastro 24 (0) ; pneumologue 26 (0)
+  rangs : {'generalistes': 74.46, 'dentistes': 18.7, 'infirmiers': 70.26, 'kines': 73.03} ; APL : {'generalistes': 4.13, 'dentistes': 34.4, 'infirmiers': 175.56, 'kines': 155.03} ; moitiés des soins : {'apl': 31.16, 'temps': 44.0}
+
+2B009 Aléria · 2267 hab. · 10 moins peuplées
+  servi : commerces 100 · restaurants 12 · services 85 · culture 55 · soins 81 · age 442
+  commerces : boulangerie 2 ; épicerie ou supérette 1 ; boucherie 1 ; primeur 1 ; autres alimentaires 1 ; poissonnerie 1 ; boissons 2 ; (supermarchés, hors note : 1)
+  restaurants : 5610A 12 ; 5610B 0 ; 5610C 10 ; autre 0
+  services : poste 1 ; coiffeur 6 ; banque 1 ; fleuriste 1 ; quincaillerie 2 ; presse 1 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 25 (0) ; bibliotheque 3 (1) ; spectacle 69 (0) ; exposition 4 (1) ; conservatoire 72 (0) ; patrimoine 70 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (2) ; laboratoire 17 (0) ; ophtalmologue 44 (0) ; gynecologue 56 (0) ; cardiologue 44 (0) ; dermatologue 37 (0) ; pediatre 20 (0) ; radiologue 19 (0) ; psychiatre 33 (0) ; orl 56 (0) ; gastro 67 (0) ; pneumologue 56 (0)
+  rangs : {'generalistes': 88.79, 'dentistes': 95.2, 'infirmiers': 99.48, 'kines': 93.05} ; APL : {'generalistes': 4.6, 'dentistes': 115.58, 'infirmiers': 433.47, 'kines': 224.1} ; moitiés des soins : {'apl': 46.32, 'temps': 34.2}
+
+30212 Remoulins · 2278 hab. · 10 moins peuplées
+  servi : commerces 80 · restaurants 14 · services 85 · culture 79 · soins 77 · age 423
+  commerces : boulangerie 4 ; épicerie ou supérette 4 ; boucherie 3 ; primeur 0 ; autres alimentaires 2 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 3)
+  restaurants : 5610A 14 ; 5610B 0 ; 5610C 7 ; autre 0
+  services : poste 2 ; coiffeur 7 ; banque 3 ; fleuriste 3 ; quincaillerie 0 ; presse 1 ; librairie 0 ; pressing 1 ; optique 2
+  culture (min Insee, dans la commune) : cinema 19 (0) ; bibliotheque 2 (2) ; spectacle 18 (0) ; exposition 12 (0) ; conservatoire 22 (0) ; patrimoine 24 (0)
+  soins (min Insee, dans la commune) : pharmacie 1 (2) ; laboratoire 3 (1) ; ophtalmologue 1 (1) ; gynecologue 18 (0) ; cardiologue 18 (0) ; dermatologue 18 (0) ; pediatre 17 (0) ; radiologue 18 (0) ; psychiatre 2 (3) ; orl 17 (0) ; gastro 17 (0) ; pneumologue 18 (0)
+  rangs : {'generalistes': 65.64, 'dentistes': 36.77, 'infirmiers': 88.59, 'kines': 46.23} ; APL : {'generalistes': 3.71, 'dentistes': 50.6, 'infirmiers': 237.74, 'kines': 102.97} ; moitiés des soins : {'apl': 31.26, 'temps': 45.4}
+
+04067 Curel · 65 hab. · 1 % commerces
+  servi : commerces 60 · restaurants 0 · services 0 · culture 36 · soins 19 · age 499
+  commerces : boulangerie 1 ; épicerie ou supérette 1 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 32 (0) ; bibliotheque 9 (0) ; spectacle 47 (0) ; exposition 32 (0) ; conservatoire 67 (0) ; patrimoine 52 (0)
+  soins (min Insee, dans la commune) : pharmacie 28 (0) ; laboratoire 38 (0) ; ophtalmologue 44 (0) ; gynecologue 65 (0) ; cardiologue 32 (0) ; dermatologue 61 (0) ; pediatre 49 (0) ; radiologue 32 (0) ; psychiatre 32 (0) ; orl 32 (0) ; gastro 66 (0) ; pneumologue 65 (0)
+  rangs : {'generalistes': 0.45, 'dentistes': 0.0, 'infirmiers': 21.16, 'kines': 0.72} ; APL : {'generalistes': 0.55, 'dentistes': 0.0, 'infirmiers': 86.97, 'kines': 19.09} ; moitiés des soins : {'apl': 2.27, 'temps': 16.4}
+
+56085 Hœdic · 104 hab. · 1 % commerces
+  servi : commerces 60 · restaurants 3 · services 20 · culture 25 · soins None · age 488
+  commerces : boulangerie 1 ; épicerie ou supérette 1 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 3 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 1 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema None (0) ; bibliotheque 1 (1) ; spectacle None (0) ; exposition None (0) ; conservatoire None (0) ; patrimoine None (0)
+  soins (min Insee, dans la commune) : pharmacie None (0) ; laboratoire None (0) ; ophtalmologue None (0) ; gynecologue None (0) ; cardiologue None (0) ; dermatologue None (0) ; pediatre None (0) ; radiologue None (0) ; psychiatre None (0) ; orl None (0) ; gastro None (0) ; pneumologue None (0)
+  rangs : {'generalistes': 0.0, 'dentistes': 0.0, 'infirmiers': 75.58, 'kines': 0.0} ; APL : {'generalistes': 0.0, 'dentistes': 0.0, 'infirmiers': 188.94, 'kines': 0.0} ; moitiés des soins : None
+
+62103 Béhagnies · 114 hab. · 1 % commerces
+  servi : commerces 60 · restaurants 0 · services 0 · culture 64 · soins 62 · age 441
+  commerces : boulangerie 1 ; épicerie ou supérette 1 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 24 (0) ; bibliotheque 6 (0) ; spectacle 35 (0) ; exposition 6 (0) ; conservatoire 26 (0) ; patrimoine 40 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 7 (0) ; ophtalmologue 23 (0) ; gynecologue 28 (0) ; cardiologue 22 (0) ; dermatologue 23 (0) ; pediatre 29 (0) ; radiologue 6 (0) ; psychiatre 23 (0) ; orl 23 (0) ; gastro 6 (0) ; pneumologue 29 (0)
+  rangs : {'generalistes': 42.05, 'dentistes': 35.46, 'infirmiers': 58.63, 'kines': 33.72} ; APL : {'generalistes': 2.93, 'dentistes': 49.39, 'infirmiers': 146.79, 'kines': 85.16} ; moitiés des soins : {'apl': 21.61, 'temps': 40.8}
+
+50353 Le Mont-Saint-Michel · 23 hab. · 1 % restaurants
+  servi : commerces 30 · restaurants 9 · services 20 · culture 48 · soins 34 · age 450
+  commerces : boulangerie 0 ; épicerie ou supérette 1 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 9 ; 5610B 0 ; 5610C 5 ; autre 0
+  services : poste 1 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 28 (0) ; bibliotheque 13 (0) ; spectacle 45 (0) ; exposition 31 (0) ; conservatoire 49 (0) ; patrimoine 4 (1)
+  soins (min Insee, dans la commune) : pharmacie 12 (0) ; laboratoire 23 (0) ; ophtalmologue 28 (0) ; gynecologue 27 (0) ; cardiologue 19 (0) ; dermatologue 27 (0) ; pediatre 27 (0) ; radiologue 29 (0) ; psychiatre 29 (0) ; orl 29 (0) ; gastro 29 (0) ; pneumologue 29 (0)
+  rangs : {'generalistes': 0.45, 'dentistes': 2.35, 'infirmiers': 0.64, 'kines': 0.37} ; APL : {'generalistes': 0.55, 'dentistes': 9.57, 'infirmiers': 34.4, 'kines': 12.57} ; moitiés des soins : {'apl': 0.43, 'temps': 34.0}
+
+65199 Germ · 33 hab. · 1 % restaurants
+  servi : commerces 35 · restaurants 10 · services 30 · culture 49 · soins 49 · age 470
+  commerces : boulangerie 0 ; épicerie ou supérette 1 ; boucherie 0 ; primeur 0 ; autres alimentaires 1 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 10 ; 5610B 0 ; 5610C 4 ; autre 0
+  services : poste 1 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 1 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 11 (0) ; bibliotheque 20 (0) ; spectacle 55 (0) ; exposition 26 (0) ; conservatoire 70 (0) ; patrimoine 74 (0)
+  soins (min Insee, dans la commune) : pharmacie 11 (0) ; laboratoire 25 (0) ; ophtalmologue 29 (0) ; gynecologue 69 (0) ; cardiologue 69 (0) ; dermatologue 74 (0) ; pediatre 72 (0) ; radiologue 47 (0) ; psychiatre 61 (0) ; orl 25 (0) ; gastro 41 (0) ; pneumologue 69 (0)
+  rangs : {'generalistes': 96.75, 'dentistes': 1.67, 'infirmiers': 0.32, 'kines': 58.58} ; APL : {'generalistes': 5.67, 'dentistes': 6.66, 'infirmiers': 27.6, 'kines': 126.25} ; moitiés des soins : {'apl': 27.31, 'temps': 21.2}
+
+31221 Gouaux-de-Larboust · 40 hab. · 1 % restaurants
+  servi : commerces 30 · restaurants 3 · services 0 · culture 46 · soins 30 · age 538
+  commerces : boulangerie 0 ; épicerie ou supérette 2 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 3 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 14 (0) ; bibliotheque 29 (0) ; spectacle 59 (0) ; exposition 14 (0) ; conservatoire 61 (0) ; patrimoine 79 (0)
+  soins (min Insee, dans la commune) : pharmacie 14 (0) ; laboratoire 13 (0) ; ophtalmologue 39 (0) ; gynecologue 61 (0) ; cardiologue 60 (0) ; dermatologue 94 (0) ; pediatre 82 (0) ; radiologue 56 (0) ; psychiatre 51 (0) ; orl 13 (0) ; gastro 29 (0) ; pneumologue 61 (0)
+  rangs : {'generalistes': 23.22, 'dentistes': 5.93, 'infirmiers': 3.87, 'kines': 12.11} ; APL : {'generalistes': 2.29, 'dentistes': 18.08, 'infirmiers': 56.89, 'kines': 55.48} ; moitiés des soins : {'apl': 7.39, 'temps': 23.0}
+
+66151 Prats-de-Sournia · 76 hab. · 1 % services
+  servi : commerces 0 · restaurants 0 · services 40 · culture 40 · soins 46 · age 598
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 1 ; coiffeur 1 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 27 (0) ; bibliotheque 1 (1) ; spectacle 48 (0) ; exposition 54 (0) ; conservatoire 51 (0) ; patrimoine 62 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 30 (0) ; ophtalmologue 33 (0) ; gynecologue 27 (0) ; cardiologue 27 (0) ; dermatologue 33 (0) ; pediatre 51 (0) ; radiologue 33 (0) ; psychiatre 30 (0) ; orl 48 (0) ; gastro 33 (0) ; pneumologue 52 (0)
+  rangs : {'generalistes': 54.96, 'dentistes': 0.0, 'infirmiers': 0.0, 'kines': 0.0} ; APL : {'generalistes': 3.36, 'dentistes': 0.0, 'infirmiers': 0.0, 'kines': 0.0} ; moitiés des soins : {'apl': 13.74, 'temps': 32.2}
+
+71363 Le Puley · 79 hab. · 1 % services
+  servi : commerces 0 · restaurants 0 · services 40 · culture 63 · soins 42 · age 499
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 1 ; coiffeur 1 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 25 (0) ; bibliotheque 11 (0) ; spectacle 21 (0) ; exposition 8 (0) ; conservatoire 26 (0) ; patrimoine 37 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 15 (0) ; ophtalmologue 16 (0) ; gynecologue 23 (0) ; cardiologue 14 (0) ; dermatologue 34 (0) ; pediatre 25 (0) ; radiologue 17 (0) ; psychiatre 19 (0) ; orl 25 (0) ; gastro 23 (0) ; pneumologue 27 (0)
+  rangs : {'generalistes': 1.43, 'dentistes': 10.83, 'infirmiers': 13.11, 'kines': 1.44} ; APL : {'generalistes': 0.97, 'dentistes': 25.06, 'infirmiers': 76.05, 'kines': 26.21} ; moitiés des soins : {'apl': 2.82, 'temps': 39.4}
+
+2A203 Partinello · 94 hab. · 1 % services
+  servi : commerces 0 · restaurants 1 · services 40 · culture 33 · soins 14 · age 599
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 1 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 1 ; coiffeur 1 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 33 (0) ; bibliotheque 1 (1) ; spectacle 85 (0) ; exposition 47 (0) ; conservatoire 101 (0) ; patrimoine 91 (0)
+  soins (min Insee, dans la commune) : pharmacie 14 (0) ; laboratoire 70 (0) ; ophtalmologue 107 (0) ; gynecologue 68 (0) ; cardiologue 46 (0) ; dermatologue 43 (0) ; pediatre 99 (0) ; radiologue 85 (0) ; psychiatre 66 (0) ; orl 88 (0) ; gastro 99 (0) ; pneumologue 102 (0)
+  rangs : {'generalistes': 0.0, 'dentistes': 0.0, 'infirmiers': 0.0, 'kines': 0.0} ; APL : {'generalistes': 0.0, 'dentistes': 0.0, 'infirmiers': 0.0, 'kines': 0.0} ; moitiés des soins : {'apl': 0.0, 'temps': 14.2}
+
+39568 Villerserine · 33 hab. · 1 % culture
+  servi : commerces 0 · restaurants 0 · services 0 · culture 96 · soins 65 · age 467
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 8 (0) ; bibliotheque 8 (0) ; spectacle 5 (0) ; exposition 10 (0) ; conservatoire 22 (0) ; patrimoine 15 (0)
+  soins (min Insee, dans la commune) : pharmacie 8 (0) ; laboratoire 9 (0) ; ophtalmologue 17 (0) ; gynecologue 19 (0) ; cardiologue 17 (0) ; dermatologue 32 (0) ; pediatre 24 (0) ; radiologue 23 (0) ; psychiatre 23 (0) ; orl 23 (0) ; gastro 36 (0) ; pneumologue 23 (0)
+  rangs : {'generalistes': 73.27, 'dentistes': 26.48, 'infirmiers': 43.44, 'kines': 15.37} ; APL : {'generalistes': 4.07, 'dentistes': 41.93, 'infirmiers': 115.26, 'kines': 59.86} ; moitiés des soins : {'apl': 26.08, 'temps': 39.2}
+
+32008 Armentieux · 73 hab. · 1 % culture
+  servi : commerces 0 · restaurants 0 · services 0 · culture 96 · soins 56 · age 583
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 10 (0) ; bibliotheque 8 (0) ; spectacle 6 (0) ; exposition 9 (0) ; conservatoire 39 (0) ; patrimoine 10 (0)
+  soins (min Insee, dans la commune) : pharmacie 9 (0) ; laboratoire 12 (0) ; ophtalmologue 19 (0) ; gynecologue 40 (0) ; cardiologue 20 (0) ; dermatologue 38 (0) ; pediatre 38 (0) ; radiologue 20 (0) ; psychiatre 30 (0) ; orl 34 (0) ; gastro 41 (0) ; pneumologue 40 (0)
+  rangs : {'generalistes': 41.83, 'dentistes': 18.56, 'infirmiers': 56.59, 'kines': 47.94} ; APL : {'generalistes': 2.92, 'dentistes': 34.23, 'infirmiers': 141.75, 'kines': 105.6} ; moitiés des soins : {'apl': 20.37, 'temps': 36.0}
+
+09013 Arabaux · 79 hab. · 1 % culture
+  servi : commerces 0 · restaurants 0 · services 0 · culture 96 · soins 58 · age 451
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 7 (0) ; bibliotheque 9 (0) ; spectacle 9 (0) ; exposition 9 (0) ; conservatoire 8 (0) ; patrimoine 35 (0)
+  soins (min Insee, dans la commune) : pharmacie 8 (0) ; laboratoire 9 (0) ; ophtalmologue 21 (0) ; gynecologue 7 (0) ; cardiologue 9 (0) ; dermatologue 50 (0) ; pediatre 14 (0) ; radiologue 9 (0) ; psychiatre 9 (0) ; orl 10 (0) ; gastro 53 (0) ; pneumologue 9 (0)
+  rangs : {'generalistes': 23.69, 'dentistes': 32.82, 'infirmiers': 42.96, 'kines': 28.52} ; APL : {'generalistes': 2.3, 'dentistes': 47.3, 'infirmiers': 114.31, 'kines': 78.35} ; moitiés des soins : {'apl': 14.93, 'temps': 42.6}
+
+2A064 Cardo-Torgia · 32 hab. · 1 % soins
+  servi : commerces 0 · restaurants 0 · services 0 · culture 48 · soins 83 · age 621
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 30 (0) ; bibliotheque 19 (0) ; spectacle 36 (0) ; exposition 28 (0) ; conservatoire 34 (0) ; patrimoine 118 (0)
+  soins (min Insee, dans la commune) : pharmacie 2 (0) ; laboratoire 27 (0) ; ophtalmologue 25 (0) ; gynecologue 28 (0) ; cardiologue 32 (0) ; dermatologue 33 (0) ; pediatre 33 (0) ; radiologue 31 (0) ; psychiatre 26 (0) ; orl 33 (0) ; gastro 33 (0) ; pneumologue 35 (0)
+  rangs : {'generalistes': 89.83, 'dentistes': 93.48, 'infirmiers': 99.92, 'kines': 99.97} ; APL : {'generalistes': 4.68, 'dentistes': 108.38, 'infirmiers': 572.53, 'kines': 393.5} ; moitiés des soins : {'apl': 46.8, 'temps': 36.4}
+
+02345 Gibercourt · 37 hab. · 1 % soins
+  servi : commerces 0 · restaurants 0 · services 0 · culture 79 · soins 82 · age 356
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 13 (0) ; bibliotheque 6 (0) ; spectacle 13 (0) ; exposition 14 (0) ; conservatoire 14 (0) ; patrimoine 40 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 12 (0) ; ophtalmologue 13 (0) ; gynecologue 14 (0) ; cardiologue 14 (0) ; dermatologue 14 (0) ; pediatre 13 (0) ; radiologue 9 (0) ; psychiatre 14 (0) ; orl 15 (0) ; gastro 15 (0) ; pneumologue 14 (0)
+  rangs : {'generalistes': 81.08, 'dentistes': 62.17, 'infirmiers': 88.29, 'kines': 34.92} ; APL : {'generalistes': 4.36, 'dentistes': 70.48, 'infirmiers': 234.76, 'kines': 86.96} ; moitiés des soins : {'apl': 37.06, 'temps': 45.0}
+
+31514 Saint-Rome · 57 hab. · 1 % soins
+  servi : commerces 0 · restaurants 0 · services 0 · culture 81 · soins 85 · age 437
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 6 (0) ; bibliotheque 5 (0) ; spectacle 13 (0) ; exposition 25 (0) ; conservatoire 37 (0) ; patrimoine 24 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 6 (0) ; ophtalmologue 14 (0) ; gynecologue 10 (0) ; cardiologue 8 (0) ; dermatologue 7 (0) ; pediatre 14 (0) ; radiologue 8 (0) ; psychiatre 13 (0) ; orl 25 (0) ; gastro 9 (0) ; pneumologue 6 (0)
+  rangs : {'generalistes': 92.28, 'dentistes': 58.36, 'infirmiers': 68.27, 'kines': 81.37} ; APL : {'generalistes': 4.95, 'dentistes': 66.53, 'infirmiers': 169.85, 'kines': 178.53} ; moitiés des soins : {'apl': 39.8, 'temps': 45.6}
+
+55033 Baulny · 19 hab. · 1 % age
+  servi : commerces 0 · restaurants 0 · services 0 · culture 48 · soins 41 · age 302
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 36 (0) ; bibliotheque 6 (0) ; spectacle 64 (0) ; exposition 6 (0) ; conservatoire 69 (0) ; patrimoine 62 (0)
+  soins (min Insee, dans la commune) : pharmacie 6 (0) ; laboratoire 35 (0) ; ophtalmologue 36 (0) ; gynecologue 35 (0) ; cardiologue 36 (0) ; dermatologue 34 (0) ; pediatre 44 (0) ; radiologue 36 (0) ; psychiatre 43 (0) ; orl 45 (0) ; gastro 35 (0) ; pneumologue 69 (0)
+  rangs : {'generalistes': 22.76, 'dentistes': 16.31, 'infirmiers': 39.18, 'kines': 4.41} ; APL : {'generalistes': 2.27, 'dentistes': 31.69, 'infirmiers': 107.92, 'kines': 39.26} ; moitiés des soins : {'apl': 11.46, 'temps': 29.6}
+
+61272 Le Ménil-Vicomte · 29 hab. · 1 % age
+  servi : commerces 0 · restaurants 0 · services 0 · culture 63 · soins 35 · age 302
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 11 (0) ; bibliotheque 8 (0) ; spectacle 33 (0) ; exposition 23 (0) ; conservatoire 33 (0) ; patrimoine 35 (0)
+  soins (min Insee, dans la commune) : pharmacie 10 (0) ; laboratoire 25 (0) ; ophtalmologue 33 (0) ; gynecologue 27 (0) ; cardiologue 32 (0) ; dermatologue 31 (0) ; pediatre 25 (0) ; radiologue 33 (0) ; psychiatre 26 (0) ; orl 40 (0) ; gastro 35 (0) ; pneumologue 35 (0)
+  rangs : {'generalistes': 4.72, 'dentistes': 4.8, 'infirmiers': 2.4, 'kines': 10.76} ; APL : {'generalistes': 1.41, 'dentistes': 15.92, 'infirmiers': 50.65, 'kines': 53.18} ; moitiés des soins : {'apl': 2.44, 'temps': 33.0}
+
+54233 Gondrexon · 31 hab. · 1 % age
+  servi : commerces 0 · restaurants 0 · services 0 · culture 48 · soins 32 · age 350
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 13 (0) ; bibliotheque 12 (0) ; spectacle 52 (0) ; exposition 32 (0) ; conservatoire 34 (0) ; patrimoine 38 (0)
+  soins (min Insee, dans la commune) : pharmacie 13 (0) ; laboratoire 27 (0) ; ophtalmologue 30 (0) ; gynecologue 46 (0) ; cardiologue 30 (0) ; dermatologue 31 (0) ; pediatre 31 (0) ; radiologue 32 (0) ; psychiatre 34 (0) ; orl 30 (0) ; gastro 28 (0) ; pneumologue 31 (0)
+  rangs : {'generalistes': 1.21, 'dentistes': 0.0, 'infirmiers': 21.66, 'kines': 1.31} ; APL : {'generalistes': 0.9, 'dentistes': 0.0, 'infirmiers': 87.78, 'kines': 25.18} ; moitiés des soins : {'apl': 2.53, 'temps': 29.6}
+
+70166 Comberjon · 141 hab. · village à 100
+  servi : commerces 0 · restaurants 0 · services 0 · culture 100 · soins 86 · age 511
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 6 (0) ; bibliotheque 3 (0) ; spectacle 7 (0) ; exposition 8 (0) ; conservatoire 7 (0) ; patrimoine 8 (0)
+  soins (min Insee, dans la commune) : pharmacie 5 (0) ; laboratoire 6 (0) ; ophtalmologue 9 (0) ; gynecologue 6 (0) ; cardiologue 9 (0) ; dermatologue 8 (0) ; pediatre 33 (0) ; radiologue 10 (0) ; psychiatre 6 (0) ; orl 8 (0) ; gastro 9 (0) ; pneumologue 10 (0)
+  rangs : {'generalistes': 92.09, 'dentistes': 79.54, 'infirmiers': 46.71, 'kines': 59.9} ; APL : {'generalistes': 4.92, 'dentistes': 87.72, 'infirmiers': 121.33, 'kines': 129.53} ; moitiés des soins : {'apl': 38.64, 'temps': 47.8}
+
+70179 Coulevon · 176 hab. · village à 100
+  servi : commerces 0 · restaurants 0 · services 0 · culture 100 · soins 83 · age 502
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 3 (0) ; bibliotheque 3 (0) ; spectacle 6 (0) ; exposition 6 (0) ; conservatoire 6 (0) ; patrimoine 6 (0)
+  soins (min Insee, dans la commune) : pharmacie 3 (0) ; laboratoire 4 (0) ; ophtalmologue 8 (0) ; gynecologue 3 (0) ; cardiologue 8 (0) ; dermatologue 6 (0) ; pediatre 32 (0) ; radiologue 9 (0) ; psychiatre 5 (0) ; orl 6 (0) ; gastro 8 (0) ; pneumologue 9 (0)
+  rangs : {'generalistes': 78.69, 'dentistes': 79.54, 'infirmiers': 42.43, 'kines': 54.36} ; APL : {'generalistes': 4.31, 'dentistes': 87.72, 'infirmiers': 113.38, 'kines': 117.44} ; moitiés des soins : {'apl': 34.59, 'temps': 48.8}
+
+14082 La Boissière · 187 hab. · village à 100
+  servi : commerces 30 · restaurants 0 · services 20 · culture 100 · soins 64 · age 345
+  commerces : boulangerie 1 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 2 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 10 (0) ; bibliotheque 9 (0) ; spectacle 10 (0) ; exposition 8 (0) ; conservatoire 10 (0) ; patrimoine 9 (0)
+  soins (min Insee, dans la commune) : pharmacie 8 (0) ; laboratoire 9 (0) ; ophtalmologue 9 (0) ; gynecologue 9 (0) ; cardiologue 10 (0) ; dermatologue 10 (0) ; pediatre 10 (0) ; radiologue 10 (0) ; psychiatre 11 (0) ; orl 37 (0) ; gastro 11 (0) ; pneumologue 12 (0)
+  rangs : {'generalistes': 29.46, 'dentistes': 63.11, 'infirmiers': 41.82, 'kines': 23.01} ; APL : {'generalistes': 2.52, 'dentistes': 71.33, 'infirmiers': 112.51, 'kines': 71.25} ; moitiés des soins : {'apl': 19.01, 'temps': 45.2}
+
+67249 Krautwiller · 220 hab. · village à 100
+  servi : commerces 0 · restaurants 0 · services 20 · culture 90 · soins 99 · age 384
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 1 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 3 (0) ; bibliotheque 4 (0) ; spectacle 13 (0) ; exposition 13 (0) ; conservatoire 18 (0) ; patrimoine 5 (0)
+  soins (min Insee, dans la commune) : pharmacie 4 (0) ; laboratoire 2 (0) ; ophtalmologue 5 (0) ; gynecologue 4 (0) ; cardiologue 13 (0) ; dermatologue 4 (0) ; pediatre 4 (0) ; radiologue 15 (0) ; psychiatre 12 (0) ; orl 15 (0) ; gastro 4 (0) ; pneumologue 13 (0)
+  rangs : {'generalistes': 98.71, 'dentistes': 99.67, 'infirmiers': 96.04, 'kines': 98.12} ; APL : {'generalistes': 6.19, 'dentistes': 126.62, 'infirmiers': 303.51, 'kines': 271.57} ; moitiés des soins : {'apl': 49.15, 'temps': 50.0}
+
+67417 Rottelsheim · 301 hab. · village à 100
+  servi : commerces 30 · restaurants 1 · services 0 · culture 90 · soins 98 · age 446
+  commerces : boulangerie 1 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 1 ; 5610B 0 ; 5610C 1 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 7 (0) ; bibliotheque 6 (0) ; spectacle 11 (0) ; exposition 11 (0) ; conservatoire 20 (0) ; patrimoine 7 (0)
+  soins (min Insee, dans la commune) : pharmacie 5 (0) ; laboratoire 6 (0) ; ophtalmologue 7 (0) ; gynecologue 6 (0) ; cardiologue 11 (0) ; dermatologue 6 (0) ; pediatre 5 (0) ; radiologue 13 (0) ; psychiatre 10 (0) ; orl 13 (0) ; gastro 5 (0) ; pneumologue 11 (0)
+  rangs : {'generalistes': 98.03, 'dentistes': 99.64, 'infirmiers': 95.21, 'kines': 97.37} ; APL : {'generalistes': 5.92, 'dentistes': 124.52, 'infirmiers': 295.04, 'kines': 257.11} ; moitiés des soins : {'apl': 48.86, 'temps': 49.0}
+
+59208 Escobecques · 302 hab. · village à 100
+  servi : commerces 0 · restaurants 0 · services 0 · culture 100 · soins 97 · age 452
+  commerces : boulangerie 0 ; épicerie ou supérette 0 ; boucherie 0 ; primeur 0 ; autres alimentaires 0 ; poissonnerie 0 ; boissons 0 ; (supermarchés, hors note : 0)
+  restaurants : 5610A 0 ; 5610B 0 ; 5610C 0 ; autre 0
+  services : poste 0 ; coiffeur 0 ; banque 0 ; fleuriste 0 ; quincaillerie 0 ; presse 0 ; librairie 0 ; pressing 0 ; optique 0
+  culture (min Insee, dans la commune) : cinema 7 (0) ; bibliotheque 2 (1) ; spectacle 10 (0) ; exposition 10 (0) ; conservatoire 10 (0) ; patrimoine 10 (0)
+  soins (min Insee, dans la commune) : pharmacie 5 (0) ; laboratoire 4 (0) ; ophtalmologue 5 (0) ; gynecologue 11 (0) ; cardiologue 10 (0) ; dermatologue 8 (0) ; pediatre 10 (0) ; radiologue 7 (0) ; psychiatre 6 (0) ; orl 11 (0) ; gastro 12 (0) ; pneumologue 11 (0)
+  rangs : {'generalistes': 99.13, 'dentistes': 80.33, 'infirmiers': 88.31, 'kines': 99.03} ; APL : {'generalistes': 6.47, 'dentistes': 88.75, 'infirmiers': 235.0, 'kines': 294.0} ; moitiés des soins : {'apl': 46.6, 'temps': 50.0}
+
+positions des 18 sortes : 109850 (sans position, écartées : 120) ; lignes de noms : 677
