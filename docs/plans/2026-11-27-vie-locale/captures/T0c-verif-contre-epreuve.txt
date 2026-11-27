@@ -1,0 +1,83 @@
+lignes de l'extrait : 2342797 ; communes avec des lignes : 34736 ; hors carte : []
+apl-medecins-generalistes.xlsx : en-tête ligne 9, colonne « APL aux médecins généralistes de 65 ans ou moins », 34890 lignes, 34740 communes avec un rang, population classée 65846255, recalées {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+apl-chirurgiens-dentistes.xlsx : en-tête ligne 9, colonne « APL aux chirurgiens-dentistes », 34890 lignes, 34740 communes avec un rang, population classée 65846255, recalées {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+apl-infirmiers.xlsx : en-tête ligne 9, colonne « APL aux infirmières », 34890 lignes, 34740 communes avec un rang, population classée 65846255, recalées {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+apl-kinesitherapeutes.xlsx : en-tête ligne 9, colonne « APL aux kinésithérapeutes », 34890 lignes, 34740 communes avec un rang, population classée 65846255, recalées {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+Rangs tous âges, colonne « APL aux médecins généralistes » :
+  Chamonix-Mont-Blanc (74056) : 97.212 (mesures.md 97.2) écart 0.012 APL 6.27 ok
+  Bordeaux (33063) : 96.795 (mesures.md 96.8) écart 0.005 APL 6.25 ok
+  La Rochelle (17300) : 94.558 (mesures.md 94.6) écart 0.042 APL 5.80 ok
+  Paris (75056) : 89.543 (mesures.md 89.5) écart 0.043 APL 5.50 ok
+  Marseille (13055) : 86.086 (mesures.md 86.1) écart 0.014 APL 5.20 ok
+  Nantes (44109) : 76.059 (mesures.md 76.1) écart 0.041 APL 4.69 ok
+  Lyon (69123) : 74.015 (mesures.md 74.0) écart 0.015 APL 4.60 ok
+  Toulouse (31555) : 69.864 (mesures.md 69.9) écart 0.036 APL 4.41 ok
+  Les Sables-d'Olonne (85194) : 66.014 (mesures.md 66.0) écart 0.014 APL 4.21 ok
+  Le Havre (76351) : 51.974 (mesures.md 52.0) écart 0.026 APL 3.71 ok
+  Auch (32013) : 48.498 (mesures.md 48.5) écart 0.002 APL 3.57 ok
+  Mende (48095) : 30.605 (mesures.md 30.6) écart 0.005 APL 2.96 ok
+  Tende (06163) : 14.488 (mesures.md 14.5) écart 0.012 APL 2.35 ok
+  Saint-Véran (05157) : 3.361 (mesures.md 3.4) écart 0.039 APL 1.58 ok
+  plus grand écart : 0.043
+
+Les 8 communes :
+Auch (32013), population 22428
+  temps arrondis : cinema 4 ; bibliotheque 4 ; spectacle 3 ; exposition 4 ; conservatoire 56 ; patrimoine 4 ; pharmacie 2 ; laboratoire 3 ; ophtalmologue 2 ; gynecologue 4 ; cardiologue 3 ; dermatologue 4 ; pediatre 3 ; radiologue 3 ; psychiatre 2 ; orl 3 ; gastro 26 ; pneumologue 4
+  temps exacts   : cinema 3.96 ; bibliotheque 4.04 ; spectacle 3.04 ; exposition 3.82 ; conservatoire 55.96 ; patrimoine 3.78 ; pharmacie 1.76 ; laboratoire 2.89 ; ophtalmologue 2.48 ; gynecologue 3.57 ; cardiologue 2.93 ; dermatologue 3.64 ; pediatre 2.74 ; radiologue 2.55 ; psychiatre 2.42 ; orl 3.04 ; gastro 25.62 ; pneumologue 3.82
+  culture recalculée 95 (exacte 95.0000) ; servie 95 ; égal
+  rangs : generalistes 29.596 (APL 2.521) ; dentistes 79.629 (APL 87.932) ; infirmiers 70.389 (APL 176.189) ; kines 52.087 (APL 112.597)
+  soins recalculés 75 (APL 25.0052 + temps 49.8000 = 74.8052) ; servis 75 ; égal
+Mende (48095), population 12464
+  temps arrondis : cinema 3 ; bibliotheque 4 ; spectacle 2 ; exposition 3 ; conservatoire 2 ; patrimoine 73 ; pharmacie 2 ; laboratoire 4 ; ophtalmologue 2 ; gynecologue 3 ; cardiologue 25 ; dermatologue 28 ; pediatre 2 ; radiologue 3 ; psychiatre 3 ; orl 2 ; gastro 28 ; pneumologue 3
+  temps exacts   : cinema 2.78 ; bibliotheque 3.64 ; spectacle 2.25 ; exposition 2.97 ; conservatoire 2.44 ; patrimoine 72.75 ; pharmacie 1.63 ; laboratoire 3.92 ; ophtalmologue 2.47 ; gynecologue 3.45 ; cardiologue 25.02 ; dermatologue 27.57 ; pediatre 1.92 ; radiologue 2.87 ; psychiatre 3.37 ; orl 2.27 ; gastro 27.86 ; pneumologue 3.31
+  culture recalculée 95 (exacte 95.0000) ; servie 95 ; égal
+  rangs : generalistes 35.712 (APL 2.709) ; dentistes 67.026 (APL 75.260) ; infirmiers 86.621 (APL 225.528) ; kines 92.126 (APL 217.071)
+  soins recalculés 77 (APL 28.8990 + temps 48.2000 = 77.0990) ; servis 77 ; égal
+Saint-Véran (05157), population 160
+  temps arrondis : cinema 34 ; bibliotheque 1 ; spectacle 95 ; exposition 18 ; conservatoire 57 ; patrimoine 44 ; pharmacie 17 ; laboratoire 56 ; ophtalmologue 55 ; gynecologue 56 ; cardiologue 57 ; dermatologue 89 ; pediatre 90 ; radiologue 60 ; psychiatre 50 ; orl 57 ; gastro 63 ; pneumologue 139
+  temps exacts   : cinema 34.42 ; bibliotheque 1.01 ; spectacle 94.77 ; exposition 17.62 ; conservatoire 56.68 ; patrimoine 44.0 ; pharmacie 17.39 ; laboratoire 56.19 ; ophtalmologue 55.27 ; gynecologue 56.19 ; cardiologue 57.32 ; dermatologue 88.6 ; pediatre 89.94 ; radiologue 60.26 ; psychiatre 49.62 ; orl 57.42 ; gastro 63.28 ; pneumologue 138.85
+  culture recalculée 45 (exacte 45.0000) ; servie 45 ; égal
+  rangs : generalistes 6.857 (APL 1.585) ; dentistes 6.978 (APL 19.775) ; infirmiers 1.996 (APL 48.633) ; kines 12.116 (APL 55.536)
+  soins recalculés 18 (APL 3.2174 + temps 15.0000 = 18.2174) ; servis 18 ; égal
+Bordeaux (33063), population 267991
+  temps arrondis : cinema 4 ; bibliotheque 3 ; spectacle 4 ; exposition 5 ; conservatoire 11 ; patrimoine 6 ; pharmacie 1 ; laboratoire 2 ; ophtalmologue 3 ; gynecologue 3 ; cardiologue 3 ; dermatologue 3 ; pediatre 4 ; radiologue 3 ; psychiatre 1 ; orl 3 ; gastro 4 ; pneumologue 4
+  temps exacts   : cinema 3.95 ; bibliotheque 2.94 ; spectacle 4.06 ; exposition 4.74 ; conservatoire 10.8 ; patrimoine 6.07 ; pharmacie 1.0 ; laboratoire 1.88 ; ophtalmologue 2.84 ; gynecologue 2.62 ; cardiologue 2.69 ; dermatologue 2.53 ; pediatre 3.66 ; radiologue 2.84 ; psychiatre 1.16 ; orl 3.19 ; gastro 3.89 ; pneumologue 4.21
+  culture recalculée 99 (exacte 98.7500) ; servie 99 ; égal
+  rangs : generalistes 97.189 (APL 5.717) ; dentistes 88.713 (APL 100.112) ; infirmiers 84.449 (APL 217.720) ; kines 89.971 (APL 205.767)
+  soins recalculés 96 (APL 46.1120 + temps 50.0000 = 96.1120) ; servis 96 ; égal
+Paris (75056), population 2103778
+  temps arrondis : cinema 3 ; bibliotheque 3 ; spectacle 3 ; exposition 4 ; conservatoire 4 ; patrimoine 7 ; pharmacie 1 ; laboratoire 2 ; ophtalmologue 2 ; gynecologue 2 ; cardiologue 2 ; dermatologue 2 ; pediatre 2 ; radiologue 2 ; psychiatre 1 ; orl 2 ; gastro 2 ; pneumologue 3
+  temps exacts   : cinema 3.18 ; bibliotheque 2.63 ; spectacle 2.62 ; exposition 3.57 ; conservatoire 4.14 ; patrimoine 6.76 ; pharmacie 1.0 ; laboratoire 1.5 ; ophtalmologue 1.66 ; gynecologue 1.65 ; cardiologue 1.67 ; dermatologue 1.77 ; pediatre 1.94 ; radiologue 1.98 ; psychiatre 1.0 ; orl 2.03 ; gastro 2.4 ; pneumologue 2.78
+  culture recalculée 100 (exacte 100.0000) ; servie 100 ; égal
+  rangs : generalistes 85.294 (APL 4.568) ; dentistes 95.332 (APL 116.328) ; infirmiers 25.630 (APL 93.491) ; kines 65.853 (APL 145.277)
+  soins recalculés 87 (APL 36.7124 + temps 50.0000 = 86.7124) ; servis 87 ; égal
+Chamonix-Mont-Blanc (74056), population 8705
+  temps arrondis : cinema 4 ; bibliotheque 3 ; spectacle 29 ; exposition 5 ; conservatoire 57 ; patrimoine 57 ; pharmacie 2 ; laboratoire 4 ; ophtalmologue 9 ; gynecologue 35 ; cardiologue 4 ; dermatologue 22 ; pediatre 25 ; radiologue 28 ; psychiatre 4 ; orl 22 ; gastro 28 ; pneumologue 28
+  temps exacts   : cinema 3.57 ; bibliotheque 2.62 ; spectacle 28.79 ; exposition 4.83 ; conservatoire 56.83 ; patrimoine 57.27 ; pharmacie 2.3 ; laboratoire 4.19 ; ophtalmologue 9.12 ; gynecologue 34.89 ; cardiologue 4.19 ; dermatologue 22.43 ; pediatre 25.45 ; radiologue 27.58 ; psychiatre 4.19 ; orl 22.43 ; gastro 27.77 ; pneumologue 28.0
+  culture recalculée 80 (exacte 80.0000) ; servie 80 ; égal
+  rangs : generalistes 96.643 (APL 5.645) ; dentistes 77.378 (APL 85.729) ; infirmiers 32.990 (APL 99.336) ; kines 88.397 (APL 203.721)
+  soins recalculés 85 (APL 39.6172 + temps 45.4000 = 85.0172) ; servis 85 ; égal
+Celles (15031), population 217
+  temps arrondis : cinema 8 ; bibliotheque 5 ; spectacle 21 ; exposition 19 ; conservatoire 62 ; patrimoine 58 ; pharmacie 6 ; laboratoire 7 ; ophtalmologue 59 ; gynecologue 21 ; cardiologue 9 ; dermatologue 41 ; pediatre 21 ; radiologue 48 ; psychiatre 54 ; orl 50 ; gastro 59 ; pneumologue 30
+  temps exacts   : cinema 7.94 ; bibliotheque 5.16 ; spectacle 21.23 ; exposition 18.55 ; conservatoire 61.59 ; patrimoine 57.62 ; pharmacie 5.66 ; laboratoire 7.43 ; ophtalmologue 59.44 ; gynecologue 20.52 ; cardiologue 9.32 ; dermatologue 41.19 ; pediatre 20.52 ; radiologue 48.37 ; psychiatre 54.4 ; orl 49.74 ; gastro 59.44 ; pneumologue 30.23
+  culture recalculée 76 (exacte 76.2500) ; servie 76 ; égal
+  rangs : generalistes 54.297 (APL 3.334) ; dentistes 29.320 (APL 44.618) ; infirmiers 65.287 (APL 161.814) ; kines 14.899 (APL 59.194)
+  soins recalculés 59 (APL 23.7798 + temps 35.2000 = 58.9798) ; servis 59 ; égal
+L'Île-d'Yeu (85113), population 4883
+  temps arrondis : cinema 4 ; bibliotheque 5 ; spectacle None ; exposition 4 ; conservatoire None ; patrimoine None ; pharmacie 4 ; laboratoire None ; ophtalmologue 4 ; gynecologue None ; cardiologue 4 ; dermatologue None ; pediatre None ; radiologue None ; psychiatre None ; orl None ; gastro None ; pneumologue None
+  temps exacts   : cinema 3.5 ; bibliotheque 5.03 ; spectacle None ; exposition 3.59 ; conservatoire None ; patrimoine None ; pharmacie 3.72 ; laboratoire None ; ophtalmologue 3.62 ; gynecologue None ; cardiologue 3.62 ; dermatologue None ; pediatre None ; radiologue None ; psychiatre None ; orl None ; gastro None ; pneumologue None
+  culture recalculée 70 (exacte 70.0000) ; servie 70 ; égal
+  rangs : generalistes 54.278 (APL 3.333) ; dentistes 8.108 (APL 21.612) ; infirmiers 39.257 (APL 108.060) ; kines 38.313 (APL 91.609)
+  soins recalculés 45 (APL 20.2216 + temps 25.0000 = 45.2216) ; servis 45 ; égal
+
+Toutes les communes : 0 écarts de culture, 0 écarts de soins sur 34746
+commerces : min 0, max 100, non entiers 0, null 6
+services : min 0, max 100, non entiers 0, null 6
+culture : min 0, max 100, non entiers 0, null 10
+soins : min 3, max 100, non entiers 0, null 13
+6 villages : {'55039': [None, None, None, None, None, None], '55050': [None, None, None, None, None, None], '55139': [None, None, None, None, None, None], '55189': [None, None, None, None, None, None], '55239': [None, None, None, None, None, None], '55307': [None, None, None, None, None, None]}
+Cantal : {'15031': (59, 76), '15035': (55, 64), '15047': (51, 60), '15171': (54, 68), '15141': (62, 76)}
+habitées sans culture : 4 [('09304', 'Suzan'), ('26375', 'Villefranche-le-Château'), ('29083', 'Île-de-Sein'), ('29084', 'Île-Molène')]
+habitées sans soins : 7 [('09304', 'Suzan'), ('17004', "Île-d'Aix"), ('26375', 'Villefranche-le-Château'), ('29082', 'Île-de-Batz'), ('29083', 'Île-de-Sein'), ('29084', 'Île-Molène'), ('56085', 'Hœdic')]
+population 0 sur la carte : ['55039', '55050', '55139', '55189', '55239', '55307']
+clés du fichier : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france'] age_france 420

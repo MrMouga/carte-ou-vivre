@@ -1,0 +1,72 @@
+=== AC-12
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas p
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans 
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > AC-12 : culture de X 83 (82,5 ; patrimoine, sorte sans temps, compté par présence), de Y 36 (36,25), de
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66, R52 : le temps d'une commune est celui que la moitié de ses habitants ne dépasse pas, parts additi
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > AC-13 : rangs des généralistes Y 0, T et U (issue de T) 0,17, X et V 0,20, W 4,57 par ses arrondissements, 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D11 : une commune absente du fichier a la note que lui donne le rang de sa commune d'origine ; un mouvement
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D7 : pas de note de soins si l'une des quatre APL manque ; la commune reste dans les rangs des trois autres
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > H217 : l'APL d'une ville à arrondissements est leur moyenne pondérée par la population standardisée, pas pa
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > R66 : la ligne d'une commune sans habitant n'est pas lue : elle ne compte dans aucun rang
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (AC-20, vraies données) > AC-20 : le fichier servi a une ligne pour chacune des 34 746 communes ; commerces, restaurants, services et â
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  22:16:42
+   Duration  298ms (tests 60%, transform 29%, import 8%, worker 2%)
+=== AC-13
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas p
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > AC-12 : culture de X 83 (82,5 ; patrimoine, sorte sans temps, compté par présence), de Y 36 (36,25), de
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66, R52 : le temps d'une commune est celui que la moitié de ses habitants ne dépasse pas, parts additi
+ ✓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > AC-13 : rangs des généralistes Y 0, T et U (issue de T) 0,17, X et V 0,20, W 4,57 par ses arrondissements, 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D11 : une commune absente du fichier a la note que lui donne le rang de sa commune d'origine ; un mouvement
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D7 : pas de note de soins si l'une des quatre APL manque ; la commune reste dans les rangs des trois autres
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > H217 : l'APL d'une ville à arrondissements est leur moyenne pondérée par la population standardisée, pas pa
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > R66 : la ligne d'une commune sans habitant n'est pas lue : elle ne compte dans aucun rang
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (AC-20, vraies données) > AC-20 : le fichier servi a une ligne pour chacune des 34 746 communes ; commerces, restaurants, services et â
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  22:16:43
+   Duration  548ms (tests 85%, transform 11%, import 3%, worker 1%)
+=== AC-20
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > AC-11 : X commerces 90, restaurants 2, services 85 ; Y 60, 2, 40 ; W 60, 1, 0 par ses deux arrondissements
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : une commune d'outre-mer, même connue du calcul, ne reçoit rien de ses lignes
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > AC-14 : X 40,3 (lignes AGE _T et SEX F hors compte, Y_GE100 compté 100) ; Y 42,5 ; W 40,0 par sa ligne COM, pas p
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > R67 : population 0 → pas de chiffre même avec des lignes d'âge ; moitié vers le haut (40,05 → 40,1)
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-ages (R67) > H218 : l'âge moyen de l'ensemble (age_france) est le même calcul sur toutes les communes habitées réunies
+ ↓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (R65, R67, vraies données) > le fichier servi, lu par lireVieLocale, a une ligne par commune de la carte ; Auch 100, 42, 100, 45,3 ans 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > le fichier écrit a les clés du fichier servi, dans leur ordre ; culture et soins restent sans chiffre tant 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py — format écrit et retraits > H228 : une ligne de retrait rend « pas de chiffre » la valeur visée et laisse les autres ; un retrait sans 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > AC-12 : culture de X 83 (82,5 ; patrimoine, sorte sans temps, compté par présence), de Y 36 (36,25), de
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66, R52 : le temps d'une commune est celui que la moitié de ses habitants ne dépasse pas, parts additi
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > AC-13 : rangs des généralistes Y 0, T et U (issue de T) 0,17, X et V 0,20, W 4,57 par ses arrondissements, 
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D11 : une commune absente du fichier a la note que lui donne le rang de sa commune d'origine ; un mouvement
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > D7 : pas de note de soins si l'une des quatre APL manque ; la commune reste dans les rangs des trois autres
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > H217 : l'APL d'une ville à arrondissements est leur moyenne pondérée par la population standardisée, pas pa
+ ↓ scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-apl (R66, soins) > R66 : la ligne d'une commune sans habitant n'est pas lue : elle ne compte dans aucun rang
+ ✓ scripts/data/vie_locale.test.ts > public/data/vie-locale.json (AC-20, vraies données) > AC-20 : le fichier servi a une ligne pour chacune des 34 746 communes ; commerces, restaurants, services et â
+ Test Files  1 passed (1)
+      Tests  1 passed | 17 skipped (18)
+   Start at  22:16:44
+   Duration  274ms (tests 50%, transform 33%, import 9%, worker 8%)

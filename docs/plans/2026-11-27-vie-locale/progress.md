@@ -7,8 +7,16 @@ Tâche 0a : faite — commits 89aa192..7225f8c — preuve : mesure-tache-0.md, c
 Tâche 0b : faite — commits 946e526..946e526 — preuve : captures/T0b-sortie-vie-locale.txt, captures/T0b-verif-contre-epreuve.txt (2026-11-27 21:39) — 22 min avec la vérification — agents : 409 k jetons (constructeur et vérificateur) — rapports : taches/T0b.md, taches/T0b-verification.md
   Vérificateur neuf (21:39) : confirme, 0 échec ; son propre script, écrit sans lire celui du constructeur, retrouve les 34 746 communes × 4 valeurs sans aucun écart ; deux fautes volontaires dans le script font bien tomber AC-11 et AC-14.
   Vérif orchestrateur (22:05) : `npm run test:unit` 475 / 475 (29 fichiers) ; typecheck vert ; tests « AC-11 … » et « AC-14 … » présents dans `scripts/data/vie_locale.test.ts` ; fichier servi relu (Auch 100 / 42 / 100 / 453, Saint-Véran 30 / 9 / 20 / 511, 10 613 communes sous 42 ans, `age_france` 420) ; aucun test existant modifié ; fichiers des services et spec non touchés par le commit. AC-11 et AC-14 passent.
+Tâche 0c : faite — commits bf960df..b3b8ae6 — preuve : captures/T0c-verif-contre-epreuve.txt, captures/T0c-verif-fichier-et-git.txt (2026-11-27 22:25) — 34 min avec la vérification — agents : 513 k jetons (constructeur et vérificateur) — rapports : taches/T0c.md, taches/T0c-verification.md
+  Vérificateur neuf : confirme, 0 échec ; son propre script retrouve la culture et les soins des 34 746 communes sans aucun écart ; les 14 rangs tous âges de mesures.md retrouvés à 0,043 près ; les quatre colonnes de la tâche 0b inchangées.
+  Vérif orchestrateur (22:30) : `npm run test:unit` 484 / 484 (29 fichiers) ; typecheck vert ; fichier servi relu (Auch 100 / 42 / 100 / 95 / 75 / 453 ; Bordeaux culture 99, soins 96 ; Saint-Véran culture 45, soins 18 ; Celles, recalée, soins 59 ; villages sans habitant à `null`) ; 206 715 octets en `brotli -q 3` (limite 250 000) ; 4 communes habitées sans culture, 7 sans soins (limite 50) ; fichiers des services et spec non touchés. AC-12, AC-13 et AC-20 passent.
+  Heures corrigées : la vérification de 0a a eu lieu à 21:23, celle de 0b à 21:47 (et non 21:35 et 22:05).
 
 ## Décisions prises à la place de Vincent
+- (0c, constructeur) Le contrôle du plan « culture au moins égale à la présence seule » est remplacé par « présence seule recalculée = mesures.md, et note plus basse expliquée » : Bordeaux a 99 pour une présence seule de 100, parce que la moitié de ses habitants est à 11 min de son conservatoire (75 % des 5 points, R66). Conforme à la règle. Coût si c'est faux : si un équipement de la commune doit toujours compter tous ses points, c'est R66 qu'il faut changer ; Bordeaux, Toulouse, Nantes et Rennes passeraient de 99 à 100, sans changer de pastille.
+- (0c, constructeur) Le vrai calcul s'arrête s'il trouve une sorte sans aucun temps (aucune aujourd'hui) au lieu de la compter par présence ; la règle de D6 reste pour les tests. Coût : un arrêt le jour où un extrait refait perd une sorte.
+- (0c, constructeur) Une ville dont un arrondissement n'a pas d'APL n'a pas de note de soins ; la ligne de la Drees d'une commune sans habitant ne compte dans aucun rang. Coût : nul aujourd'hui (aucun cas).
+- (0c, constructeur) Sept contrôles avec arrêt de plus que le plan (empreintes, nombre de lignes de l'extrait, communes de l'extrait sur la carte, totaux des poids, colonne « 65 ans ou moins », recalées = les 4 du Cantal seulement, présence seule = mesures.md).
 - (0b, orchestrateur) Le tableau « communes avec au moins un » **par sorte** de mesures.md comptait les 45 arrondissements un par un (33 à 42 de trop par sorte) : aucun critère ni contrôle ne le cite ; pas d'arrêt ; mesures.md corrigé par une note. *Décidé par Claude.* Coût si c'est faux : nul sur le produit.
 - (0b, constructeur) `lireVieLocale` refuse un fichier sans `age_france` entier, et toute valeur qui n'est ni un entier positif ni `null`. Coût si c'est faux : une fixture écrite à la main sans `age_france` met la page en erreur.
 - (0b, constructeur) L'âge moyen des Français est calculé avant les retraits (H228). Coût : nul aujourd'hui (table vide), au pire un dixième d'année.
@@ -20,6 +28,7 @@ Tâche 0b : faite — commits 946e526..946e526 — preuve : captures/T0b-sortie-
 - (0a) La licence de l'Insee (base des équipements, recensement) n'a pas d'API : elle n'est pas relue par le script ; le texte vient de H218 et H219 (« Mentions légales » lues le 2026-11-27).
 
 ## Retours à traiter à la démo
+- **La culture filtre peu** (mesure de la tâche 0c, 34 736 communes notées) : 99 % des communes ont 30 ou plus (« Limitée » ne retire que 199 communes), 83 % ont 60 ou plus, 48 % ont 75 ou plus. Cause : un cinéma ou une salle à moins de 45 min donne déjà des points (D6). Les soins filtrent mieux : 96 % à 30 ou plus, 37 % à 60 ou plus, 12 % à 75 ou plus. À juger par Vincent : garder, ou resserrer les paliers de temps ou les niveaux (changement de D6, donc de la spec).
 
 ## Preuves
 

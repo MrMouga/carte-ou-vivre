@@ -177,7 +177,7 @@
       "given": "extrait_temps de la fixture (culture, presence, sortes_avec_temps)",
       "when": "on calcule la note de culture",
       "then": "X : 30 × 1 + 25 × 1 + 20 × 0,5 + 15 × 0,75 + 5 × 0,25 + 5 × 1 (patrimoine présent, sorte sans temps) = 82,5 → 83 ; Y : 30 × 0,25 + 25 × 1 + 20 × 0 + 15 × 0,25 + 5 × 0 + 5 × 0 (patrimoine absent) = 36,25 → 36 ; S : 30 + 25 + 15 + 7,5 + 0 (conservatoire sans temps pour elle) + 0 = 77,5 → 78 ; R (99107), sans aucun temps : pas de chiffre, malgré sa valeur de présence ; V (99105), population 0 : pas de chiffre, sans calcul",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-13",
@@ -185,7 +185,7 @@
       "given": "extrait_apl (généralistes, avec les mêmes valeurs reprises pour les dentistes, les infirmiers et les kinés) et extrait_temps.soins de la fixture (communes X, Y, Z, W, V, T, U, S)",
       "when": "on calcule les rangs puis la note de soins",
       "then": "rangs des généralistes (part de la population totale des communes d'APL strictement inférieure) : Y 0 ; T et U (absente du fichier, issue de T par mouvements_cog) 0,17 ; X et V 0,20 (égalité à 3,0 : ni l'une ni l'autre ne compte pour l'autre) ; W 4,57 (APL 5,5, moyenne de ses arrondissements pondérée par la population standardisée) ; Z 89,49 ; S : valeur vide → pas de chiffre, sa population hors des rangs ; note de X avec les mêmes rangs sur les quatre professions (0,20) : APL 50 × 0,002 = 0,1 ; temps : pharmacie 3 min → 15, laboratoire 12 → 3, ophtalmologue 20 → 4, gynécologue 20 → 4, cardiologue 35 → 3, dermatologue 50 → 1,2, pédiatre 20 → 2,4, radiologue 15 → 3, psychiatre 70 → 0,4, ORL 40 → 1,2, gastro-entérologue 80 → 0, pneumologue 50 → 0,4, soit 37,6 ; total 37,7 → 38 ; Y : APL 0 ; temps 12 + 1 + 2 + 2 + 3 + 0 + 1,2 + 2,4 + 0,4 + 0,8 + 0 + 0 = 24,8 → 25 ; V : APL 0,1, temps 15 + 5 + 5 + 5 + 5 + 2,4 + 3 + 3 + 1,6 + 1,6 + 0,6 + 0,8 = 48 → 48,1 → 48 ; une commune habitée absente du fichier sans mouvement du COG arrête le calcul avec son code ; une commune de population 0 n'est pas lue et n'a pas de chiffre",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-14",
@@ -241,7 +241,7 @@
       "given": "Les vraies données : la base des équipements 2025 et le recensement 2023 de H218 et H219, et le fichier de la vie locale servi par le site",
       "when": "on lit le fichier servi",
       "then": "il a une ligne pour chacune des 34 746 communes de la carte ; Auch : commerces 100, restaurants 42, services 100, âge 45,3 ; Le Havre : commerces 100, restaurants 255, services 100, âge 40,8 ; Les Sables-d'Olonne : commerces 100, restaurants 129, services 100, âge 53,3 ; Mende : commerces 100, restaurants 22, services 100, âge 42,2 ; Chamonix-Mont-Blanc : commerces 85, restaurants 104, services 100, âge 45,0 ; Saint-Véran : commerces 30, restaurants 9, services 20, âge 51,1 ; Bordeaux : commerces 100, restaurants 953, services 100, âge 37,8 ; communes d'âge moyen strictement sous 38, 42 et 50 ans, sur la valeur servie à une décimale : 1 946, 10 613, 29 922 ; les 6 villages détruits de la Meuse (55039, 55050, 55139, 55189, 55239, 55307) : six « pas de chiffre » ; les 4 communes du Cantal de H220 (15031, 15035, 15047, 15171) ont une note de soins ; l'âge moyen des Français écrit dans le fichier est 42,0",
-      "passes": false
+      "passes": true
     }
   ]
 }
