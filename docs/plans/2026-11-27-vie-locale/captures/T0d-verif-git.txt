@@ -1,0 +1,12 @@
+# Vérification T0d — retraits et git (2026-11-28)
+$ cat scripts/data/vie-locale-retraits.csv
+code,reglage,preuve
+lignes :        1 (en-tête seul)
+$ git diff --quiet 8c58084..HEAD -- public/data scripts/data src tests docs/specs ; echo $?
+0
+$ git diff --stat 8c58084..HEAD | grep -v "docs/" | tail -3
+ .../credibilite-vie-locale.md                      |   193 +
+ ...tille-mesurer-l-ecart-entre-les-deux-sources.md |     8 +
+ 34 files changed, 44055 insertions(+)
+$ git diff --name-only 8c58084..HEAD | cut -d/ -f1 | sort | uniq -c
+  34 docs

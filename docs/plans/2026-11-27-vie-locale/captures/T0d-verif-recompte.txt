@@ -1,0 +1,77 @@
+# Vérification T0d — recompte indépendant (2026-11-28, python3 -I, public/data seulement, jointure par code INSEE)
+age_france 420
+
+## 3. Valeurs servies des 7 communes connues
+32013 Auch 22428 {'commerces': 100, 'restaurants': 42, 'services': 100, 'culture': 95, 'soins': 75, 'age': 453}
+76351 Le Havre 166687 {'commerces': 100, 'restaurants': 255, 'services': 100, 'culture': 100, 'soins': 78, 'age': 408}
+85194 Les Sables-d'Olonne 49603 {'commerces': 100, 'restaurants': 129, 'services': 100, 'culture': 83, 'soins': 83, 'age': 533}
+48095 Mende 12464 {'commerces': 100, 'restaurants': 22, 'services': 100, 'culture': 95, 'soins': 77, 'age': 422}
+74056 Chamonix-Mont-Blanc 8705 {'commerces': 85, 'restaurants': 104, 'services': 100, 'culture': 80, 'soins': 85, 'age': 450}
+05157 Saint-Véran 160 {'commerces': 30, 'restaurants': 9, 'services': 20, 'culture': 45, 'soins': 18, 'age': 511}
+33063 Bordeaux 267991 {'commerces': 100, 'restaurants': 953, 'services': 100, 'culture': 99, 'soins': 96, 'age': 378}
+
+## 5. Loyer sans limite : les quatre filtres (>= 75, >= 75, >= 10, >= 75)
+strict (chiffre exigé) : 665 ; règle R68 du script (sans chiffre passe, 0 habitant jamais) : 665
+différence : []
+population nulle ou absente parmi les strictes : []
+sous 1 000 habitants : 0
+par taille : [(0, 500, 0), (500, 1000, 0), (1000, 2000, 8), (2000, 5000, 61), (5000, 20000, 353), (20000, 1000000000, 243)]
+1 2A065 Cargèse 1150 {'commerces': 80, 'restaurants': 15, 'services': 85, 'culture': 63, 'soins': 83, 'age': 489}
+2 63038 Besse-et-Saint-Anastaise 1442 {'commerces': 85, 'restaurants': 21, 'services': 90, 'culture': 50, 'soins': 81, 'age': 492}
+3 64485 Saint-Jean-Pied-de-Port 1479 {'commerces': 85, 'restaurants': 18, 'services': 85, 'culture': 60, 'soins': 81, 'age': 511}
+4 33394 Saint-Émilion 1608 {'commerces': 80, 'restaurants': 27, 'services': 75, 'culture': 95, 'soins': 84, 'age': 461}
+5 40328 Vieux-Boucau-les-Bains 1685 {'commerces': 85, 'restaurants': 29, 'services': 80, 'culture': 75, 'soins': 85, 'age': 522}
+6 2B298 Saint-Florent 1694 {'commerces': 100, 'restaurants': 24, 'services': 90, 'culture': 76, 'soins': 88, 'age': 493}
+7 66124 Font-Romeu-Odeillo-Via 1762 {'commerces': 80, 'restaurants': 22, 'services': 80, 'culture': 66, 'soins': 78, 'age': 429}
+8 07110 Joyeuse 1811 {'commerces': 85, 'restaurants': 11, 'services': 95, 'culture': 89, 'soins': 75, 'age': 506}
+9 2B009 Aléria 2267 {'commerces': 100, 'restaurants': 12, 'services': 85, 'culture': 55, 'soins': 81, 'age': 442}
+10 30212 Remoulins 2278 {'commerces': 80, 'restaurants': 14, 'services': 85, 'culture': 79, 'soins': 77, 'age': 423}
+11 05065 Guillestre 2295 {'commerces': 85, 'restaurants': 12, 'services': 95, 'culture': 69, 'soins': 75, 'age': 469}
+12 40150 Léon 2306 {'commerces': 85, 'restaurants': 10, 'services': 80, 'culture': 64, 'soins': 76, 'age': 516}
+  seule commerces >= 75 : 4490
+  seule services >= 75 : 3107
+  seule restaurants >= 10 : 1598
+  seule soins >= 75 : 4147
+
+## 6. Moins de 500 habitants
+communes de 1 à 499 habitants : 18246 ; population 0 : 6 ; None : 0
+commerces : 18246 avec chiffre ; 1 % = 182 (len/100 = 182.46) ; de 90 à 60 ; 280 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('04067', 'Curel', 65, 60), ('56085', 'Hœdic', 104, 60), ('62103', 'Béhagnies', 114, 60)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('04067', 'Curel', 65, 60), ('56085', 'Hœdic', 104, 60), ('62103', 'Béhagnies', 114, 60)]
+restaurants : 18246 avec chiffre ; 1 % = 182 (len/100 = 182.46) ; de 26 à 3 ; 271 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('50353', 'Le Mont-Saint-Michel', 23, 9), ('65199', 'Germ', 33, 10), ('31221', 'Gouaux-de-Larboust', 40, 3)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('50353', 'Le Mont-Saint-Michel', 23, 9), ('65199', 'Germ', 33, 10), ('31221', 'Gouaux-de-Larboust', 40, 3)]
+services : 18246 avec chiffre ; 1 % = 182 (len/100 = 182.46) ; de 75 à 40 ; 625 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('66151', 'Prats-de-Sournia', 76, 40), ('71363', 'Le Puley', 79, 40), ('2A203', 'Partinello', 94, 40)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('66151', 'Prats-de-Sournia', 76, 40), ('71363', 'Le Puley', 79, 40), ('2A203', 'Partinello', 94, 40)]
+culture : 18242 avec chiffre ; 1 % = 182 (len/100 = 182.42) ; de 100 à 95 ; 206 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('39568', 'Villerserine', 33, 96), ('32008', 'Armentieux', 73, 96), ('09013', 'Arabaux', 79, 96)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('39568', 'Villerserine', 33, 96), ('32008', 'Armentieux', 73, 96), ('09013', 'Arabaux', 79, 96)]
+soins : 18239 avec chiffre ; 1 % = 182 (len/100 = 182.39) ; de 99 à 82 ; 191 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('2A064', 'Cardo-Torgia', 32, 83), ('02345', 'Gibercourt', 37, 82), ('31514', 'Saint-Rome', 57, 85)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('2A064', 'Cardo-Torgia', 32, 83), ('02345', 'Gibercourt', 37, 82), ('31514', 'Saint-Rome', 57, 85)]
+age : 18246 avec chiffre ; 1 % = 182 (len/100 = 182.46) ; de 283 à 354 ; 183 à ce niveau ou au-delà
+   3 moins peuplées du lot : [('55033', 'Baulny', 19, 302), ('61272', 'Le Ménil-Vicomte', 29, 302), ('54233', 'Gondrexon', 31, 350)]
+   3 moins peuplées à la borne ou au-delà (lot élargi aux égalités) : [('55033', 'Baulny', 19, 302), ('61272', 'Le Ménil-Vicomte', 29, 302), ('54233', 'Gondrexon', 31, 350)]
+
+## 6bis. À 100
+culture à 100 : 458 ; dont moins de 500 hab. (1 à 499) : 23 ; dont population < 500 y compris 0 : 23 ; sous 500 : >= 75 : 5138 ; >= 90 : 514 ; max 100 : [('14082', 'La Boissière', 187), ('14540', 'Rocques', 285), ('23033', 'La Brionne', 448), ('27285', 'Giverny', 430), ('39304', 'Le Louverot', 234), ('39349', 'Montain', 484)]
+soins à 100 : 10 ; dont moins de 500 hab. (1 à 499) : 0 ; dont population < 500 y compris 0 : 0 ; sous 500 : >= 75 : 587 ; >= 90 : 34 ; max 99 : [('67249', 'Krautwiller', 220)]
+commerces à 100 : 534 ; dont moins de 500 hab. (1 à 499) : 0 ; dont population < 500 y compris 0 : 0 ; sous 500 : >= 75 : 67 ; >= 90 : 1 ; max 90 : [('24280', 'Monpazier', 441)]
+services à 100 : 643 ; dont moins de 500 hab. (1 à 499) : 0 ; dont population < 500 y compris 0 : 0 ; sous 500 : >= 75 : 1 ; >= 90 : 0 ; max 75 : [('03183', 'Le Montet', 472)]
+
+## 4. Prix de départ (1 200 € pour 52 m², appartement) : calcul propre, sans le code de la page
+avec un loyer : 665 ; loyer arrondi <= 1200 : 642 ; loyer exact <= 1200 : 642
+toutes communes avec loyer arrondi <= 1200 : 34674 (le script dit 34 674 classées)
+1 42127 Mably 7233 434 € (exact 433.60) score 63.83 {'commerces': 95, 'services': 80, 'restaurants': 10, 'soins': 77, 'culture': 91} filtres OK
+2 12096 Espalion 4605 457 € (exact 456.60) score 61.92 {'commerces': 90, 'services': 95, 'restaurants': 11, 'soins': 81, 'culture': 76} filtres OK
+3 31451 Revel 9762 466 € (exact 466.01) score 61.17 {'commerces': 100, 'services': 100, 'restaurants': 21, 'soins': 78, 'culture': 85} filtres OK
+4 87154 Saint-Junien 11415 475 € (exact 474.96) score 60.42 {'commerces': 90, 'services': 100, 'restaurants': 15, 'soins': 78, 'culture': 84} filtres OK
+5 88413 Saint-Dié-des-Vosges 19251 475 € (exact 474.53) score 60.42 {'commerces': 90, 'services': 90, 'restaurants': 30, 'soins': 81, 'culture': 94} filtres OK
+6 09122 Foix 9934 478 € (exact 477.90) score 60.17 {'commerces': 100, 'services': 100, 'restaurants': 29, 'soins': 85, 'culture': 96} filtres OK
+7 16078 Champniers 5281 478 € (exact 477.55) score 60.17 {'commerces': 85, 'services': 100, 'restaurants': 11, 'soins': 75, 'culture': 84} filtres OK
+8 43157 Le Puy-en-Velay 18540 482 € (exact 482.17) score 59.83 {'commerces': 100, 'services': 100, 'restaurants': 65, 'soins': 91, 'culture': 100} filtres OK
+9 55545 Verdun 16890 482 € (exact 482.45) score 59.83 {'commerces': 100, 'services': 100, 'restaurants': 34, 'soins': 82, 'culture': 70} filtres OK
+10 57207 Farébersviller 5224 488 € (exact 488.34) score 59.33 {'commerces': 85, 'services': 85, 'restaurants': 10, 'soins': 83, 'culture': 88} filtres OK
+11 42095 Firminy 17060 489 € (exact 489.15) score 59.25 {'commerces': 95, 'services': 100, 'restaurants': 28, 'soins': 77, 'culture': 93} filtres OK
+12 03254 Saint-Pourçain-sur-Sioule 4884 491 € (exact 491.20) score 59.08 {'commerces': 95, 'services': 100, 'restaurants': 12, 'soins': 75, 'culture': 59} filtres OK

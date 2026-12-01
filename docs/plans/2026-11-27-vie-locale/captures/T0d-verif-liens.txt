@@ -1,0 +1,159 @@
+# Vérification T0d — sources rouvertes par GET le 2026-11-28 de 00:12 à 00:15 (contenu = données)
+## Annuaire des entreprises
+ann-05157-resto · Saint-Véran, 56.10A actifs : tableau 8 · total_results = 8 · pages 1
+      05157 64.20Z F fermé le None SOCIETE  STROBEL · créé 1999-07-08
+      05157 70.10Z F fermé le 2013-01-01 LES AMOUREUX (LE CHALET DES AMOUREUX) · créé 2011-03-16
+      05157 56.10A A  LA BAITA DU LOUP · créé 2008-05-21
+      05157 56.10A A  SAS L'AIGUE BLANCHE (L'AIGUE BLANCHE) · créé 2025-05-15
+      05157 56.10A A  ROCCA BIANCA · créé 2024-02-08
+      05157 56.10A A  ALMA (LA FOUGAGNO) · créé 2023-12-17
+      05157 56.10A A  (personne) · créé 1994-12-21
+      05157 56.10A A  (personne) · créé 2023-05-23
+      05157 56.10A F fermé le 2023-05-23 (personne) · créé 2023-04-17
+ann-42127-resto · Mably, 56.10A actifs : tableau 17 · total_results = 17 · pages 1
+      42127 56.10A A  RESTO ROANNE · créé 2023-12-28
+      42127 56.10A A  PIZZ-A-RI · créé 2022-04-19
+      42127 56.10A A  BRUNELLI · créé 2006-05-23
+      42127 68.20B F fermé le 2023-12-28 RESTOROANNE · créé 2011-04-12
+      42127 56.10A F fermé le 2021-02-01 RESTO MONTCHANIN · créé 2019-06-26
+      42127 47.79Z F fermé le 2008-10-30 (personne) · créé 2007-04-03
+      42127 56.10A A  FAMILLE JIN (STEAK HOUSE PIZZA GRILL) · créé 2018-10-29
+      42127 56.10A A  LE SANS FACON · créé 2018-05-04
+      42127 56.10A A  LAURALEX (RESTAURANT DEL ARTE) · créé 2011-09-09
+      42127 56.10A A  MADYSON B · créé 2022-07-11
+      42127 56.10A A  SUSHI ROLL · créé 2016-07-20
+      42127 56.10A A  GENMARK (GRILL FOOD N1) · créé 2026-01-05
+      42127 56.10A A  JIN GOURMET · créé 2021-03-31
+      42127 56.10A A  BUF'MABLY · créé 2013-01-03
+      42127 56.10A A  LF RESTAURANT (LF RESTAURANT) (LF RESTAURANT) · créé 2022-02-21
+      42127 56.10A F fermé le 2022-08-01 MALEVI · créé 2011-03-15
+      42127 56.10A F fermé le 2008-04-30 SNC DES SABLES · créé 2002-12-01
+ann-16078-boucherie · Champniers, boucherie active : tableau 0 · total_results = 0 · pages 0
+ann-16078-boucherie-tous · Champniers, boucherie, fermées comprises : tableau « non cherché » · total_results = 2 · pages 1
+      16078 15.1F F fermé le 1999-07-05 (personne) · créé 1990-07-03
+      16078 47.22Z F fermé le 2025-06-30 (personne) · créé 2019-09-03
+ann-04067-boulangerie-tous · Curel, boulangerie, fermées comprises : tableau 0 · total_results = 0 · pages 0
+ann-65199-resto · Germ, 56.10A actifs : tableau 15 · total_results = 15 · pages 1
+      65199 56.10A A  B HAPPY · créé 2019-12-18
+      65199 56.10A A  KJO RESTAURATION · créé 2012-11-26
+      65199 56.10A A  LA SUITE DE L'ICC · créé 2013-11-30
+      65199 56.10A A  SPORTMIRAIL · créé 2007-12-01
+      65199 56.10A A  L'ESTANCOT · créé 2022-12-09
+      65199 56.10A A  LE QUARTIER D'HIVER · créé 2017-10-01
+      65199 56.10A A  LES SILENES · créé 2007-01-16
+      65199 56.10A A  REMIKS · créé 2021-10-26
+      65199 56.10A A  (personne) · créé 2026-11-04
+      65199 56.10A A  GOURRON (LE RESTO FA RIDE) · créé 2020-01-08
+      65199 56.10A A  SARL GOIKO ARGIA · créé 2012-07-01
+      65199 56.10A F fermé le 2022-01-01 SARL LE HOURGADE (L'IMPREVU) · créé 2015-07-22
+      65199 56.10A A  SARL L.A.C. · créé 2017-10-11
+      65199 56.10A F fermé le 2011-05-16 (personne) · créé 2009-01-15
+      65199 56.10A F fermé le 2020-01-06 B AND C SARL · créé 2016-07-20
+ann-2A065-resto · Cargèse, 56.10A actifs : tableau 0 (annuaire muet en Corse) · total_results = 0 · pages 0
+
+## Itinéraire IGN
+ign-mende-labo · Mende → laboratoire : tableau 9 min (8,7), 3,0 km · duration = 8.67115 min · distance = 3.000147 km · version 2026-11-26
+ign-mende-cardio1 · Mende → cardiologue Marvejols (1) : tableau 33 min (32,8), 27,7 km, le plus rapide des 2 · duration = 32.798833333333334 min · distance = 27.688287 km · version 2026-11-27
+ign-mende-cardio2 · Mende → cardiologue Marvejols (2) · duration = 38.00536666666667 min · distance = 29.289879 km · version 2026-11-25
+ign-fareb-cine1 · Farébersviller → cinéma Freyming-Merlebach : tableau 13 min · duration = 12.57745 min · distance = 7.925704 km · version 2026-11-27
+ign-fareb-cine2 · Farébersviller → cinéma Forbach · duration = 22.17545 min · distance = 16.219582 km · version 2026-11-27
+
+## Fiches Insee (dossier complet)
+48095 · titre de la page : Dossier complet − Commune de Mende (48095) | Insee · 84 tableaux · Mende : tableau 1879 ; 1937 ; 2022 ; 2349 ; 1615 ; 1735 ; 927 (12 464 hab.)
+    POP T4 - Population par sexe et âge regroupé en 2023
+        ['Âge', 'Hommes', '%', 'Femmes', '%']
+        ['Moins de 15 ans', '986', '16,3', '893', '13,9']
+        ['De 15 à 24 ans', '989', '16,4', '948', '14,8']
+        ['De 25 à 39 ans', '1 012', '16,7', '1 010', '15,7']
+        ['De 40 à 54 ans', '1 201', '19,9', '1 148', '17,9']
+        ['De 55 à 64 ans', '755', '12,5', '860', '13,4']
+        ['De 65 à 79 ans', '777', '12,9', '958', '14,9']
+        ['80 ans ou plus', '323', '5,4', '604', '9,4']
+        ['Ensemble', '6 044', '100,0', '6 420', '100,0']
+55033 · titre de la page : Dossier complet − Commune de Baulny (55033) | Insee · 73 tableaux · Baulny : tableau 8 ; 0 ; 4 ; 2 ; 0 ; 4 ; 0 (19 hab.)
+    POP T4 - Population par sexe et âge regroupé en 2023
+        ['Âge', 'Hommes', '%', 'Femmes', '%']
+        ['Moins de 15 ans', '6', '50,0', '2', '28,6']
+        ['De 15 à 24 ans', '0', '0,0', '0', '0,0']
+        ['De 25 à 39 ans', '1', '10,0', '3', '42,9']
+        ['De 40 à 54 ans', '2', '20,0', '0', '0,0']
+        ['De 55 à 64 ans', '0', '0,0', '0', '0,0']
+        ['De 65 à 79 ans', '2', '20,0', '2', '28,6']
+        ['80 ans ou plus', '0', '0,0', '0', '0,0']
+        ['Ensemble', '11', '100,0', '8', '100,0']
+
+## Site de Saint-Véran, page « Restaurants »
+titre : Les restaurants | Les amis de Saint-Véran
+   h1 : Les amis de Saint-Véran
+   h2 : Restaurants
+   h4 : LA MARMOTTE restaurant
+
+## Annuaire : total rendu par la page (total_results) contre établissements OUVERTS dans la commune
+04067-boulangerie-tous · total_results 0 (pages 0) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+05157-resto · total_results 8 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 6 (dont 6 de l'activité de l'entreprise) · établissements ouverts : 6
+      entreprise active (NAF 56.10A, siège à 75116) sans établissement ouvert dans 05157 : 64.20Z fermé le None
+      entreprise active (NAF 56.10A, siège à 05077) sans établissement ouvert dans 05157 : 70.10Z fermé le 2013-01-01
+07110-epicerie · total_results 2 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 1 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 1
+      entreprise active (NAF 47.11B, siège à 07199) sans établissement ouvert dans 07110 : 47.19B fermé le 2024-11-25
+07110-resto · total_results 14 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 10 (dont 9 de l'activité de l'entreprise) · établissements ouverts : 13
+      entreprise active (NAF 56.10A, siège à 07050) sans établissement ouvert dans 07110 : 56.10C fermé le 2015-12-21
+      entreprise active (NAF 56.10A, siège à 07330) sans établissement ouvert dans 07110 : 56.10A fermé le 2021-11-09
+      entreprise active (NAF 56.10A, siège à 07117) sans établissement ouvert dans 07110 : 55.20Z fermé le 2025-12-01
+      entreprise active (NAF 56.10A, siège à 84012) sans établissement ouvert dans 07110 : 56.10A fermé le 2025-04-04
+16078-boucherie-tous · total_results 2 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+      entreprise active (NAF 10.13B, siège à 16168) sans établissement ouvert dans 16078 : 15.1F fermé le 1999-07-05
+      entreprise active (NAF 47.22Z, siège à 16078) sans établissement ouvert dans 16078 : 47.22Z fermé le 2025-06-30
+16078-boucherie · total_results 0 (pages 0) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+16078-epicerie · total_results 3 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 2 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 2
+      entreprise active (NAF 47.11B, siège à 16078) sans établissement ouvert dans 16078 : 47.29Z fermé le 2025-06-16 ; 47.11B fermé le 2026-09-07
+16078-resto · total_results 22 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 19 (dont 17 de l'activité de l'entreprise) · établissements ouverts : 20
+      entreprise active (NAF 56.10A, siège à 17299) sans établissement ouvert dans 16078 : 74.1J fermé le 2003-04-25
+      entreprise active (NAF 56.10A, siège à 78650) sans établissement ouvert dans 16078 : 47.89Z fermé le 2008-11-25
+      entreprise active (NAF 56.10A, siège à 16015) sans établissement ouvert dans 16078 : 56.10A fermé le 2025-10-01
+2A065-resto · total_results 0 (pages 0) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+30212-presse · total_results 2 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 1 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 1
+      entreprise active (NAF 47.62Z, siège à 30212) sans établissement ouvert dans 30212 : 47.62Z fermé le 2010-04-27
+30212-pressing · total_results 1 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+      entreprise active (NAF 96.01B, siège à 30212) sans établissement ouvert dans 30212 : 96.01B fermé le 2008-01-16
+33394-coiffeur · total_results 4 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 2 (dont 2 de l'activité de l'entreprise) · établissements ouverts : 2
+      entreprise active (NAF 96.02A, siège à 33478) sans établissement ouvert dans 33394 : 96.02A fermé le 2019-03-05
+      entreprise active (NAF 96.02A, siège à 33001) sans établissement ouvert dans 33394 : 96.02A fermé le 2022-12-31
+33394-epicerie · total_results 4 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 3 (dont 3 de l'activité de l'entreprise) · établissements ouverts : 3
+      entreprise active (NAF 47.11B, siège à 93066) sans établissement ouvert dans 33394 : 47.19B fermé le 2026-08-04
+33394-fleuriste · total_results 3 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 1 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 1
+      entreprise active (NAF 47.76Z, siège à 33243) sans établissement ouvert dans 33394 : 47.99A fermé le 2016-03-25
+      entreprise active (NAF 47.76Z, siège à 33394) sans établissement ouvert dans 33394 : 47.76Z fermé le 2016-04-11
+42127-autres · total_results 4 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 4 (dont 4 de l'activité de l'entreprise) · établissements ouverts : 4
+42127-boucherie · total_results 2 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 2 (dont 2 de l'activité de l'entreprise) · établissements ouverts : 2
+42127-epicerie · total_results 4 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 2 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 2
+      entreprise active (NAF 47.11B, siège à 42052) sans établissement ouvert dans 42127 : 93.29Z fermé le 2023-10-30
+      entreprise active (NAF 47.11B, siège à 42127) sans établissement ouvert dans 42127 : 47.11B fermé le 2008-10-01
+42127-librairie · total_results 3 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 2 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 2
+      entreprise active (NAF 47.61Z, siège à 42187) sans établissement ouvert dans 42127 : 47.53Z fermé le 2009-12-31
+42127-presse · total_results 1 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 0 (dont 0 de l'activité de l'entreprise) · établissements ouverts : 0
+      entreprise active (NAF 47.62Z, siège à 42184) sans établissement ouvert dans 42127 : 47.62Z fermé le 2019-01-31
+42127-primeur · total_results 2 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 1 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 1
+      entreprise active (NAF 47.21Z, siège à 13027) sans établissement ouvert dans 42127 : 47.21Z fermé le 2017-10-01
+42127-resto · total_results 17 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 12 (dont 12 de l'activité de l'entreprise) · établissements ouverts : 12
+      entreprise active (NAF 56.10A, siège à 49267) sans établissement ouvert dans 42127 : 68.20B fermé le 2023-12-28
+      entreprise active (NAF 56.10A, siège à 71310) sans établissement ouvert dans 42127 : 56.10A fermé le 2021-02-01
+      entreprise active (NAF 56.10A, siège à 61446) sans établissement ouvert dans 42127 : 47.79Z fermé le 2008-10-30
+      entreprise active (NAF 56.10A, siège à 42127) sans établissement ouvert dans 42127 : 56.10A fermé le 2022-08-01
+      entreprise active (NAF 56.10A, siège à 42127) sans établissement ouvert dans 42127 : 56.10A fermé le 2008-04-30
+56085-resto · total_results 3 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 3 (dont 3 de l'activité de l'entreprise) · établissements ouverts : 3
+57207-resto · total_results 11 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 9 (dont 9 de l'activité de l'entreprise) · établissements ouverts : 9
+      entreprise active (NAF 56.10A, siège à 57606) sans établissement ouvert dans 57207 : 55.3A fermé le 1999-06-06
+      entreprise active (NAF 56.10A, siège à 57207) sans établissement ouvert dans 57207 : 56.10A fermé le 2025-09-01
+62103-epicerie · total_results 1 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 1 (dont 1 de l'activité de l'entreprise) · établissements ouverts : 1
+65199-resto · total_results 15 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 12 (dont 12 de l'activité de l'entreprise) · établissements ouverts : 12
+      entreprise active (NAF 56.10A, siège à 64102) sans établissement ouvert dans 65199 : 56.10A fermé le 2022-01-01
+      entreprise active (NAF 56.10A, siège à 65199) sans établissement ouvert dans 65199 : 56.10A fermé le 2011-05-16
+      entreprise active (NAF 56.10A, siège à 75102) sans établissement ouvert dans 65199 : 56.10A fermé le 2020-01-06
+66124-boucherie · total_results 4 (pages 1) · entreprises avec un établissement OUVERT dans la commune : 3 (dont 3 de l'activité de l'entreprise) · établissements ouverts : 3
+      entreprise active (NAF 47.22Z, siège à 66027) sans établissement ouvert dans 66124 : 10.11Z fermé le 2023-11-15
+
+## Contre-épreuve : toute la section I (hébergement et restauration), entreprises actives, établissements ouverts de NAF 56.10A dans la commune
+57207 Farébersviller : 46 entreprises (2 pages lues) → 9 établissements ouverts en 56.10A ; 05157 Saint-Véran : 33 entreprises (2 pages lues) → 6 ; aucun 56.10A caché sous une entreprise d'un autre NAF
+
+## Non rouvert
+OpenStreetMap (overpass-api.de) : requête refusée par le système de permissions de la session, non retentée.

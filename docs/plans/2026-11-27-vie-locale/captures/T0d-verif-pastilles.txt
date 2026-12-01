@@ -1,0 +1,11 @@
+# Vérification T0d — recompte des pastilles des 7 communes connues (2026-11-28)
+Auch (32013) · tableau [(100.0, 85.0), (42.0, 34.0), (100.0, 100.0), (95.0, 95.0), (75.0, 75.0), (45.3, 45.1)] · âge 45.3 / 45.1 : même côté · dernière case du tableau : « même côté partout »
+Le Havre (76351) · tableau [(100.0, 100.0), (255.0, 207.0), (100.0, 100.0), (100.0, 100.0), (78.0, 78.0), (40.8, 40.8)] · âge 40.8 / 40.8 : seuil [42] non tranché par la fiche · dernière case du tableau : « même côté ; âge : seuil 42 non tranché »
+Les Sables-d'Olonne (85194) · tableau [(100.0, 100.0), (129.0, 122.0), (100.0, 100.0), (83.0, 81.0), (83.0, 83.0), (53.3, 53.1)] · âge 53.3 / 53.1 : même côté · dernière case du tableau : « même côté partout »
+Mende (48095) · tableau [(100.0, 100.0), (22.0, 20.0), (100.0, 90.0), (95.0, 95.0), (77.0, 74.0), (42.2, 42.2)] · soins 77 / 74 : AUTRE CÔTÉ de [75] ; âge 42.2 / 42.2 : seuil [42] non tranché par la fiche · dernière case du tableau : « soins : autre côté de 75 ; âge : seuil 42 non tranché »
+Chamonix-Mont-Blanc (74056) · tableau [(85.0, 85.0), (104.0, 108.0), (100.0, 100.0), (80.0, 75.0), (85.0, 84.0), (45.0, 44.9)] · âge 45.0 / 44.9 : même côté · dernière case du tableau : « même côté partout »
+Saint-Véran (05157) · tableau [(30.0, 30.0), (9.0, 11.0), (20.0, 20.0), (45.0, 44.0), (18.0, 15.0), (51.1, 50.8)] · restaurants 9 / 11 : AUTRE CÔTÉ de [10] ; âge 51.1 / 50.8 : seuil [50] non tranché par la fiche · dernière case du tableau : « restaurants : autre côté de 10 ; âge : seuil 50 non tranché »
+Bordeaux (33063) · tableau [(100.0, 100.0), (953.0, 840.0), (100.0, 100.0), (99.0, 99.0), (96.0, 96.0), (37.8, 37.9)] · âge 37.8 / 37.9 : seuil [38] non tranché par la fiche · dernière case du tableau : « même côté ; âge : seuil 38 non tranché »
+
+écarts entre le tableau, le fichier servi et les relevés : aucun
+compte : {'même': 36, 'autre': 2, 'non tranchée': 4} · total 42
