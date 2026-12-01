@@ -1,0 +1,11 @@
+# Corrections T0d — recompte des 42 valeurs des 7 communes connues, lues dans le tableau corrigé et comparées à public/data/vie-locale.json (2026-12-01 22:02 ; script : recompte_pastilles.py dans T0d-corr-scripts.txt)
+Auch (32013) · même côté partout
+Le Havre (76351) · age 40.8 / 40.8 : seuil [42] non tranché (à 1.2 an)
+Les Sables-d'Olonne (85194) · même côté partout
+Mende (48095) · soins 77 / 74 : AUTRE CÔTÉ de [75] ; age 42.2 / 42.2 : seuil [42] non tranché (à 0.2 an)
+Chamonix-Mont-Blanc (74056) · même côté partout
+Saint-Véran (05157) · restaurants 9 / 11 : AUTRE CÔTÉ de [10] ; age 51.1 / 50.8 : seuil [50] non tranché (à 1.1 an)
+Bordeaux (33063) · age 37.8 / 37.9 : seuil [38] non tranché (à 0.2 an)
+
+valeurs « site » du tableau différentes du fichier servi : 0
+compte : {'même côté': 36, 'autre côté': 2, 'non tranchée': 4} · total 42

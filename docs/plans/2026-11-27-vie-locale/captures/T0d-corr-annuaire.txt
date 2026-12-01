@@ -1,0 +1,480 @@
+# Corrections T0d — Annuaire des entreprises relu par GET le 2026-12-01 de 21:31 à 21:52 (contenu = données)
+# Adresse : https://recherche-entreprises.api.gouv.fr/search (paramètres code_commune, activite_principale, etat_administratif=A, per_page=25, page, limite_matching_etablissements=100)
+# 482 requêtes envoyées pendant ce lancement (les autres relues du cache de la session)
+# Suite du fichier : D. sonde Corse (21:53, 4 requêtes) ; E. Corse relue par code postal (21:55 à 21:58, 172 requêtes). Scripts : T0d-corr-scripts.txt.
+# Écrit à la main après coup : deux noms de sociétés faits de noms de personnes, remplacés par « (société au nom de …) ». Rien d'autre.
+
+## A. Par activité : entreprises actives de l'activité (requête du premier tableau), puis établissements
+   total = total_results (le chiffre du premier tableau) ; ouverts = établissements dans la commune, ouverts, de l'activité de la sorte
+32013 Auch · primeur (47.21Z) · premier tableau 6 · total 6 (1 page(s)) · OUVERTS dans la commune, de cette activité : 4 · ouverts d'une autre activité : 0 · fermés : 2
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2012-06-20 · LE DEPOT · enseigne « LE DEPOT » · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2020-01-27 · SARL CLEM · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2023-02-01 · GARROS FRUITS · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2025-05-14 · LES LEGUMES DU POTE AGE · siège
+        47.21Z (entreprise 47.21Z) · fermé le 2016-05-26 · créé le 2014-02-17 · BERNARD FRUITS ET LEGUMES
+        47.21Z (entreprise 47.21Z) · fermé le 2020-12-31 · créé le 2016-11-15 · (personne) · enseigne « FRUTA VALENCIA »
+32013 Auch · poissonnerie (47.23Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 2
+        47.23Z (entreprise 47.23Z) · ouvert · créé le 2025-03-12 · COJUMA · enseigne « L'ILE AUX POISSONS » · siège
+        47.23Z (entreprise 47.23Z) · fermé le 2025-03-12 · créé le 2014-05-27 · COJUMA · enseigne « L'ILE AUX POISSONS »
+        52.2E (entreprise 47.23Z) · fermé le 2005-04-01 · créé le 2002-06-01 · GOLOIS SARL · enseigne « POISSONNERIE LEON »
+48095 Mende · presse (47.62Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 1991-12-25 · LE LIVRE ET LA PLUME · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2010-03-18 · créé le 1990-07-01 · SARL TONDUT · siège
+05157 Saint-Véran · restaurants (56.10A) · premier tableau 8 · total 8 (1 page(s)) · OUVERTS dans la commune, de cette activité : 6 · ouverts d'une autre activité : 0 · fermés : 3
+        56.10A (entreprise 56.10A) · ouvert · créé le 1994-12-21 · (personne) · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2008-05-21 · LA BAITA DU LOUP · enseigne « LE MONCHU » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-05-23 · (personne) · enseigne « LA PAPOTE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-12-17 · ALMA (LA FOUGAGNO) · enseigne « LA FOUGAGNO » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-02-08 · ROCCA BIANCA · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2025-05-15 · SAS L'AIGUE BLANCHE (L'AIGUE BLANCHE) · enseigne « L'AIGUE BLANCHE » · siège
+        56.10A (entreprise 56.10A) · fermé le 2023-05-23 · créé le 2023-04-17 · (personne)
+        64.20Z (entreprise 56.10A) · fermé le None · créé le 1999-07-08 · SOCIETE  STROBEL
+        70.10Z (entreprise 56.10A) · fermé le 2013-01-01 · créé le 2011-03-16 · LES AMOUREUX (LE CHALET DES AMOUREUX)
+05157 Saint-Véran · tabac (47.26Z) · premier tableau None · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        47.26Z (entreprise 47.26Z) · ouvert · créé le 2000-04-01 · (personne) · siège
+05157 Saint-Véran · presse (47.62Z) · premier tableau None · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+42127 Mably · épicerie ou supérette (47.11B,47.11C) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 2
+        47.11B (entreprise 47.11C) · ouvert · créé le 2007-12-15 · LA VIE CLAIRE (LA VIE CLAIRE)
+        47.11B (entreprise 47.11B) · ouvert · créé le 2020-12-07 · GIE MABLY (GRAND FRAIS) · enseigne « GRAND FRAIS » · siège
+        47.11B (entreprise 47.11B) · fermé le 2008-10-01 · créé le 2005-03-10 · (personne) · siège
+        93.29Z (entreprise 47.11B) · fermé le 2023-10-30 · créé le 2022-10-22 · (personne) · enseigne « [NON-DIFFUSIBLE], [NON-DIFFUSIBLE], [NON-DIFFUSIBLE] »
+42127 Mably · boucherie (47.22Z,10.13B) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 0
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 2019-04-09 · LA BOUCHERIE DES SABLES · siège
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 2021-01-05 · GFDDV · enseigne « GRAND FRAIS »
+42127 Mably · primeur (47.21Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2020-11-02 · LE POTAGER DE MABLY · siège
+        47.21Z (entreprise 47.21Z) · fermé le 2017-10-01 · créé le 2008-10-22 · LES HALLES BLACHERE BERNARD · enseigne « PROVENC'HALLES »
+42127 Mably · autres alimentaires (47.29Z) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 4 · ouverts d'une autre activité : 0 · fermés : 0
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2019-07-05 · LE PETIT VERT (BIOCOOP) · enseigne « BIOCOOP » · siège
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2020-07-10 · MABLYDIS · siège
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2020-11-02 · LE FROMAGER DE MABLY · siège
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2026-07-20 · PHELIN CG · siège
+42127 Mably · presse (47.62Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 1
+        47.62Z (entreprise 47.62Z) · fermé le 2019-01-31 · créé le 2014-09-15 · TOUT POUR LE BUREAU (TOUT POUR LE BUREAU)
+42127 Mably · librairie (47.61Z) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 1 · fermés : 1
+        47.61Z (entreprise 47.61Z) · ouvert · créé le 2017-12-08 · (personne) · siège
+        96.04Z (entreprise 47.61Z) · ouvert · créé le 2009-02-01 · (personne)
+        47.53Z (entreprise 47.61Z) · fermé le 2009-12-31 · créé le 2002-05-04 · (personne)
+42127 Mably · restaurants (56.10A) · premier tableau 17 · total 17 (1 page(s)) · OUVERTS dans la commune, de cette activité : 12 · ouverts d'une autre activité : 0 · fermés : 5
+        56.10A (entreprise 56.10A) · ouvert · créé le 2006-05-23 · BRUNELLI · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2011-09-09 · LAURALEX (RESTAURANT DEL ARTE) · enseigne « RESTAURANT DEL ARTE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2013-01-03 · BUF'MABLY · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2016-07-20 · SUSHI ROLL · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-05-04 · LE SANS FACON · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-10-29 · FAMILLE JIN (STEAK HOUSE PIZZA GRILL) · enseigne « STEAK HOME » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-03-31 · JIN GOURMET · enseigne « GOURMET D'ASIE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2022-02-21 · LF RESTAURANT (LF RESTAURANT) (LF RESTAURANT) · enseigne « LF RESTAURANT » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2022-04-19 · PIZZ-A-RI · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2022-07-11 · MADYSON B · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-12-28 · RESTO ROANNE · enseigne « LA BOUCHERIE »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2026-01-05 · GENMARK (GRILL FOOD N1) · enseigne « GRILL FOOD N1 » · siège
+        47.79Z (entreprise 56.10A) · fermé le 2008-10-30 · créé le 2007-04-03 · (personne) · enseigne « AUTO J.PARC »
+        56.10A (entreprise 56.10A) · fermé le 2008-04-30 · créé le 2002-12-01 · SNC DES SABLES · siège
+        56.10A (entreprise 56.10A) · fermé le 2022-08-01 · créé le 2011-03-15 · MALEVI · enseigne « LA PATATERIE » · siège
+        56.10A (entreprise 56.10A) · fermé le 2021-02-01 · créé le 2019-06-26 · RESTO MONTCHANIN · enseigne « LA BOUCHERIE »
+        68.20B (entreprise 56.10A) · fermé le 2023-12-28 · créé le 2011-04-12 · RESTOROANNE
+31451 Revel · poissonnerie (47.23Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.23Z (entreprise 47.23Z) · ouvert · créé le 2018-12-18 · SARL BACRIE (POISSONNERIE LE CAP) · enseigne « POISSONNERIE LE CAP » · siège
+        47.23Z (entreprise 47.23Z) · fermé le 2010-10-07 · créé le 2004-07-07 · L OCEANE · siège
+31451 Revel · boissons (47.25Z) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 1
+        47.25Z (entreprise 47.25Z) · ouvert · créé le 2013-09-30 · (personne) · enseigne « CAVE BEAUSEJOUR » · siège
+        47.25Z (entreprise 47.25Z) · ouvert · créé le 2021-03-29 · VINS & CO (COMPTOIR BACCHUS ET EPICURE) · enseigne « COMPTOIR BACCHUS ET EPICURE » · siège
+        52.2J (entreprise 47.25Z) · fermé le 2007-04-20 · créé le 2006-02-01 · VINS ET ASSOCIES
+16078 Champniers · épicerie ou supérette (47.11B,47.11C) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 1 · fermés : 2
+        47.11C (entreprise 47.11C) · ouvert · créé le 2019-08-26 · CS SAS · siège
+        47.59B (entreprise 47.11B) · ouvert · créé le 2026-02-13 · TEDI DISTRIBUTION SAS
+        47.11B (entreprise 47.11B) · fermé le 2026-09-07 · créé le 2023-09-29 · LUCULLUS · enseigne « LUCULLUS » · siège
+        47.29Z (entreprise 47.11B) · fermé le 2025-06-16 · créé le 2023-06-01 · LUCULLUS · enseigne « LUCULLUS »
+16078 Champniers · boucherie (47.22Z,10.13B) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+16078 Champniers · restaurants (56.10A) · premier tableau 22 · total 22 (1 page(s)) · OUVERTS dans la commune, de cette activité : 17 · ouverts d'une autre activité : 3 · fermés : 3
+        56.10A (entreprise 56.10A) · ouvert · créé le 1988-06-13 · (personne) · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 1990-02-01 · BD · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2010-05-05 · RESTOANGOULEME · enseigne « LA BOUCHERIE »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-10-01 · BP ANGOULEME
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-11-20 · YUAN XIN (SOLEIL DE CHINE) · enseigne « SOLEIL DE CHINE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2019-11-01 · LE MARQUANT (LE MARQUANT) · enseigne « LE MARQUANT » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2020-04-01 · RESTO-PUB ANGOULEME · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-03-10 · GLLJ · enseigne « MEUH ! » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2022-10-10 · MA BOUTIQUE CHEZ NINI · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-09-01 · (personne) · enseigne « LE JASMIN » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-11-17 · L AIR DU TEMPS · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-02-23 · SNC LE BOURG (LE BOURG) · enseigne « LE BOURG » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-05-15 · LMJ2 · enseigne « 3 BRASSEURS » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2025-03-01 · COSMOS · enseigne « COSMOS » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2025-09-12 · BOURBONNAIS · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2026-01-30 · TIIMEOUT · enseigne « TIIMEOUT »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2026-09-01 · LE LOUNGE · enseigne « LE LOUNGE »
+        70.10Z (entreprise 56.10A) · ouvert · créé le 2019-11-19 · RESTAURANT LE BO'VIN · siège
+        70.10Z (entreprise 56.10A) · ouvert · créé le 2023-03-31 · ANATED · siège
+        70.10Z (entreprise 56.10A) · ouvert · créé le 2024-07-24 · LE LOUNGE · siège
+        47.89Z (entreprise 56.10A) · fermé le 2008-11-25 · créé le 1989-10-01 · (personne)
+        56.10A (entreprise 56.10A) · fermé le 2025-10-01 · créé le 2025-02-01 · SOSO & LILI CAFES · enseigne « PLEASE CAFE »
+        74.1J (entreprise 56.10A) · fermé le 2003-04-25 · créé le 2000-02-20 · GAREST
+09122 Foix · primeur (47.21Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2013-10-01 · ORIGIN ET TERROIRS · enseigne « ORIGIN ET TERROIRS » · siège
+        47.21Z (entreprise 47.21Z) · fermé le 2019-04-01 · créé le 2014-03-10 · FOIDIS
+09122 Foix · presse (47.62Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 3 · ouverts d'une autre activité : 1 · fermés : 1
+        47.61Z (entreprise 47.62Z) · ouvert · créé le 2024-06-01 · LIBRAIRIE PAPETERIE SURRE
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 1900-01-01 · LIBRAIRIE PAPETERIE SURRE
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2000-07-01 · LIBRAIRIE PAPETERIE SURRE · siège
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2024-10-15 · SNC LE TABAC DU CHATEAU · siège
+        52.4R (entreprise 47.62Z) · fermé le 2000-07-01 · créé le 1900-01-01 · LIBRAIRIE PAPETERIE SURRE
+43157 Le Puy-en-Velay · primeur (47.21Z) · premier tableau 5 · total 5 (1 page(s)) · OUVERTS dans la commune, de cette activité : 3 · ouverts d'une autre activité : 1 · fermés : 3
+        46.42Z (entreprise 47.21Z) · ouvert · créé le 2022-12-10 · (personne) · enseigne « L'ORIENTAL »
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2018-03-01 · (personne) · enseigne « MARKET DU VELAY » · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2026-04-01 · MAISON SABAROT
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2026-10-14 · NS LE PUY FRUIT (LE PUY FRUITS) · enseigne « LE PUY FRUITS » · siège
+        52.2A (entreprise 47.21Z) · fermé le 1993-12-22 · créé le 1900-01-01 · LE SOLEIL DE PROVENCE
+        52.2A (entreprise 47.21Z) · fermé le 1993-12-22 · créé le 1980-04-01 · LE SOLEIL DE PROVENCE
+        52.2A (entreprise 47.21Z) · fermé le 2006-08-20 · créé le 2004-05-18 · EUROFRUIT
+55545 Verdun · primeur (47.21Z) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 1 · fermés : 3
+        46.31Z (entreprise 47.21Z) · ouvert · créé le 1993-06-01 · PRIMDIS · enseigne « CASH FRUITS »
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 1997-02-01 · (personne) · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2007-10-01 · SNC LES JARDINS DE VERDUN · siège
+        47.21Z (entreprise 47.21Z) · fermé le 2008-09-26 · créé le 2003-10-01 · LES PRODUITS DE 4 SAISONS · siège
+        52.1B (entreprise 47.21Z) · fermé le 1999-06-09 · créé le 1988-02-04 · (personne) · enseigne « CORSO »
+        52.2A (entreprise 47.21Z) · fermé le 1999-12-01 · créé le 1997-02-01 · (personne) · enseigne « MEUSE PRIMEURS »
+57207 Farébersviller · boissons (47.25Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        47.25Z (entreprise 47.25Z) · ouvert · créé le 2021-11-02 · CAVES VINCENT LAVIGNE · enseigne « LES CAVES LAVIGNES »
+57207 Farébersviller · pressing (96.01B) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        96.01B (entreprise 96.01B) · ouvert · créé le 2021-05-19 · PRESSING SADLER
+57207 Farébersviller · optique (47.78A) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 0
+        47.78A (entreprise 47.78A) · ouvert · créé le 2018-02-01 · B'EST OPTIC · enseigne « LISSAC »
+        47.78A (entreprise 47.78A) · ouvert · créé le 2018-02-01 · FAR-OPTIC · enseigne « OPTIC 2000 »
+57207 Farébersviller · restaurants (56.10A) · premier tableau 11 · total 11 (1 page(s)) · OUVERTS dans la commune, de cette activité : 9 · ouverts d'une autre activité : 0 · fermés : 2
+        56.10A (entreprise 56.10A) · ouvert · créé le 2004-03-04 · MEBAY · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2016-07-15 · TROIS.S · enseigne « CHEZ SENEM » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-05-02 · P&C GRAN TORINO · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2018-06-01 · SBE SAS · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-09-05 · LA PETITE FRANCAISE · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-11-23 · LA SCAMPIA · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-02-28 · BESTGENE · enseigne « EUGENE & CO » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-02-01 · EUROPA 57 · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2025-03-05 · CHEZ HASAN ABE · siège
+        55.3A (entreprise 56.10A) · fermé le 1999-06-06 · créé le 1900-01-01 · SOCIETE DE GESTION DES CLUBS
+        56.10A (entreprise 56.10A) · fermé le 2025-09-01 · créé le 2023-03-01 · BEST HOUSE · siège
+2A065 Cargèse · coiffeur (96.02A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2A065 Cargèse · banque (64.19Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2A065 Cargèse · quincaillerie (47.52A,47.52B) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2A065 Cargèse · restaurants (56.10A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+33394 Saint-Émilion · épicerie ou supérette (47.11B,47.11C) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 3 · ouverts d'une autre activité : 0 · fermés : 1
+        47.11B (entreprise 47.11B) · ouvert · créé le 2003-06-01 · C.B DIS · siège
+        47.11B (entreprise 47.11B) · ouvert · créé le 2024-10-01 · CASA DELIZIA · siège
+        47.11B (entreprise 47.11B) · ouvert · créé le 2026-03-01 · (société au nom d'une personne) · siège
+        47.19B (entreprise 47.11B) · fermé le 2026-08-04 · créé le 2023-08-01 · TEDI DISTRIBUTION SAS · enseigne « TEDI »
+33394 Saint-Émilion · coiffeur (96.02A) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 2
+        96.02A (entreprise 96.02A) · ouvert · créé le 1900-01-01 · (société au nom de personnes) · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2022-05-10 · (personne) · enseigne « VILLA SAIN'T » · siège
+        96.02A (entreprise 96.02A) · fermé le 2019-03-05 · créé le 2015-09-22 · EXCEL BEAUTE · enseigne « LE SALON SAINT EMILION BY FRED »
+        96.02A (entreprise 96.02A) · fermé le 2022-12-31 · créé le 2018-11-19 · NINOSTELLA · enseigne « LE SALON SAINT-EMILION NINOSTELLA »
+33394 Saint-Émilion · fleuriste (47.76Z) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 2
+        47.76Z (entreprise 47.76Z) · ouvert · créé le 2022-04-01 · ZOOMAG
+        47.76Z (entreprise 47.76Z) · fermé le 2016-04-11 · créé le 2005-05-15 · PIVOINE ET CAFE · siège
+        47.99A (entreprise 47.76Z) · fermé le 2016-03-25 · créé le 2013-03-06 · (personne)
+40328 Vieux-Boucau-les-Bains · quincaillerie (47.52A,47.52B) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 1 · fermés : 0
+        03.21Z (entreprise 47.52A) · ouvert · créé le 1989-01-01 · (personne)
+        47.52A (entreprise 47.52A) · ouvert · créé le 1900-01-01 · (personne) · siège
+2B298 Saint-Florent · primeur (47.21Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B298 Saint-Florent · quincaillerie (47.52A,47.52B) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B298 Saint-Florent · presse (47.62Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B298 Saint-Florent · restaurants (56.10A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+66124 Font-Romeu-Odeillo-Via · boucherie (47.22Z,10.13B) · premier tableau 4 · total 4 (1 page(s)) · OUVERTS dans la commune, de cette activité : 3 · ouverts d'une autre activité : 0 · fermés : 2
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 1982-07-28 · BOUCHERIE LE JOFFRE · siège
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 2019-12-15 · FLORIACK · enseigne « LA PITCHOULI »
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 2022-12-18 · (personne) · enseigne « BOUCHERIE DAVID QUEMIN » · siège
+        10.11Z (entreprise 47.22Z) · fermé le 2023-11-15 · créé le 2021-12-01 · BOUCHERIE PUIG (BOUCHERIE PUIG)
+        47.22Z (entreprise 47.22Z) · fermé le 2024-08-26 · créé le 2015-09-03 · FLORIACK · enseigne « FLORIACK »
+66124 Font-Romeu-Odeillo-Via · presse (47.62Z) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 3
+        47.62Z (entreprise 47.62Z) · fermé le 2010-10-13 · créé le 1998-01-02 · MJ PLUS · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2025-12-31 · créé le 2022-01-28 · GUILLOUET · siège
+        70.2C (entreprise 47.62Z) · fermé le 2006-10-01 · créé le 2003-11-12 · LE BALCON DES ELFES
+07110 Joyeuse · épicerie ou supérette (47.11B,47.11C) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.11B (entreprise 47.11B) · ouvert · créé le 2024-04-03 · (personne) · enseigne « EPICERIE 07 » · siège
+        47.19B (entreprise 47.11B) · fermé le 2024-11-25 · créé le 2015-02-09 · L'ECHOPPE BIO · enseigne « L'ECHOPPE BIO »
+07110 Joyeuse · presse (47.62Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2023-05-12 · (personne) · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2023-05-12 · créé le 2023-04-19 · (personne)
+07110 Joyeuse · pressing (96.01B) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        96.01B (entreprise 96.01B) · ouvert · créé le 2023-03-01 · LAVERIE DU CHATEAU · siège
+07110 Joyeuse · restaurants (56.10A) · premier tableau 14 · total 14 (1 page(s)) · OUVERTS dans la commune, de cette activité : 11 · ouverts d'une autre activité : 2 · fermés : 4
+        47.89Z (entreprise 56.10A) · ouvert · créé le 2015-11-01 · (personne)
+        56.10A (entreprise 56.10A) · ouvert · créé le 2015-04-10 · LES OISEAUX DE PASSAGE · enseigne « GINKO BILOBA » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2015-04-11 · BELLADONNA
+        56.10A (entreprise 56.10A) · ouvert · créé le 2019-03-13 · MALO1301 · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2019-12-05 · LES OISEAUX DE PASSAGE · enseigne « LE COLIBRI »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2020-02-04 · VALENTINA · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-11-03 · TROCHET BESCHERON · enseigne « LE COCON » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-02-16 · ISPRI 2 · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2023-03-03 · ISPRI 2
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-11-06 · LA FLEUR DE THYM
+        56.10A (entreprise 56.10A) · ouvert · créé le 2025-03-06 · LGDM (LE GRAIN DE MALICE) · enseigne « LE GRAIN DE MALICE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2026-04-15 · (personne) · siège
+        70.10Z (entreprise 56.10A) · ouvert · créé le 2024-04-26 · LA FLEUR DE THYM · siège
+        55.20Z (entreprise 56.10A) · fermé le 2025-12-01 · créé le 2012-05-04 · PIZZA D'OLIVE · enseigne « LE MAS DE LA GRENOUILLERE »
+        56.10A (entreprise 56.10A) · fermé le 2025-04-04 · créé le 2014-12-31 · TIBIPHI · enseigne « LE GRAIN DE MALICE »
+        56.10A (entreprise 56.10A) · fermé le 2021-11-09 · créé le 2019-12-05 · M PIZZA · enseigne « M PIZZA »
+        56.10C (entreprise 56.10A) · fermé le 2015-12-21 · créé le 2013-06-15 · (personne) · enseigne « LA FRINGALE »
+2B009 Aléria · primeur (47.21Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B009 Aléria · coiffeur (96.02A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B009 Aléria · fleuriste (47.76Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2B009 Aléria · presse (47.62Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+30212 Remoulins · boucherie (47.22Z,10.13B) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.22Z (entreprise 47.22Z) · ouvert · créé le 2023-05-22 · ANGE AND XIXI · siège
+        52.2C (entreprise 47.22Z) · fermé le 1997-09-15 · créé le 1996-11-01 · ENTREPRISE MAAMMA SARL
+30212 Remoulins · autres alimentaires (47.29Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 2
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2025-03-06 · JM DIET · enseigne « NATUR HOUSE » · siège
+        47.29Z (entreprise 47.29Z) · fermé le 2008-03-10 · créé le 2007-05-14 · LA CYBER EPICERIE · enseigne « LA CYBER EPICERIE » · siège
+        47.29Z (entreprise 47.29Z) · fermé le 2025-03-06 · créé le 2017-01-01 · JM DIET · enseigne « NATUR HOUSE »
+30212 Remoulins · presse (47.62Z) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2024-02-14 · JNG · enseigne « LE HAVANE » · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2010-04-27 · créé le 2008-07-21 · BAGNI · enseigne « LIBRAIRIE PAPETERIE DU PONT DU GARD » · siège
+30212 Remoulins · pressing (96.01B) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 1
+        96.01B (entreprise 96.01B) · fermé le 2008-01-16 · créé le 2004-08-20 · (personne) · siège
+04067 Curel · boulangerie (10.71C,10.71D,47.24Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+04067 Curel · épicerie ou supérette (47.11B,47.11C) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        47.11B (entreprise 47.11B) · ouvert · créé le 2022-03-08 · (personne) · enseigne « HELIOTROPE » · siège
+56085 Hœdic · restaurants (56.10A) · premier tableau 3 · total 3 (1 page(s)) · OUVERTS dans la commune, de cette activité : 3 · ouverts d'une autre activité : 0 · fermés : 1
+        56.10A (entreprise 56.10A) · ouvert · créé le 2004-04-10 · (personne) · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2011-03-26 · (personne) · enseigne « AU JARDIN D'AUGUSTA » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2024-04-23 · ADANCO · siège
+        56.30Z (entreprise 56.10A) · fermé le 2011-09-30 · créé le 1998-04-11 · (personne)
+56085 Hœdic · boulangerie (10.71C,10.71D,47.24Z) · premier tableau None · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        10.71C (entreprise 10.71C) · ouvert · créé le 2001-07-01 · (personne) · siège
+56085 Hœdic · épicerie ou supérette (47.11B,47.11C) · premier tableau None · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 1
+        47.11B (entreprise 47.11B) · ouvert · créé le 2023-02-16 · KERGAZER · siège
+        47.11B (entreprise 47.11B) · fermé le 2015-11-17 · créé le 2009-04-01 · SARL JANABERT · siège
+62103 Béhagnies · épicerie ou supérette (47.11B,47.11C) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        47.11B (entreprise 47.11B) · ouvert · créé le 1996-05-01 · GRARD · siège
+62103 Béhagnies · boulangerie (10.71C,10.71D,47.24Z) · premier tableau None · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        10.71C (entreprise 10.71C) · ouvert · créé le 2004-06-01 · BOULANGERIE WARNIER · siège
+50353 Le Mont-Saint-Michel · épicerie ou supérette (47.11B,47.11C) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+65199 Germ · autres alimentaires (47.29Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 1 · fermés : 0
+        47.11C (entreprise 47.29Z) · ouvert · créé le 2023-12-01 · UMS DISTRIBUTION
+        47.29Z (entreprise 47.29Z) · ouvert · créé le 2023-12-01 · UMS DISTRIBUTION
+65199 Germ · presse (47.62Z) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+65199 Germ · restaurants (56.10A) · premier tableau 15 · total 15 (1 page(s)) · OUVERTS dans la commune, de cette activité : 12 · ouverts d'une autre activité : 0 · fermés : 3
+        56.10A (entreprise 56.10A) · ouvert · créé le 2007-01-16 · LES SILENES · enseigne « LES SILENES » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2007-12-01 · SPORTMIRAIL · enseigne « LA FLAMME »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2012-07-01 · SARL GOIKO ARGIA · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2012-11-26 · KJO RESTAURATION · enseigne « BAR RESTAURANT LE HOURGADE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2013-11-30 · LA SUITE DE L'ICC · enseigne « LA SUITE DE L'ICC »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2017-10-01 · LE QUARTIER D'HIVER
+        56.10A (entreprise 56.10A) · ouvert · créé le 2017-10-11 · SARL L.A.C. · enseigne « LA TERRASSE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2019-12-18 · B HAPPY
+        56.10A (entreprise 56.10A) · ouvert · créé le 2020-01-08 · GOURRON (LE RESTO FA RIDE) · enseigne « LE RESTO FA RIDE » · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2021-10-26 · REMIKS · siège
+        56.10A (entreprise 56.10A) · ouvert · créé le 2022-12-09 · L'ESTANCOT · enseigne « L'ESTANCOT »
+        56.10A (entreprise 56.10A) · ouvert · créé le 2026-11-04 · (personne) · enseigne « L'ESTANCOT » · siège
+        56.10A (entreprise 56.10A) · fermé le 2011-05-16 · créé le 2009-01-15 · (personne) · enseigne « AUBERGE DE GERM » · siège
+        56.10A (entreprise 56.10A) · fermé le 2022-01-01 · créé le 2015-07-22 · SARL LE HOURGADE (L'IMPREVU)
+        56.10A (entreprise 56.10A) · fermé le 2020-01-06 · créé le 2016-07-20 · B AND C SARL · enseigne « LE TYLITO »
+66151 Prats-de-Sournia · coiffeur (96.02A) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        96.02A (entreprise 96.02A) · ouvert · créé le 2005-06-01 · (personne) · siège
+71363 Le Puley · coiffeur (96.02A) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        96.02A (entreprise 96.02A) · ouvert · créé le 2020-09-01 · (personne) · enseigne « LIB'HAIR TOI » · siège
+71363 Le Puley · restaurants (56.10A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2A203 Partinello · coiffeur (96.02A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+2A203 Partinello · restaurants (56.10A) · premier tableau 0 · total 0 (0 page(s)) · OUVERTS dans la commune, de cette activité : 0 · ouverts d'une autre activité : 0 · fermés : 0
+14082 La Boissière · boulangerie (10.71C,10.71D,47.24Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        10.71C (entreprise 10.71C) · ouvert · créé le 2015-06-18 · SERVY · enseigne « LE FOURNIL DE LA BOISSIERE » · siège
+14082 La Boissière · coiffeur (96.02A) · premier tableau 2 · total 2 (1 page(s)) · OUVERTS dans la commune, de cette activité : 2 · ouverts d'une autre activité : 0 · fermés : 0
+        96.02A (entreprise 96.02A) · ouvert · créé le 2006-04-01 · (personne) · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2023-11-09 · (personne) · enseigne « LES CISEAUX DE PAULINE » · siège
+67417 Rottelsheim · boulangerie (10.71C,10.71D,47.24Z) · premier tableau 1 · total 1 (1 page(s)) · OUVERTS dans la commune, de cette activité : 1 · ouverts d'une autre activité : 0 · fermés : 0
+        10.71D (entreprise 10.71D) · ouvert · créé le 1998-04-08 · (personne) · enseigne « CHEZ FRANZ » · siège
+
+## B. Toute la commune : toutes les entreprises actives qui ont un établissement dans la commune, sans filtre d'activité
+05157 Saint-Véran · 172 entreprises actives (7 page(s), 172 lues) · 203 établissements dans la commune, dont 121 ouverts
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 6 (lecture A : 6) · dont tenus par une entreprise d'une autre activité : 0
+    tabac (47.26Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+57207 Farébersviller · 777 entreprises actives (32 page(s), 777 lues) · 892 établissements dans la commune, dont 598 ouverts
+    boissons (47.25Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    optique (47.78A) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    pressing (96.01B) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 9 (lecture A : 9) · dont tenus par une entreprise d'une autre activité : 0
+07110 Joyeuse · 718 entreprises actives (29 page(s), 718 lues) · 829 établissements dans la commune, dont 529 ouverts
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    pressing (96.01B) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 11 (lecture A : 11) · dont tenus par une entreprise d'une autre activité : 0
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 1
+        47.11B (entreprise 43.99C) · ouvert · créé le 2026-01-02 · (personne) · enseigne « LA JOYEUSE EPICERIE »
+42127 Mably · 1366 entreprises actives (55 page(s), 1366 lues) · 1475 établissements dans la commune, dont 1003 ouverts
+    autres alimentaires (47.29Z) · OUVERTS dans la commune, de cette activité : 4 (lecture A : 4) · dont tenus par une entreprise d'une autre activité : 0
+    boucherie (47.22Z,10.13B) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    librairie (47.61Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    primeur (47.21Z) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 1
+        47.21Z (entreprise 47.81Z) · ouvert · créé le 1987-02-14 · (personne) · enseigne « LES PRIMEURS DE MABLY »
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 12 (lecture A : 12) · dont tenus par une entreprise d'une autre activité : 0
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+16078 Champniers · 1814 entreprises actives (73 page(s), 1814 lues) · 2002 établissements dans la commune, dont 1238 ouverts
+    boucherie (47.22Z,10.13B) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 18 (lecture A : 17) · dont tenus par une entreprise d'une autre activité : 1
+        56.10A (entreprise 32.99Z) · ouvert · créé le 2014-04-29 · (personne) · enseigne « BIBI PIZZA »
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+65199 Germ · 245 entreprises actives (10 page(s), 245 lues) · 272 établissements dans la commune, dont 202 ouverts
+    autres alimentaires (47.29Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 14 (lecture A : 12) · dont tenus par une entreprise d'une autre activité : 2
+        56.10A (entreprise 56.10C) · ouvert · créé le 2016-11-01 · SARL CHEZ MANU · enseigne « L'APRES-SKI »
+        56.10A (entreprise 56.10C) · ouvert · créé le 2018-12-13 · SARL CHEZ MANU · enseigne « LA CORDEE »
+30212 Remoulins · 1058 entreprises actives (43 page(s), 1058 lues) · 1220 établissements dans la commune, dont 712 ouverts
+    autres alimentaires (47.29Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    boucherie (47.22Z,10.13B) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    pressing (96.01B) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 16 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 1
+        56.10A (entreprise 82.11Z) · ouvert · créé le 2019-03-11 · EGRM
+04067 Curel · 36 entreprises actives (2 page(s), 36 lues) · 40 établissements dans la commune, dont 32 ouverts
+    boulangerie (10.71C,10.71D,47.24Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 0 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 0
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+50353 Le Mont-Saint-Michel · 116 entreprises actives (5 page(s), 116 lues) · 183 établissements dans la commune, dont 139 ouverts
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 10 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 2
+        56.10A (entreprise 55.10Z) · ouvert · créé le 1995-04-08 · SOCIETE DE DEVELOPPEMENT TOURISTIQUE ET COMMERCIAL (SODETOUR) · enseigne « LA BRIOCHE DOREE »
+        56.10A (entreprise 55.10Z) · ouvert · créé le 2025-01-16 · MAUVIEL1830 HOSPITALITY · enseigne « LE LOGIS SAINTE CATHERINE »
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+33394 Saint-Émilion · 1565 entreprises actives (63 page(s), 1565 lues) · 1766 établissements dans la commune, dont 1181 ouverts
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    fleuriste (47.76Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 30 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 1
+        56.10A (entreprise 70.22Z) · ouvert · créé le 2018-10-30 · BSA DIFFUSION · enseigne « LE BISBY BAUD-ET-MILLET »
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 4 (lecture A : 3) · dont tenus par une entreprise d'une autre activité : 1
+        47.11B (entreprise 47.81Z) · ouvert · créé le 2026-03-20 · (personne)
+66124 Font-Romeu-Odeillo-Via · 1874 entreprises actives (75 page(s), 1874 lues) · 2205 établissements dans la commune, dont 1421 ouverts
+    boucherie (47.22Z,10.13B) · OUVERTS dans la commune, de cette activité : 4 (lecture A : 3) · dont tenus par une entreprise d'une autre activité : 1
+        47.22Z (entreprise 47.81Z) · ouvert · créé le 2025-10-01 · (personne) · enseigne « LA FERME DE MON PERE »
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 1
+        47.62Z (entreprise 55.10Z) · ouvert · créé le 2024-12-18 · LE GRAND TETRAS
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 26 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 2
+        56.10A (entreprise 84.11Z) · ouvert · créé le 1998-03-30 · COMMUNE DE FONT-ROMEU-ODEILLO-VIA · enseigne « LES AIRELLES »
+        56.10A (entreprise 47.81Z) · ouvert · créé le 2026-04-01 · LA CAVE DES ALPES · enseigne « L'ESTRELLA »
+62103 Béhagnies · 64 entreprises actives (3 page(s), 64 lues) · 68 établissements dans la commune, dont 55 ouverts
+    boulangerie (10.71C,10.71D,47.24Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 0 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 0
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+66151 Prats-de-Sournia · 30 entreprises actives (2 page(s), 30 lues) · 35 établissements dans la commune, dont 26 ouverts
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 1 (lecture A : None) · dont tenus par une entreprise d'une autre activité : 0
+71363 Le Puley · 44 entreprises actives (2 page(s), 44 lues) · 48 établissements dans la commune, dont 33 ouverts
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+56085 Hœdic · 50 entreprises actives (2 page(s), 50 lues) · 56 établissements dans la commune, dont 45 ouverts
+    boulangerie (10.71C,10.71D,47.24Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 3 (lecture A : 3) · dont tenus par une entreprise d'une autre activité : 0
+    épicerie ou supérette (47.11B,47.11C) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+
+## C. Fermées comprises : entreprises de l'activité, actives ou non ; établissements de l'activité dans la commune
+04067 Curel · boulangerie (10.71C,10.71D,47.24Z) · total 0 (0 page(s)) · établissements de cette activité dans la commune : 0, dont 0 ouverts et 0 fermés
+50353 Le Mont-Saint-Michel · épicerie ou supérette (47.11B,47.11C) · total 0 (0 page(s)) · établissements de cette activité dans la commune : 0, dont 0 ouverts et 0 fermés
+16078 Champniers · boucherie (47.22Z,10.13B) · total 2 (1 page(s)) · établissements de cette activité dans la commune : 1, dont 0 ouverts et 1 fermés
+        47.22Z (entreprise 47.22Z) · fermé le 2025-06-30 · créé le 2019-09-03 · (personne) · siège
+42127 Mably · presse (47.62Z) · total 3 (1 page(s)) · établissements de cette activité dans la commune : 3, dont 0 ouverts et 3 fermés
+        47.62Z (entreprise 47.62Z) · fermé le 2026-06-30 · créé le 2021-09-01 · (personne) · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2021-09-01 · créé le 1991-09-01 · (personne) · siège
+        47.62Z (entreprise 47.62Z) · fermé le 2019-01-31 · créé le 2014-09-15 · TOUT POUR LE BUREAU (TOUT POUR LE BUREAU)
+30212 Remoulins · pressing (96.01B) · total 3 (1 page(s)) · établissements de cette activité dans la commune : 3, dont 0 ouverts et 3 fermés
+        96.01B (entreprise 96.01B) · fermé le 2025-12-31 · créé le 2022-02-07 · LA MINUT'LAVERIE · siège
+        96.01B (entreprise 96.01B) · fermé le 2018-12-31 · créé le 2014-03-12 · LAVERIE DU MOULIN D'AURE · enseigne « LAVERIE DU MOULIN D'AURE » · siège
+        96.01B (entreprise 96.01B) · fermé le 2008-01-16 · créé le 2004-08-20 · (personne) · siège
+57207 Farébersviller · restaurants (56.10A) · total 16 (1 page(s)) · établissements de cette activité dans la commune : 15, dont 9 ouverts et 6 fermés
+        56.10A (entreprise 56.10A) · fermé le 2026-06-30 · créé le 2025-11-12 · MA PARTNERS · siège
+        56.10A (entreprise 56.10A) · fermé le 2026-01-27 · créé le 2018-05-31 · COMPTOIR 578 (OTORO) · enseigne « OTORO » · siège
+        56.10A (entreprise 56.10A) · fermé le 2025-09-01 · créé le 2023-03-01 · BEST HOUSE · siège
+        56.10A (entreprise 56.10A) · fermé le 2025-05-22 · créé le 2021-06-15 · JEANFARE · enseigne « BISTRO MUTTI »
+        56.10A (entreprise 56.10A) · fermé le 2022-12-31 · créé le 1991-04-01 · (personne) · siège
+        56.10A (entreprise 56.10A) · fermé le 2010-10-13 · créé le 2007-02-23 · LA GROTTE BERBERE · enseigne « RESTAURANT   LA GROTTE BERBERE » · siège
+2A203 Partinello · coiffeur (96.02A) · total 0 (0 page(s)) · établissements de cette activité dans la commune : 0, dont 0 ouverts et 0 fermés
+05157 Saint-Véran · restaurants (56.10A) · total 16 (1 page(s)) · établissements de cette activité dans la commune : 14, dont 6 ouverts et 8 fermés
+        56.10A (entreprise 56.10A) · fermé le 2025-12-31 · créé le 2020-10-23 · L'AIGUE BLANCHE · siège
+        56.10A (entreprise 56.10A) · fermé le 2023-05-23 · créé le 2023-04-17 · (personne)
+        56.10A (entreprise 56.10A) · fermé le 2023-05-23 · créé le 2018-09-26 · (personne) · enseigne « CHEZ PASCAL »
+        56.10A (entreprise 56.10A) · fermé le 2019-12-21 · créé le 2006-02-07 · (personne) · siège
+        56.10A (entreprise 56.10A) · fermé le 2017-09-27 · créé le 2007-07-01 · ELDORADO · enseigne « L'AIGUE BLANCHE »
+        56.10A (entreprise 56.10A) · fermé le 2016-06-01 · créé le 1994-06-30 · (personne) · enseigne « L'AIGUE BLANCHE »
+        56.10A (entreprise 56.10A) · fermé le 2014-11-30 · créé le 2009-10-06 · NAREV · enseigne « L'ALTA PEYRA HOTEL AND SPA »
+        56.10A (entreprise 56.10A) · fermé le 2009-12-31 · créé le 1997-10-01 · (personne) · siège
+## D. Sonde Corse, lue le 2026-12-01 21:53 : Cargèse (2A065), restaurants (56.10A), entreprises actives
+{'code_commune': '2A065'} · total_results 0 · établissements rendus, par commune : {} · restaurants ouverts à Cargèse (2A065) : 0
+{'code_commune': '2a065'} · total_results 0 · établissements rendus, par commune : {} · restaurants ouverts à Cargèse (2A065) : 0
+{'code_postal': '20130'} · total_results 24 · établissements rendus, par commune : {'2A065': 36} · restaurants ouverts à Cargèse (2A065) : 20
+{'departement': '2A', 'q': 'cargese'} · total_results 26 · établissements rendus, par commune : {'2A065': 36, '2A348': 3, '2A006': 1, '2A090': 1, '2A004': 1, '2A048': 1} · restaurants ouverts à Cargèse (2A065) : 20
+# Corrections T0d — Corse relue par code postal (GET) le 2026-12-01 de 21:55 à 21:58 · 172 requêtes envoyées
+# Adresse : https://recherche-entreprises.api.gouv.fr/search (paramètres code_postal, activite_principale, etat_administratif=A, per_page=25, page, limite_matching_etablissements=100)
+
+## E. Corse, par code postal — A. par activité (entreprises actives de l'activité)
+2A065 Cargèse (code postal 20130) · coiffeur (96.02A) · total du code postal 2 · OUVERTS dans la commune, de cette activité : 2
+        96.02A (entreprise 96.02A) · ouvert · créé le 2012-07-01 · (personne) · enseigne « ADDIC'TIF » · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2021-09-27 · (personne) · enseigne « GWEN COIFFURE » · siège
+        96.02A (entreprise 96.02A) · fermé le 2021-09-27 · créé le 2018-06-01 · (personne) · enseigne « GWEN COIFFURE »
+2A065 Cargèse (code postal 20130) · banque (64.19Z) · total du code postal 1 · OUVERTS dans la commune, de cette activité : 0
+        64.19Z (entreprise 64.19Z) · fermé le 2000-01-01 · créé le 1998-10-31 · CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DE LA CORSE (CRCAM CORSE)
+2A065 Cargèse (code postal 20130) · quincaillerie (47.52A,47.52B) · total du code postal 2 · OUVERTS dans la commune, de cette activité : 2
+        47.52A (entreprise 47.52A) · ouvert · créé le 2009-03-10 · DISTRIECO · siège
+        47.52A (entreprise 47.52A) · ouvert · créé le 1992-08-01 · LECA ET FILS · siège
+2A065 Cargèse (code postal 20130) · restaurants (56.10A) · total du code postal 24 · OUVERTS dans la commune, de cette activité : 20
+2B009 Aléria (code postal 20270) · primeur (47.21Z) · total du code postal 2 · OUVERTS dans la commune, de cette activité : 1
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2016-06-09 · (personne) · siège
+2B009 Aléria (code postal 20270) · coiffeur (96.02A) · total du code postal 8 · OUVERTS dans la commune, de cette activité : 6
+        96.02A (entreprise 96.02A) · ouvert · créé le 2007-06-01 · (personne) · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2015-04-01 · (personne) · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2001-08-01 · (personne) · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2009-05-01 · (personne) · enseigne « SALON CREATIFS » · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2022-03-07 · (personne) · enseigne « MISST'HAIR » · siège
+        96.02A (entreprise 96.02A) · ouvert · créé le 2009-10-19 · (personne) · siège
+        55.3A (entreprise 96.02A) · fermé le 1994-08-22 · créé le 1900-01-01 · (personne)
+        93.0D (entreprise 96.02A) · fermé le 2005-07-18 · créé le 2002-04-15 · (personne) · enseigne « DIMUNITIF COIFFURE »
+2B009 Aléria (code postal 20270) · fleuriste (47.76Z) · total du code postal 2 · OUVERTS dans la commune, de cette activité : 0
+        36.6E (entreprise 47.76Z) · fermé le 2002-06-03 · créé le 2001-08-06 · (personne) · enseigne « LA MEDITERRANEENNE FLEURIE »
+        47.76Z (entreprise 47.76Z) · fermé le 2025-12-31 · créé le 1986-04-14 · MONICA FLEURS · siège
+2B009 Aléria (code postal 20270) · presse (47.62Z) · total du code postal 1 · OUVERTS dans la commune, de cette activité : 1
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2019-01-21 · SNC GAIA (LIBRAIRIE-PAPETERIE-SOUVENIRS) · enseigne « LIBRAIRIE-PAPETERIE-SOUVENIRS » · siège
+2B009 Aléria (code postal 20270) · restaurants (56.10A) · total du code postal 22 · OUVERTS dans la commune, de cette activité : 16
+2A203 Partinello (code postal 20147) · coiffeur (96.02A) · total du code postal 0 · OUVERTS dans la commune, de cette activité : 0
+2A203 Partinello (code postal 20147) · restaurants (56.10A) · total du code postal 12 · OUVERTS dans la commune, de cette activité : 5
+2B298 Saint-Florent (code postal 20217) · primeur (47.21Z) · total du code postal 3 · OUVERTS dans la commune, de cette activité : 2
+        10.71C (entreprise 47.21Z) · ouvert · créé le 2010-03-25 · MARCHE DES GALETS
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 1996-01-01 · SARL MULTARI FRANCOIS · siège
+        47.21Z (entreprise 47.21Z) · ouvert · créé le 2017-04-15 · CLARA · enseigne « MARCHE DES GALETS » · siège
+        68.20B (entreprise 47.21Z) · ouvert · créé le 2010-03-09 · MARCHE DES GALETS · siège
+        10.71C (entreprise 47.21Z) · fermé le 2017-04-04 · créé le 2012-05-03 · MARCHE DES GALETS
+        10.71C (entreprise 47.21Z) · fermé le 2016-04-04 · créé le 2015-01-01 · MARCHE DES GALETS
+2B298 Saint-Florent (code postal 20217) · quincaillerie (47.52A,47.52B) · total du code postal 2 · OUVERTS dans la commune, de cette activité : 1
+        47.52A (entreprise 47.52A) · ouvert · créé le 1994-03-01 · BRICOBONO · siège
+        47.81Z (entreprise 47.52A) · fermé le 2009-01-01 · créé le 2008-04-01 · (personne)
+2B298 Saint-Florent (code postal 20217) · presse (47.62Z) · total du code postal 1 · OUVERTS dans la commune, de cette activité : 1
+        47.62Z (entreprise 47.62Z) · ouvert · créé le 2017-01-01 · TAMARELLA · enseigne « TAMARELLA SOUVENIRS » · siège
+2B298 Saint-Florent (code postal 20217) · restaurants (56.10A) · total du code postal 54 · OUVERTS dans la commune, de cette activité : 27
+
+## E. Corse, par code postal — B. tout le code postal (toutes les entreprises actives, sans filtre d'activité)
+2A065 Cargèse (code postal 20130) · 585 entreprises actives dans le code postal (24 page(s)) · 723 établissements dans la commune, dont 520 ouverts
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    banque (64.19Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    quincaillerie (47.52A,47.52B) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 20 (lecture A : 20) · dont tenus par une entreprise d'une autre activité : 0
+2B009 Aléria (code postal 20270) · 1625 entreprises actives dans le code postal (65 page(s)) · 1142 établissements dans la commune, dont 829 ouverts
+    primeur (47.21Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 6 (lecture A : 6) · dont tenus par une entreprise d'une autre activité : 0
+    fleuriste (47.76Z) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 1
+        47.62Z (entreprise 56.30Z) · ouvert · créé le 2003-01-01 · (personne) · enseigne « TABAC »
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 17 (lecture A : 16) · dont tenus par une entreprise d'une autre activité : 1
+        56.10A (entreprise 56.30Z) · ouvert · créé le 2019-12-01 · (personne) · enseigne « LA P'TITE BRASS »
+2A203 Partinello (code postal 20147) · 176 entreprises actives dans le code postal (8 page(s)) · 60 établissements dans la commune, dont 40 ouverts
+    coiffeur (96.02A) · OUVERTS dans la commune, de cette activité : 0 (lecture A : 0) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 5 (lecture A : 5) · dont tenus par une entreprise d'une autre activité : 0
+2B298 Saint-Florent (code postal 20217) · 1412 entreprises actives dans le code postal (57 page(s)) · 1281 établissements dans la commune, dont 868 ouverts
+    primeur (47.21Z) · OUVERTS dans la commune, de cette activité : 2 (lecture A : 2) · dont tenus par une entreprise d'une autre activité : 0
+    quincaillerie (47.52A,47.52B) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    presse (47.62Z) · OUVERTS dans la commune, de cette activité : 1 (lecture A : 1) · dont tenus par une entreprise d'une autre activité : 0
+    restaurants (56.10A) · OUVERTS dans la commune, de cette activité : 31 (lecture A : 27) · dont tenus par une entreprise d'une autre activité : 4
+        56.10A (entreprise 56.10C) · ouvert · créé le 2021-07-01 · LE P'TIT DERNIER · enseigne « TCHIN-TCHIN » · siège
+        56.10A (entreprise 56.30Z) · ouvert · créé le 2023-07-15 · ROSALIE (L'AMBADA) · enseigne « LE BECTOIR »
+        56.10A (entreprise 64.20Z) · ouvert · créé le 2025-04-17 · SASU BJ · enseigne « CALA ROYA »
+        56.10A (entreprise 56.10C) · ouvert · créé le 2001-05-21 · MULTARI FRERES · enseigne « LE BANANA'S CAFE »
+
+## E. Corse, par code postal — C. fermées comprises
+2A203 Partinello (code postal 20147) · coiffure et soins de beauté (96.02A,96.02B), entreprises actives ou non · total du code postal 2 · établissements dans la commune : 2
+        96.02A (entreprise 96.02A) · fermé le 2025-10-01 · créé le 2019-04-01 · (personne) · siège
+        96.02A (entreprise 96.02A) · fermé le None · créé le 2009-01-20 · (personne) · siège
