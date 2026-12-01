@@ -1,0 +1,66 @@
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (8.4s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (8.4s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Les 10 premières' })
+    Expected substring: "3 communes passent tes critères"
+    Received string:    "Les 10 premières5 communes passent tes critères1Terrebasse (23)416 € · 2 h 40652Rhinval (67)572 € · ≈ 7 h523Portmer (17)650 € · 5 min464Grandeville (33)832 € · 50 min315Quaibleu (13)1 092 € · 14 min9"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Les 10 premières' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Les 10 premières' })
+        14 × locator resolved to <section aria-labelledby="titre-liste" class="flex flex-col gap-2 p-4 max-bureau:pb-2 bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "Les 10 premières5 communes passent tes critères1Terrebasse (23)416 € · 2 h 40652Rhinval (67)572 € · ≈ 7 h523Portmer (17)650 € · 5 min464Grandeville (33)832 € · 50 min315Quaibleu (13)1 092 € · 14 min9"
+
+
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+      30 |   await voirListe(page);
+    > 31 |   await expect(liste(page)).toContainText(compte);
+         |                             ^
+      32 |   expect(await nomsEtScores(page)).toEqual(noms);
+      33 | }
+      34 | /** La liste de départ de la fixture (AC-1 de mairies, reprise par AC-1 de vie-locale) et celle d'AC-2 de vie-locale. */
+        at listeEst (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:31:29)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:189:3
+
+    Error Context: test-results/vie-locale-R71-avec-vie-co-84cea-ectement-filtrée-3-communes-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Les 10 premières' })
+    Expected substring: "3 communes passent tes critères"
+    Received string:    "Les 10 premières5 communes passent tes critères1Terrebasse (23)416 € · 2 h 40652Rhinval (67)572 € · ≈ 7 h523Portmer (17)650 € · 5 min464Grandeville (33)832 € · 50 min315Quaibleu (13)1 092 € · 14 min9"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Les 10 premières' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Les 10 premières' })
+        14 × locator resolved to <section aria-labelledby="titre-liste" class="flex flex-col gap-2 p-4 max-bureau:pb-2 bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "Les 10 premières5 communes passent tes critères1Terrebasse (23)416 € · 2 h 40652Rhinval (67)572 € · ≈ 7 h523Portmer (17)650 € · 5 min464Grandeville (33)832 € · 50 min315Quaibleu (13)1 092 € · 14 min9"
+
+
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+      30 |   await voirListe(page);
+    > 31 |   await expect(liste(page)).toContainText(compte);
+         |                             ^
+      32 |   expect(await nomsEtScores(page)).toEqual(noms);
+      33 | }
+      34 | /** La liste de départ de la fixture (AC-1 de mairies, reprise par AC-1 de vie-locale) et celle d'AC-2 de vie-locale. */
+        at listeEst (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:31:29)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:189:3
+
+    Error Context: test-results/vie-locale-R71-avec-vie-co-84cea-ectement-filtrée-3-communes-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 

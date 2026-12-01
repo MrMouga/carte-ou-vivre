@@ -25,10 +25,11 @@ import { Pastilles } from './ui/Pastilles';
 import type { RepereProche } from './map/ProcheMarkers';
 import { FeuilleMobile, type Onglet } from './ui/FeuilleMobile';
 import { lireServices, type EtatServices, type Services, type ServicesJson } from './domain/services';
+import { lireVieLocale, type EtatVieLocale, type VieLocale, type VieLocaleJson } from './domain/vieLocale';
 import { chargerCodesPostaux, indexerCodes, indexerNoms, type CodesPostaux } from './domain/recherche';
 import { BoutonLoupe, Recherche, type ChoixRecherche } from './ui/Recherche';
 
-type Donnees = { communes: Commune[]; reperes: Repere[]; emploi: Emploi; services?: Services };
+type Donnees = { communes: Commune[]; reperes: Repere[]; emploi: Emploi; services?: Services; vie?: VieLocale };
 /** Codes postaux (H187) : pas encore demandés, demandés, arrivés ou indisponibles. */
 type EtatCodes = { etat: 'attente' | 'chargement' | 'indisponible' } | { etat: 'pret'; codes: CodesPostaux };
 const REPRISE_ADRESSE_MS = 1000;
@@ -53,14 +54,16 @@ async function lire<T>(url: string): Promise<T> {
 }
 /** Le fichier des temps des services, lu (R57) : avec les autres données, ou à part après la carte. */
 const chargerTemps = () => lire<ServicesJson>('/data/services.json').then(lireServices);
+/** Le fichier de la vie locale, lu (R71 de vie-locale) : avec les autres données, ou à part après la carte. */
+const chargerVie = () => lire<VieLocaleJson>('/data/vie-locale.json').then(lireVieLocale);
 
 // H68 : les prix d'achat se chargent avec les communes (même chargement, même erreur), joints par code INSEE ; H122 de
 // mairies : de même pour les mairies élues en 2026 et leurs nuances ; H140 d'emploi : de même pour l'emploi, dont les
 // villes principales à 30 km de chaque commune sont calculées ici, une fois. R57 de services : avec `services` dans
 // l'adresse (`avecServices`), les temps se chargent aussi ici, même chargement et même erreur, pour ne jamais montrer une
-// liste non filtrée.
-async function charger(avecServices: boolean): Promise<Donnees> {
-  const [c, r, a, m, n, e, s] = await Promise.all([
+// liste non filtrée. R71 de vie-locale : de même pour la vie locale avec `vie` dans l'adresse (`avecVie`).
+async function charger(avecServices: boolean, avecVie: boolean): Promise<Donnees> {
+  const [c, r, a, m, n, e, s, v] = await Promise.all([
     lire<{ communes: LigneCommunes[] }>('/data/communes.json'),
     lire<{ reperes: Repere[] }>('/data/reperes.json'),
     lire<AchatJson>('/data/achat.json'),
@@ -68,9 +71,10 @@ async function charger(avecServices: boolean): Promise<Donnees> {
     lire<NuancesJson>('/data/nuances.json'),
     lire<EmploiJson>('/data/emploi.json'),
     avecServices ? chargerTemps() : undefined,
+    avecVie ? chargerVie() : undefined,
   ]);
   const communes = joindreEmploi(joindreBords(joindreAchats(c.communes.map(communeDeLigne), a), m, n), e);
-  return { communes, reperes: r.reperes, emploi: lireEmploi(e, communes, r.reperes), services: s };
+  return { communes, reperes: r.reperes, emploi: lireEmploi(e, communes, r.reperes), services: s, vie: v };
 }
 
 export function App() {
@@ -110,16 +114,21 @@ export function App() {
   const [servicesOuverture] = useState(() => new URLSearchParams(location.search).has('services'));
   // Temps des services (R57) : leur état, à part de celui des autres données.
   const [temps, setTemps] = useState<EtatServices>({ etat: 'chargement' });
+  // R71 de vie-locale : de même pour le paramètre `vie` (présent, même si ses entrées sont invalides) et pour l'état du
+  // fichier de la vie locale, à part de celui des autres données et de celui des temps.
+  const [vieOuverture] = useState(() => new URLSearchParams(location.search).has('vie'));
+  const [vie, setVie] = useState<EtatVieLocale>({ etat: 'chargement' });
   useEffect(() => {
     let annule = false;
     setDonnees(null);
     setErreur(false);
     setPrete(false);
-    avecDelai(charger(servicesOuverture), DELAI_DONNEES_MS).then(
+    avecDelai(charger(servicesOuverture, vieOuverture), DELAI_DONNEES_MS).then(
       (d) => {
         if (annule) return;
         setDonnees(d);
         if (d.services) setTemps({ etat: 'pret', services: d.services });
+        if (d.vie) setVie({ etat: 'pret', vie: d.vie });
         // R48 : les métiers de l'adresse sont gardés tels quels jusqu'ici ; les codes inconnus partent, deux au plus restent.
         setReglages((r) => garderMetiersConnus(r, new Set(d.emploi.metiers.keys())));
       },
@@ -128,7 +137,7 @@ export function App() {
     return () => {
       annule = true;
     };
-  }, [essai, servicesOuverture]);
+  }, [essai, servicesOuverture, vieOuverture]);
   // Temps des services (R57, D14) : sans `services` dans l'adresse, demandés quand la carte est prête, avec le délai des
   // autres données ; leur état est à part (la carte et la liste n'attendent pas) et « Réessayer » ne relance qu'eux.
   // Chargés une fois : un rechargement de la page (« Réessayer » de la carte) garde des temps déjà arrivés. Avec
@@ -148,6 +157,25 @@ export function App() {
       annule = true;
     };
   }, [prete, tempsPrets, essaiServices]);
+  // Vie locale (R71 de vie-locale) : comme les temps, et indépendamment d'eux. Sans `vie` dans l'adresse, le fichier est
+  // demandé quand la carte est prête, en même temps que celui des services et sans attendre sa réponse, avec le délai des
+  // autres données ; son état, son compteur d'essais et son « Réessayer » sont à lui (l'erreur de l'un ne touche pas
+  // l'autre). Chargé une fois. Avec `vie` dans l'adresse, il arrive avec les autres données, et cet effet ne fait rien.
+  const [essaiVie, setEssaiVie] = useState(0);
+  const reessayerVie = () => setEssaiVie((n) => n + 1);
+  const viePrete = vie.etat === 'pret';
+  useEffect(() => {
+    if (!prete || viePrete) return;
+    let annule = false;
+    setVie({ etat: 'chargement' });
+    avecDelai(chargerVie(), DELAI_DONNEES_MS).then(
+      (v) => !annule && setVie({ etat: 'pret', vie: v }),
+      () => !annule && setVie({ etat: 'erreur' }),
+    );
+    return () => {
+      annule = true;
+    };
+  }, [prete, viePrete, essaiVie]);
   const [indicateurVisible, setIndicateurVisible] = useState(false);
   const ind = useMemo(() => indicateur(setIndicateurVisible), []);
   useEffect(() => (prete || erreur ? ind.fin() : ind.debut()), [ind, prete, erreur]);
@@ -273,9 +301,11 @@ export function App() {
   );
   // R53 : les temps ne servent à l'évaluation que si un service est réglé ; leur arrivée seule ne recalcule rien.
   const tempsFiltre = temps.etat === 'pret' && reglages.services ? temps.services : undefined;
+  // R68 de vie-locale : de même, les valeurs de la vie locale ne servent que si une ligne est réglée.
+  const vieFiltre = vie.etat === 'pret' && reglages.vie ? vie.vie : undefined;
   const resultat = useMemo(
-    () => (donnees ? evaluer(donnees.communes, reglages, proches.prets, prix, donnees.emploi, tempsFiltre) : null),
-    [donnees, reglages, proches.prets, prix, tempsFiltre],
+    () => (donnees ? evaluer(donnees.communes, reglages, proches.prets, prix, donnees.emploi, tempsFiltre, vieFiltre) : null),
+    [donnees, reglages, proches.prets, prix, tempsFiltre, vieFiltre],
   );
   const ronds = useMemo<Rond[]>(
     () =>
@@ -326,6 +356,8 @@ export function App() {
       onPrix={changerPrix}
       metiers={donnees?.emploi.metiers ?? null}
       inactif={!prete}
+      fichierVie={vie.etat}
+      onReessayerVie={reessayerVie}
       onAjoutMetier={setAjoutMetier}
       monteMetier={ajoutMetier}
     >

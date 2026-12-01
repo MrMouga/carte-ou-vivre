@@ -1,0 +1,63 @@
+22:25:31 Fichiers servis : 34746 communes ; 34746 codes dans vie-locale.json, age_france 420
+22:25:31 Attendu à /?loyer=1200 : 34674 communes ; avec vie=commerces:75, recompte à la main : 4426 ; par evaluer : 4426
+22:25:31   ok    le recompte à la main et le code du filtre donnent le même nombre
+22:25:32 
+=== 1440x900 ===
+22:25:33 A. /?loyer=1200
+22:25:46   demandes de vie-locale.json : 1 (carte prête) ; réponses : 200, 872529 octets lus
+22:25:46   ok    une seule demande, la carte étant prête
+22:25:46   ok    réponse 200
+22:25:46   ok    liste : 34674 communes (attendu 34674)
+22:25:46   ok    aucune alerte dans la page
+22:25:46   ok    adresse /?loyer=1200
+22:25:46 B. /?loyer=1200&vie=commerces:75
+22:25:58   demandes de vie-locale.json : 1 (pas de carte) ; réponses : 200, 872529 octets lus
+22:25:58   ok    une seule demande, avant la carte (avec les autres données)
+22:25:58   ok    liste filtrée : 4426 communes (recompte à la main : 4426 ; 30248 écartées par les commerces)
+22:25:58   ok    adresse /?loyer=1200&vie=commerces:75
+22:25:58   « Vie locale » repliée dit : VIE LOCALE 1 choix (état intermédiaire connu : aucune pastille à l'écran avant la tâche 3)
+22:25:58 C. /?loyer=1200, vie-locale.json en erreur (500 renvoyé par le script)
+22:26:09   ok    la catégorie dit : « Vie locale indisponible. »
+22:26:09   ok    « Réessayer » dans la catégorie
+22:26:09   ok    une seule alerte et un seul « Réessayer » dans la page
+22:26:09   ok    cases de la mairie actives : Gauche, Divers, Centre, Droite, Extrême droite, Sans étiquette
+22:26:09   ok    « Services » : réglages actifs
+22:26:09   ok    le reste marche, liste : 34674 communes
+22:26:10   captures : T2-categorie-erreur-1440x900.jpg, T2-categorie-erreur-1440x900-detail.png
+22:26:10   ok    après « Réessayer », le focus est sur : « Vie locale »
+22:26:13   demandes après « Réessayer » : 1 ; réponses : 500 ; 200, 872529 octets lus
+22:26:13   ok    une demande de plus, réponse 200
+22:26:13   ok    l'alerte et « Réessayer » ont disparu
+22:26:13   capture : T2-categorie-retablie-1440x900.jpg
+22:26:13   ok    erreurs de page : aucune
+22:26:13 
+=== 390x844 ===
+22:26:14 A. /?loyer=1200
+22:26:25   demandes de vie-locale.json : 1 (carte prête) ; réponses : 200, 872529 octets lus
+22:26:25   ok    une seule demande, la carte étant prête
+22:26:25   ok    réponse 200
+22:26:25   ok    liste : 34674 communes (attendu 34674)
+22:26:25   ok    aucune alerte dans la page
+22:26:25   ok    adresse /?loyer=1200
+22:26:25 B. /?loyer=1200&vie=commerces:75
+22:26:37   demandes de vie-locale.json : 1 (pas de carte) ; réponses : 200, 872529 octets lus
+22:26:37   ok    une seule demande, avant la carte (avec les autres données)
+22:26:37   ok    liste filtrée : 4426 communes (recompte à la main : 4426 ; 30248 écartées par les commerces)
+22:26:37   ok    adresse /?loyer=1200&vie=commerces:75
+22:26:37   « Vie locale » repliée dit : VIE LOCALE 1 choix (état intermédiaire connu : aucune pastille à l'écran avant la tâche 3)
+22:26:37 C. /?loyer=1200, vie-locale.json en erreur (500 renvoyé par le script)
+22:26:47   ok    la catégorie dit : « Vie locale indisponible. »
+22:26:47   ok    « Réessayer » dans la catégorie
+22:26:47   ok    une seule alerte et un seul « Réessayer » dans la page
+22:26:47   ok    cases de la mairie actives : Gauche, Divers, Centre, Droite, Extrême droite, Sans étiquette
+22:26:47   ok    « Services » : réglages actifs
+22:26:47   ok    le reste marche, liste : 34674 communes
+22:26:48   captures : T2-categorie-erreur-390x844.jpg, T2-categorie-erreur-390x844-detail.png
+22:26:48   ok    après « Réessayer », le focus est sur : « Vie locale »
+22:26:51   demandes après « Réessayer » : 1 ; réponses : 500 ; 200, 872529 octets lus
+22:26:51   ok    une demande de plus, réponse 200
+22:26:51   ok    l'alerte et « Réessayer » ont disparu
+22:26:51   capture : T2-categorie-retablie-390x844.jpg
+22:26:51   ok    erreurs de page : aucune
+22:26:51 
+Toutes les vérifications passent.

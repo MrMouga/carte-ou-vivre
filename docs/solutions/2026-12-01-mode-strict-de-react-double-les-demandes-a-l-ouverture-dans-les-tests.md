@@ -1,0 +1,8 @@
+# Dans un test Playwright, ne pas compter les demandes faites à l'ouverture de la page : le mode strict de React lance deux fois le chargement sur le serveur de test
+Étiquettes : tests, outil · Tranche : vie-locale · Source : tâche 2 de vie-locale (taches/T2.md)
+
+**Problème** — Vérifier qu'avec `vie=` dans l'adresse, `vie-locale.json` (chargé avec les autres données) n'est demandé qu'une fois.
+**Symptômes** — `expect(demandes).toBe(1)` reçoit 2, aux deux largeurs, alors que le code ne demande le fichier qu'à un endroit. Sans `vie=` dans l'adresse (fichier demandé quand la carte est prête), le même compte vaut bien 1.
+**Ce qui n'a pas marché** — Compter le total des demandes depuis l'ouverture de la page.
+**Ce qui a marché** — `src/main.tsx` rend l'application dans `<StrictMode>` : sur le serveur de développement, donc dans tous les tests Playwright (qui lancent `npx vite`), React monte, démonte et remonte chaque composant, et l'effet de chargement de la page part deux fois (toutes les données de `charger` sont demandées deux fois, la première réponse est ignorée). Un effet qui attend un état (`prete`) ne part qu'une fois. Dans le test : noter le nombre de demandes une fois la page affichée, puis vérifier qu'il ne bouge plus (`expect(demandes).toBe(aLOuverture)`), ou compter les demandes de plus après une action (`enPanne + 1`). Le compte exact « une seule demande » se prouve sur la version construite (`npx vite preview`, sans mode strict) : `captures/T2-preuve.mjs` y lit 1 demande.
+**Prévention** — règle de jugement : un test ne compte jamais les demandes faites pendant le montage de la page ; il compte un écart après un instant connu (carte prête, clic). Les tests de `services.spec.ts` font déjà ainsi (`avant = autres.length`).

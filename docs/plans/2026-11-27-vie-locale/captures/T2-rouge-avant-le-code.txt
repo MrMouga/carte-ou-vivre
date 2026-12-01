@@ -1,0 +1,256 @@
+
+Running 10 tests using 2 workers
+
+  ✘   2 [bureau] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (8.1s)
+  ✘   1 [bureau] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (8.2s)
+  ✘   3 [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (5.4s)
+  ✘   4 [bureau] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (5.5s)
+  ✘   5 [bureau] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (7.6s)
+  ✘   6 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (7.7s)
+  ✘   8 [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (5.3s)
+  ✘   7 [mobile] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (7.4s)
+  ✘   9 [mobile] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (5.3s)
+  ✘  10 [mobile] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (7.2s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+       95 |   await page.goto('/?loyer=1200');
+       96 |   await prete(page);
+    >  97 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+       98 |   expect(v.etat.carteAuMoment).toBe('1');
+       99 |   await expect.poll(() => tempsRetenus != null).toBe(true); // demandé, toujours sans réponse
+      100 |
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:97:44
+
+    Error Context: test-results/vie-locale-R71-sans-vie-da-642ee-ée-ne-change-aucune-annonce-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      127 |   await page.goto('/?loyer=1200');
+      128 |   await prete(page);
+    > 129 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+      130 |   await v.echouer();
+      131 |
+      132 |   await voirCriteres(page);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:129:44
+
+    Error Context: test-results/vie-locale-R71-fichier-de--4e617-l-et-rend-le-focus-au-titre-bureau/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      181 |   });
+      182 |   await page.goto('/?loyer=1200&vie=commerces:75');
+    > 183 |   await expect.poll(() => route != null).toBe(true);
+          |                                          ^
+      184 |   await page.waitForTimeout(500);
+      185 |   await expect(page.getByTestId('carte')).toHaveCount(0);
+      186 |   await expect(page.locator('#titre-liste')).toHaveCount(0); // ni affichée, ni cachée dans un onglet
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:183:42
+
+    Error Context: test-results/vie-locale-R71-avec-vie-co-84cea-ectement-filtrée-3-communes-bureau/error-context.md
+
+  4) [bureau] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('message-carte')
+    Expected substring: "La carte n'a pas pu se charger."
+    Received string:    ""
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('message-carte') with timeout 5000ms
+      - waiting for getByTestId('message-carte')
+        2 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2"></div>
+          - unexpected value ""
+        3 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2">…</div>
+          - unexpected value "Chargement de la carte…"
+        5 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2"></div>
+          - unexpected value ""
+
+
+      206 |   });
+      207 |   await page.goto('/?loyer=1200&vie=zzz:10');
+    > 208 |   await expect(page.getByTestId('message-carte')).toContainText("La carte n'a pas pu se charger.");
+          |                                                   ^
+      209 |   await expect(page.getByRole('button', { name: 'Réessayer' })).toHaveCount(1);
+      210 |   await expect(page.getByText(INDISPONIBLE)).toHaveCount(0);
+      211 |   expect(demandes).toBe(1);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:208:51
+
+    Error Context: test-results/vie-locale-R71-avec-vie-da-671d1-«-Réessayer-»-ouvre-la-page-bureau/error-context.md
+
+  5) [bureau] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      227 |   await page.goto('/?loyer=1200');
+      228 |   await prete(page);
+    > 229 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+      230 |   // Le délai a commencé un peu avant cet instant t (la demande part dès la carte prête).
+      231 |   const t = await page.evaluate(() => Date.now());
+      232 |   await page.clock.pauseAt(t + 1_000); // on est entre 1 s et 1 s + (t − départ) du délai
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:229:44
+
+    Error Context: test-results/vie-locale-R71-fichier-de--6508e-ulée-la-mairie-reste-active-bureau/error-context.md
+
+  6) [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+       95 |   await page.goto('/?loyer=1200');
+       96 |   await prete(page);
+    >  97 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+       98 |   expect(v.etat.carteAuMoment).toBe('1');
+       99 |   await expect.poll(() => tempsRetenus != null).toBe(true); // demandé, toujours sans réponse
+      100 |
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:97:44
+
+    Error Context: test-results/vie-locale-R71-sans-vie-da-642ee-ée-ne-change-aucune-annonce-mobile/error-context.md
+
+  7) [mobile] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      127 |   await page.goto('/?loyer=1200');
+      128 |   await prete(page);
+    > 129 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+      130 |   await v.echouer();
+      131 |
+      132 |   await voirCriteres(page);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:129:44
+
+    Error Context: test-results/vie-locale-R71-fichier-de--4e617-l-et-rend-le-focus-au-titre-mobile/error-context.md
+
+  8) [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      181 |   });
+      182 |   await page.goto('/?loyer=1200&vie=commerces:75');
+    > 183 |   await expect.poll(() => route != null).toBe(true);
+          |                                          ^
+      184 |   await page.waitForTimeout(500);
+      185 |   await expect(page.getByTestId('carte')).toHaveCount(0);
+      186 |   await expect(page.locator('#titre-liste')).toHaveCount(0); // ni affichée, ni cachée dans un onglet
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:183:42
+
+    Error Context: test-results/vie-locale-R71-avec-vie-co-84cea-ectement-filtrée-3-communes-mobile/error-context.md
+
+  9) [mobile] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByTestId('message-carte')
+    Expected substring: "La carte n'a pas pu se charger."
+    Received string:    ""
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByTestId('message-carte') with timeout 5000ms
+      - waiting for getByTestId('message-carte')
+        2 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2"></div>
+          - unexpected value ""
+        3 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2">…</div>
+          - unexpected value "Chargement de la carte…"
+        5 × locator resolved to <div aria-live="polite" data-testid="message-carte" class="flex flex-1 flex-col items-center justify-center gap-2"></div>
+          - unexpected value ""
+
+
+      206 |   });
+      207 |   await page.goto('/?loyer=1200&vie=zzz:10');
+    > 208 |   await expect(page.getByTestId('message-carte')).toContainText("La carte n'a pas pu se charger.");
+          |                                                   ^
+      209 |   await expect(page.getByRole('button', { name: 'Réessayer' })).toHaveCount(1);
+      210 |   await expect(page.getByText(INDISPONIBLE)).toHaveCount(0);
+      211 |   expect(demandes).toBe(1);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:208:51
+
+    Error Context: test-results/vie-locale-R71-avec-vie-da-671d1-«-Réessayer-»-ouvre-la-page-mobile/error-context.md
+
+  10) [mobile] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      227 |   await page.goto('/?loyer=1200');
+      228 |   await prete(page);
+    > 229 |   await expect.poll(() => v.etat.demandes).toBe(1);
+          |                                            ^
+      230 |   // Le délai a commencé un peu avant cet instant t (la demande part dès la carte prête).
+      231 |   const t = await page.evaluate(() => Date.now());
+      232 |   await page.clock.pauseAt(t + 1_000); // on est entre 1 s et 1 s + (t − départ) du délai
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:229:44
+
+    Error Context: test-results/vie-locale-R71-fichier-de--6508e-ulée-la-mairie-reste-active-mobile/error-context.md
+
+  10 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+    [bureau] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre 
+    [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+    [bureau] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page 
+    [bureau] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active 
+    [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+    [mobile] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre 
+    [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:199:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page 
+    [mobile] › tests/e2e/vie-locale.spec.ts:223:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active 

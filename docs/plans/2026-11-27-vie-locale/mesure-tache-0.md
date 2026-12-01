@@ -431,3 +431,20 @@ Le premier constructeur a été coupé le 2026-11-28 avant son rapport : la mesu
 - mêmes 4 tests sur les vrais fichiers, verts (20:16:32) : les six lignes du tableau sont retrouvées à l'identique ; sortie réécrite dans [captures/T1-tests-domaine.txt](captures/T1-tests-domaine.txt) (« Test Files  3 passed (3) », « Tests  101 passed (101) ») ;
 - contre-épreuve (20:15:53) : sept lignes du code faussées exprès (la comparaison : âge « inférieur ou égal » et note « strictement supérieure » ; population 0 ignorée, libellés décalés d'un cran, « aucun recensé » retiré, dernière entrée de l'adresse gardée au lieu de la première, résumé qui ne compte pas les lignes, raisons placées avant la mairie) font tomber 19 des 101 tests, dont 3 des 4 tests sur les vrais fichiers (les comptes d'âge, Saint-Véran à 30, les villages sans habitant) ; sortie : [captures/T1-contre-epreuve-rouge.txt](captures/T1-contre-epreuve-rouge.txt). Les sept lignes ont été remises (`git diff --stat` des sources identique à celui d'avant), puis les tests relancés verts.
 - `public/data/` et `scripts/data/` : aucun fichier changé (`git status`).
+
+# Tâche 2 — le fichier lu par la vraie page (2026-12-01, 22:24 à 22:27)
+
+## En bref
+La page charge maintenant `public/data/vie-locale.json`. Mesuré sur la version construite (`npm run build`, servie par `npx vite preview --port 4180`), vraies données, dans un Chromium piloté par [captures/T2-preuve.mjs](captures/T2-preuve.mjs), en bureau (1 440 × 900) puis à 390 × 844 au toucher ; sortie : [captures/T2-preuve.txt](captures/T2-preuve.txt) (37 vérifications, toutes « ok », les mêmes aux deux largeurs).
+
+| Mesure dans la page | Attendu | Trouvé |
+|---|---|---|
+| `/?loyer=1200` : demandes de `vie-locale.json` | une seule, la carte étant prête | 1, « carte prête » ; réponse 200, 872 529 octets lus (la taille du fichier servi) |
+| `/?loyer=1200` : communes de la liste | 34 674 (le compte du vérificateur de la tâche 1, recalculé ici par `evaluer` sur les fichiers) | 34 674 |
+| `/?loyer=1200&vie=commerces:75` : demandes de `vie-locale.json` | une seule, avant que la carte existe (avec les autres données) | 1, « pas de carte » |
+| `/?loyer=1200&vie=commerces:75` : communes de la liste | 4 426 (recompte à la main dans le script, sans le code du filtre : parmi les 34 674, celles qui ont au moins un habitant et une note de commerces absente ou d'au moins 75 ; `evaluer` donne aussi 4 426) | 4 426 (30 248 écartées par les commerces) |
+| Fichier mis en erreur par le script (réponse 500), `/?loyer=1200` | « Vie locale indisponible. » et « Réessayer » dans la catégorie, une seule alerte dans la page, 6 cases de la mairie actives, « Services » actif, liste de 34 674 | conforme |
+| Fichier rétabli, « Réessayer » | focus sur le titre « Vie locale », une demande de plus, réponse 200, plus d'alerte | conforme |
+
+## Ce que cette mesure ne couvre pas
+Le délai de 15 s sans réponse (prouvé par le test à l'horloge simulée, pas sur la version construite) ; l'hébergeur (poids compressé et vitesse en ligne : tâche 6) ; les six lignes et le bloc de la fiche, qui n'existent pas encore. « 4 426 » dépend des valeurs servies : un retrait décidé à la démo le change.

@@ -14,13 +14,22 @@ type Props = {
  * Erreur du fichier des temps (R57, H168), dans la fiche et dans la catégorie « Services » : « Temps des services
  * indisponibles. » (alerte, présente seulement en erreur) et « Réessayer », qui relance le seul fichier des temps. Le
  * bouton disparaît une fois touché (retour au chargement) : le focus va d'abord au titre du bloc (`focusApres`), sans
- * faire défiler la feuille (leçon 2026-10-14-feuille-a-onglets-panneau-court-et-page-qui-glisse).
+ * faire défiler la feuille (leçon 2026-10-14-feuille-a-onglets-panneau-court-et-page-qui-glisse). Sert aussi au fichier
+ * de la vie locale (R71 de vie-locale), avec son propre `texte` : « Vie locale indisponible. ».
  */
-export function TempsIndisponibles({ onReessayer, focusApres }: { onReessayer: () => void; focusApres: RefObject<HTMLElement | null> }) {
+export function TempsIndisponibles({
+  texte = 'Temps des services indisponibles.',
+  onReessayer,
+  focusApres,
+}: {
+  texte?: string;
+  onReessayer: () => void;
+  focusApres: RefObject<HTMLElement | null>;
+}) {
   return (
     <div className="flex flex-col items-start gap-1">
       <p role="alert" className="text-texte">
-        Temps des services indisponibles.
+        {texte}
       </p>
       <Button
         variant="lien"

@@ -11,6 +11,7 @@ import { color, map as carte } from '../../../src/theme/tokens';
 import { paddingCarte } from '../../../src/map/view';
 import { readPixels } from './pixels';
 import { ecrireServices, SERVICES, type TempsServices } from '../../../src/domain/services';
+import { ecrireVieLocale, type ValeursVieFixture } from '../../../src/domain/vieLocale';
 
 // Fixture « 5 communes » servie à la place de public/data, et fond IGN remplacé par un style local uni (aucun appel réseau).
 export type Id = 'A' | 'B' | 'C' | 'D' | 'E';
@@ -128,6 +129,12 @@ export const servicesJson = ({ items }: Jeu) =>
       ile_sans_pont: 'ile_sans_pont' in it && it.ile_sans_pont === true,
     })),
   );
+// Vie locale (spec vie-locale, plan « Fixtures », accord du plan pour ce fichier : ajout seulement) : servie à tous les
+// jeux, écrite par la fonction d'écriture de la page ; les six valeurs sont prises dans les seules communes du jeu qui
+// portent `vie_locale` (jeux de tests/e2e/vie-locale.spec.ts) ; les autres n'ont aucun chiffre. Âges en années dans la
+// fixture, écrits en dixièmes ; âge moyen des Français : 42,0 (`age_france` 420).
+export const vieLocaleJson = ({ items }: Jeu) =>
+  ecrireVieLocale(items.map((it) => ('vie_locale' in it ? { code: it.code_insee, valeurs: it.vie_locale as ValeursVieFixture } : { code: it.code_insee })));
 // Codes postaux (spec recherche-et-mer, plan « Accordé en validant ce plan », tâche 2) : `codes_postaux` de la fixture de
 // recherche-et-mer, par code INSEE, pour tous les jeux, « métropole » compris (A à E ont les mêmes codes dans tous les
 // jeux) ; une commune du jeu absente de cette fixture n'a aucun code. Écrits comme `public/data/codes-postaux.json` :
@@ -158,6 +165,7 @@ export async function servirFixture(page: Page, { fondEnPanne = false, jeu = FIX
   await page.route('**/data/nuances.json', (r) => r.fulfill({ json: nuancesJson() }));
   await page.route('**/data/emploi.json', (r) => r.fulfill({ json: emploiJson(jeu) }));
   await page.route('**/data/services.json', (r) => r.fulfill({ json: servicesJson(jeu) }));
+  await page.route('**/data/vie-locale.json', (r) => r.fulfill({ json: vieLocaleJson(jeu) }));
   await page.route('**/data/codes-postaux.json', (r) => r.fulfill({ json: codesPostauxJson(jeu) }));
   await page.route('**/tuiles/**', (r) => {
     const tuile = new URL(new URL(r.request().url()).pathname.replace(/^\/tuiles\//, ''), jeu.tuiles);
