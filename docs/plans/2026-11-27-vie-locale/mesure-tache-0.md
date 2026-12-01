@@ -406,3 +406,28 @@ Voir la section du même nom dans [credibilite-vie-locale.md](credibilite-vie-lo
 ## Suite après la tâche 0d (23:51)
 - `npm run test:unit` (23:51:23) : « Test Files  29 passed (29) » ; « Tests  484 passed (484) » (aucun test ajouté ni retiré : la tâche n'a aucun critère).
 - `npm run typecheck` : `tsc --noEmit -p .`, aucune erreur.
+
+# Tâche 1 — le filtre de la page sur les vrais fichiers (2026-11-28, 00:17)
+
+## En bref
+Le filtre écrit en tâche 1 (`raisonVie` de `src/domain/vieLocale.ts`, appelé par `evaluer`) a été lancé sur les deux fichiers servis, `public/data/communes.json` et `public/data/vie-locale.json`, prix sur « Sans limite ». Il retrouve les comptes et les valeurs d'AC-20, écrits dans le test avant de le lancer (aucune valeur relevée sur la sortie du code). Rien n'a changé dans `public/data/` ni `scripts/data/`.
+
+| Mesure, par `evaluer` | Attendu (AC-20, details.md) | Trouvé |
+|---|---|---|
+| Communes qui ont un âge et passent « 38 ans », « 42 ans », « 50 ans » (strictement sous le plafond, en dixièmes) | 1 946, 10 613, 29 922 | 1 946, 10 613, 29 922 |
+| « Diversifiée » pour les commerces : Auch et Mende gardées ; Saint-Véran (30) écartée | raison « Commerces 30 : sous ton niveau « Diversifiée » (75) » | la même ; « Limitée » la garde (30, égal au niveau) |
+| « 10 » restaurants : Chamonix-Mont-Blanc (104) gardée, Saint-Véran (9) écartée | « Restaurants 9 : sous ton minimum de 10 » | la même |
+| « 42 ans » : Bordeaux (37,8) et Le Havre (40,8) gardées ; Auch (45,3), Mende (42,2), Les Sables-d'Olonne (53,3) écartées | « Âge moyen 45,3 ans : au-dessus de ton plafond de 42 ans », etc. | les mêmes |
+| Les 6 villages détruits de la Meuse (population 0) avec deux lignes cochées | jamais de passage, « commune sans habitant » ; fiche : six « pas de chiffre » | conforme |
+| Lignes de la fiche d'Auch | « Commerces : offre diversifiée (100) », « Restaurants : 42 », « Services de proximité : offre diversifiée (100) », « Âge moyen : 45,3 ans (France : 42,0) » | les mêmes |
+
+Test : `src/domain/vieLocale.test.ts`, « R68 (vraies données) — le filtre sur les fichiers servis » (4 tests) ; sortie nommée : [captures/T1-tests-domaine.txt](captures/T1-tests-domaine.txt).
+
+## Ce que cette mesure ne couvre pas
+La page elle-même : elle ne charge pas encore le fichier (tâche 2) et n'affiche ni les lignes ni le bloc de la fiche (tâches 3 à 5). Ces valeurs dépendent des valeurs servies : un retrait décidé à la démo sur Saint-Véran, Auch ou Mende changerait ces attendus en même temps que ceux d'AC-20.
+
+## Reprise du 2026-12-01 (20:16) — la mesure relancée
+Le premier constructeur a été coupé le 2026-11-28 avant son rapport : la mesure ci-dessus datait d'avant la reprise. Relancée telle quelle par le constructeur qui a repris la tâche, sans changer ni le code du filtre ni les valeurs attendues :
+- mêmes 4 tests sur les vrais fichiers, verts (20:16:32) : les six lignes du tableau sont retrouvées à l'identique ; sortie réécrite dans [captures/T1-tests-domaine.txt](captures/T1-tests-domaine.txt) (« Test Files  3 passed (3) », « Tests  101 passed (101) ») ;
+- contre-épreuve (20:15:53) : sept lignes du code faussées exprès (la comparaison : âge « inférieur ou égal » et note « strictement supérieure » ; population 0 ignorée, libellés décalés d'un cran, « aucun recensé » retiré, dernière entrée de l'adresse gardée au lieu de la première, résumé qui ne compte pas les lignes, raisons placées avant la mairie) font tomber 19 des 101 tests, dont 3 des 4 tests sur les vrais fichiers (les comptes d'âge, Saint-Véran à 30, les villages sans habitant) ; sortie : [captures/T1-contre-epreuve-rouge.txt](captures/T1-contre-epreuve-rouge.txt). Les sept lignes ont été remises (`git diff --stat` des sources identique à celui d'avant), puis les tests relancés verts.
+- `public/data/` et `scripts/data/` : aucun fichier changé (`git status`).

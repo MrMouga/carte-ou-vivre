@@ -7,9 +7,11 @@
 // Spec mairies, R41 : `mairie` liste les bords cochés, comme `env`, placée après `env`.
 // Spec emploi, R48 : `metier` liste les métiers choisis dans l'ordre du choix, chacun avec son niveau, placée après `mairie`.
 // Spec services, R55 : `services` liste les services filtrés, `<nom>:<minutes>`, placée après `metier`.
+// Spec vie-locale, R70 : `vie` liste les lignes de vie locale cochées, `<nom>:<niveau>`, placée entre `mairie` et `metier`.
 import { avecMetiers, CHOIX_MER, CHOIX_MONTAGNE, type Bord, type MetierChoisi, type Niveau, type Reglages, type Taille, type TypeEnv } from './score';
 import { bornesPrix, plafondDepart, PRIX_DEPART, SURFACE_DEPART, surfaceValide, UNITE_DEPART, type Mode, type ReglagePrix } from './prix';
 import { cransService, estGare, estScolarite, estSimple, filtresServices, NIVEAUX_SCOLARITE, SERVICES, SERVICES_DEPART, servicesVides, type ReglageServices, type ServiceCle } from './services';
+import { filtresVie, LIGNES_VIE, type ReglageVie } from './vieLocale';
 
 /** H2 : plage et pas du plafond du prix ; `aucun` = « Sans limite ». Il dépend de son réglage (H57, `bornesPrix`). */
 export const BORNES = {
@@ -121,6 +123,23 @@ function lireServices(v: string | null): ReglageServices | null {
 }
 
 /**
+ * R70 de vie-locale (H223) : `commerces:75,restaurants:3,age:42` → le niveau coché de chaque ligne. Une entrée au nom
+ * inconnu ou au niveau inconnu (il s'écrit exactement comme un niveau de la ligne : « 75 », pas « 075 » ni « 75.0 ») est
+ * retirée ; pour un même nom, seule la première entrée valide est gardée. `null` s'il ne reste rien.
+ */
+function lireVie(v: string | null): ReglageVie | null {
+  const vie: ReglageVie = {};
+  for (const morceau of (v ?? '').split(',')) {
+    const [nom, niveau, ...reste] = morceau.split(':');
+    const ligne = LIGNES_VIE.find((l) => l.adresse === nom);
+    const n = ligne?.niveaux.find((x) => String(x) === niveau);
+    if (!ligne || n == null || reste.length) continue;
+    vie[ligne.cle] ??= n;
+  }
+  return Object.keys(vie).length ? vie : null;
+}
+
+/**
  * `loyer` : plafond du prix, lu dans le mode et l'unité de l'adresse (`lirePrix`). `codes` : codes des métiers connus
  * (R48), absents avant le chargement.
  */
@@ -136,6 +155,8 @@ export function lireAdresse(search: string, codes?: ReadonlySet<string>): Reglag
   const metiers = lireMetiers(q.get('metier'), codes);
   // R55 de services : de même, `services` n'est renseigné que s'il reste une entrée.
   const services = lireServices(q.get('services'));
+  // R70 de vie-locale : de même, `vie` n'est renseigné que s'il reste une entrée.
+  const vie = lireVie(q.get('vie'));
   return {
     loyer: plafond(q.get(CLE_PRIX[prix.mode]), bornesPrix(prix), plafondDepart(prix)),
     mer: lireMer(q.get('mer-min')),
@@ -145,12 +166,14 @@ export function lireAdresse(search: string, codes?: ReadonlySet<string>): Reglag
     ...(mairies.length ? { mairies } : {}),
     ...(metiers.length ? { metiers } : {}),
     ...(services ? { services } : {}),
+    ...(vie ? { vie } : {}),
   };
 }
 
 /**
- * Ordre de R31, R41, R48, R55 et H193 : plafond du prix, `mer-min`, `montagne`, `taille`, `env`, `mairie`, `metier`, `services`,
- * `bien`, `unite`, `surface` ; absents si Peu importe. `services` : les filtres effectifs, écrits s'il en reste un.
+ * Ordre de R31, R41, R48, R55, H193 et R70 de vie-locale : plafond du prix, `mer-min`, `montagne`, `taille`, `env`, `mairie`,
+ * `vie`, `metier`, `services`, `bien`, `unite`, `surface` ; absents si Peu importe. `services` et `vie` : les filtres
+ * effectifs, écrits s'il en reste un.
  */
 export function ecrireAdresse(r: Reglages, prix: ReglagePrix = PRIX_DEPART): string {
   const parts = [`${CLE_PRIX[prix.mode]}=${r.loyer ?? 'aucun'}`];
@@ -162,6 +185,8 @@ export function ecrireAdresse(r: Reglages, prix: ReglagePrix = PRIX_DEPART): str
   if (types.length) parts.push(`env=${types.join(',')}`);
   const mairies = ORDRE_BORDS.filter((b) => r.mairies?.includes(b));
   if (mairies.length) parts.push(`mairie=${mairies.join(',')}`);
+  const vie = filtresVie(r.vie);
+  if (vie.length) parts.push(`vie=${vie.map((f) => `${LIGNES_VIE.find((l) => l.cle === f.cle)!.adresse}:${f.niveau}`).join(',')}`);
   if (r.metiers?.length) parts.push(`metier=${r.metiers.map((m) => (m.niveau ? `${m.code}:${m.niveau}` : m.code)).join(',')}`);
   const services = filtresServices(r.services);
   if (services.length) parts.push(`services=${services.map((f) => `${NOM_DE_CLE.get(f.cle)}:${f.minutes}`).join(',')}`);

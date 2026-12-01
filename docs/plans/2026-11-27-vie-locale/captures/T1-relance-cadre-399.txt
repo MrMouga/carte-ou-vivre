@@ -1,0 +1,8 @@
+
+Running 3 tests using 2 workers
+
+  ✓  1 [bureau] › tests/e2e/cadre-de-vie.spec.ts:399:1 › D12, H75 : au départ, aucune distance cochée et « Cadre de vie » repliée dit « Peu importe » ; mer « 1 h » cochée puis décochée : « Peu importe » (4.3s)
+  ✓  2 [bureau] › tests/e2e/cadre-de-vie.spec.ts:399:1 › D12, H75 : au départ, aucune distance cochée et « Cadre de vie » repliée dit « Peu importe » ; mer « 1 h » cochée puis décochée : « Peu importe » (4.3s)
+  ✓  3 [bureau] › tests/e2e/cadre-de-vie.spec.ts:399:1 › D12, H75 : au départ, aucune distance cochée et « Cadre de vie » repliée dit « Peu importe » ; mer « 1 h » cochée puis décochée : « Peu importe » (2.8s)
+
+  3 passed (10.0s)

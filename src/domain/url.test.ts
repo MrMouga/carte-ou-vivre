@@ -211,3 +211,70 @@ describe('R31 — le type d’environnement dans l’adresse (spec cadre-de-vie)
     );
   });
 });
+
+// Spec vie-locale, R70 (H223) : `vie` liste les lignes cochées, `<nom>:<niveau>`, dans l'ordre fixe commerces, restaurants,
+// services, culture, soins, age ; une entrée au nom ou au niveau inconnu est retirée ; pour un même nom, seule la première
+// entrée valide est gardée ; `vie` n'est écrite que s'il reste une entrée ; elle vient entre `mairie` et `metier`.
+// Les trois adresses sont celles d'AC-16 (le critère lui-même porte sur la page : tâche 4).
+describe('R70 — la vie locale dans l’adresse (spec vie-locale)', () => {
+  /** Ouvre une adresse et rend celle que la page réécrit (R70 : « réécrite à l'ouverture avec les réglages effectifs »). */
+  const reecrite = (adresse: string) => {
+    const search = adresse.slice(1);
+    return ecrireAdresse(lireAdresse(search), lirePrix(search));
+  };
+
+  it('R70 — première adresse d’AC-16 : /?loyer=1200&vie=age:42,age:50,commerces:50,bars:3 → /?loyer=1200&vie=age:42 (double, niveau inconnu et nom inconnu retirés)', () => {
+    const a = '/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3';
+    expect(reecrite(a)).toBe('/?loyer=1200&vie=age:42');
+    expect(lireAdresse(a.slice(1))).toEqual({ loyer: 1200, mer: null, tailles: [], vie: { age: 42 } });
+  });
+
+  it('R70 — deuxième adresse d’AC-16 : /?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche → /?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80 (`vie` entre `mairie` et `metier`)', () => {
+    expect(reecrite('/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche')).toBe('/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80');
+  });
+
+  it('R70 — troisième adresse d’AC-16 : /?loyer=1200&vie=soins:10 → /?loyer=1200, sans le champ `vie`', () => {
+    expect(reecrite('/?loyer=1200&vie=soins:10')).toBe('/?loyer=1200');
+    expect('vie' in lireAdresse('?loyer=1200&vie=soins:10')).toBe(false);
+    expect(lireAdresse('?loyer=1200&vie=soins:10')).toEqual({ loyer: 1200, mer: null, tailles: [] });
+  });
+
+  it('R70 : ordre fixe commerces, restaurants, services, culture, soins, age, quel que soit l’ordre de l’adresse', () => {
+    expect(reecrite('/?loyer=1200&vie=age:50,soins:75,culture:60,services:30,restaurants:10,commerces:75')).toBe(
+      '/?loyer=1200&vie=commerces:75,restaurants:10,services:30,culture:60,soins:75,age:50',
+    );
+    expect(ecrireAdresse({ loyer: 1200, mer: null, tailles: [], vie: { age: 38, commerces: 30 } })).toBe('/?loyer=1200&vie=commerces:30,age:38');
+  });
+
+  it('R70 : niveaux valides — 30, 60, 75 pour commerces, services, culture, soins ; 1, 3, 10 pour restaurants ; 38, 42, 50 pour age ; tout autre est retiré', () => {
+    for (const nom of ['commerces', 'services', 'culture', 'soins']) {
+      for (const n of [30, 60, 75]) expect(reecrite(`/?loyer=1200&vie=${nom}:${n}`)).toBe(`/?loyer=1200&vie=${nom}:${n}`);
+      for (const n of ['0', '1', '3', '10', '38', '42', '50', '100', '75.0', '075', '-30', 'abc', '']) expect(reecrite(`/?loyer=1200&vie=${nom}:${n}`)).toBe('/?loyer=1200');
+    }
+    for (const n of [1, 3, 10]) expect(reecrite(`/?loyer=1200&vie=restaurants:${n}`)).toBe(`/?loyer=1200&vie=restaurants:${n}`);
+    for (const n of ['0', '2', '30', '60', '75', '42']) expect(reecrite(`/?loyer=1200&vie=restaurants:${n}`)).toBe('/?loyer=1200');
+    for (const n of [38, 42, 50]) expect(reecrite(`/?loyer=1200&vie=age:${n}`)).toBe(`/?loyer=1200&vie=age:${n}`);
+    for (const n of ['30', '40', '42.0', '420', '42ans']) expect(reecrite(`/?loyer=1200&vie=age:${n}`)).toBe('/?loyer=1200');
+    // La virgule sépare les entrées : « age:42,0 » se lit « age:42 » puis « 0 », entrée sans nom connu, retirée.
+    expect(reecrite('/?loyer=1200&vie=age:42,0')).toBe('/?loyer=1200&vie=age:42');
+  });
+
+  it('R70 : pour un même nom, la première entrée **valide** est gardée (une entrée invalide devant elle ne la retire pas) ; entrée sans niveau ou à trois morceaux retirée', () => {
+    expect(reecrite('/?loyer=1200&vie=commerces:50,commerces:75,commerces:30')).toBe('/?loyer=1200&vie=commerces:75');
+    expect(reecrite('/?loyer=1200&vie=commerces,restaurants:3:1,culture:60,')).toBe('/?loyer=1200&vie=culture:60');
+    expect(reecrite('/?loyer=1200&vie=')).toBe('/?loyer=1200');
+  });
+
+  it('R70 : ordre des paramètres — plafond du prix, mer-min, montagne, taille, env, mairie, vie, metier, services, bien, unite, surface', () => {
+    const q = '/?surface=100&unite=total&bien=maison&services=medecin:10&metier=V1X80:10&vie=culture:60&mairie=droite&env=ville-dense&taille=petite-ville&montagne=30&mer-min=60&achat=300000';
+    expect(reecrite(q)).toBe(
+      '/?achat=300000&mer-min=60&montagne=30&taille=petite-ville&env=ville-dense&mairie=droite&vie=culture:60&metier=V1X80:10&services=medecin:10&bien=maison&unite=total&surface=100',
+    );
+  });
+
+  it('R70 : une adresse sans `vie` ne renvoie pas le champ (les réglages de départ restent ceux d’avant) ; un réglage vide n’écrit rien', () => {
+    expect('vie' in lireAdresse('?loyer=1200')).toBe(false);
+    expect('vie' in lireAdresse('?loyer=1200&vie=bars:3,commerces:50')).toBe(false);
+    expect(ecrireAdresse({ loyer: 1200, mer: null, tailles: [], vie: {} })).toBe('/?loyer=1200');
+  });
+});

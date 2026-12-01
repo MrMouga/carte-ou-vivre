@@ -186,6 +186,24 @@ describe('H110 — résumé de « Vie locale » repliée', () => {
   });
 });
 
+// Spec vie-locale, H213 (étend H110) : le résumé compte aussi les lignes de vie locale qui filtrent.
+describe('H213 — résumé de « Vie locale » repliée, avec les six lignes de la vie locale', () => {
+  const depart = { loyer: 1200, mer: null, tailles: [] };
+  it('H213 : « Diversifiée » + Gauche + Sans étiquette = « 3 choix » ; une ligne seule = « 1 choix » ; calcul d’AC-9 : Gauche et trois lignes = « 4 choix »', () => {
+    expect(resumeVieLocale({ ...depart, mairies: ['gauche', 'sans-etiquette'], vie: { commerces: 75 } })).toBe('3\u00a0choix');
+    expect(resumeVieLocale({ ...depart, vie: { commerces: 75 } })).toBe('1\u00a0choix');
+    expect(resumeVieLocale({ ...depart, mairies: ['gauche'], vie: { commerces: 60, restaurants: 10, age: 50 } })).toBe('4\u00a0choix');
+    expect(resumeVieLocale({ ...depart, vie: { commerces: 30, restaurants: 1, services: 30, culture: 30, soins: 30, age: 38 } })).toBe('6\u00a0choix');
+  });
+
+  it('H213 : « Peu importe » si rien ne filtre (champ `vie` absent ou vide, niveau hors de R70) ; la dernière ligne décochée avec un bloc de mairie coché : « 1 choix »', () => {
+    expect(resumeVieLocale({ ...depart, vie: {} })).toBe('Peu importe');
+    expect(resumeVieLocale({ ...depart, mairies: [], vie: {} })).toBe('Peu importe');
+    expect(resumeVieLocale({ ...depart, vie: { commerces: 50 } })).toBe('Peu importe');
+    expect(resumeVieLocale({ ...depart, mairies: ['droite'], vie: {} })).toBe('1\u00a0choix');
+  });
+});
+
 // Tâche 3 : la ligne « Mairie » de la fiche (R40, H114, D8). Les tests comparent le texte avec des espaces ordinaires
 // (`sp`) ; l'espace insécable de « 3 500 » est vérifiée à part (H3 de loyer-mer).
 const sp = (t: string) => t.replace(/\u00a0/g, ' ');

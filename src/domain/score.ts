@@ -10,11 +10,13 @@
 // Spec emploi : un métier à niveau coché filtre sans noter, comme le type (R46) ; raisons dans l'ordre de H139.
 // Spec recherche-et-mer : la mer filtre et note en minutes de voiture (R60 à R62, D6) ; une commune sans temps est comptée
 // d'après ses km (D7).
+// Spec vie-locale : une ligne de vie locale cochée filtre sans noter, comme le type (R68) ; raisons dans l'ordre de H222.
 // Tout se compare sur les valeurs affichées : prix selon le réglage (R22), mer à la minute (« moins d'1 min » : comparée
 // comme 1 min), montagne au km (sous 1 km : comparée comme 1 km ; une commune de montagne, 0, garde 0).
 import { PRIX_DEPART, valeurAffichee, type Achat, type ReglagePrix } from './prix';
 import type { Emploi } from './emploi';
 import { filtresServices, raisonService, type RaisonService, type ReglageServices, type Services } from './services';
+import { filtresVie, raisonVie, type RaisonVie, type ReglageVie, type VieLocale } from './vieLocale';
 
 export const SURFACE_M2 = 52;
 
@@ -116,6 +118,8 @@ export type Taille = 'petite-commune' | 'petite-ville' | 'ville-moyenne' | 'gran
  * `metiers` : métiers choisis dans l'ordre du choix, deux au plus (R48 d'emploi) ; absent = aucun (facultatif, comme `mairies`).
  * `services` : état de la catégorie « Services » (R53, R55) ; absent quand rien n'est coché et que le type de gare est
  * « Toutes » (facultatif, comme `metiers`).
+ * `vie` : niveau coché de chaque ligne de vie locale (R68, R70 de vie-locale) ; absent quand rien n'est coché (facultatif,
+ * comme `services`).
  */
 export type Reglages = {
   loyer: number | null;
@@ -126,6 +130,7 @@ export type Reglages = {
   mairies?: Bord[];
   metiers?: MetierChoisi[];
   services?: ReglageServices;
+  vie?: ReglageVie;
 };
 
 /** Réglages avec `metiers` ; aucun métier : le champ facultatif est retiré (plan d'emploi, « Le réglage »). */
@@ -172,6 +177,8 @@ export type Raison =
   | { critere: 'type'; type: TypeEnv }
   /** R38 de mairies : bord de la mairie hors des pastilles cochées ; null = sans résultat. */
   | { critere: 'bord'; bord: Bord | null }
+  /** R68 de vie-locale : une ligne de vie locale cochée qui écarte la commune (valeur du mauvais côté du niveau, ou population 0). */
+  | RaisonVie
   /**
    * R46 d'emploi : aucun bassin du niveau coché à 30 km ou moins. L'évaluation ne porte que le métier et le niveau ;
    * `plusProche` (ville principale la plus proche du niveau, km affichés) est ajouté par `avecPlusProche` d'emploi.ts, à
@@ -270,10 +277,13 @@ const CRITERE_PRIX = { louer: { total: 'loyer', m2: 'loyer-m2' }, acheter: { tot
  * `emploi` : données de l'emploi (emploi.ts), avec les villes principales à 30 km ou moins de chaque commune, dans l'ordre
  * de `communes` ; sans elles, les métiers ne filtrent pas.
  * `services` : temps des services (services.ts) ; sans eux, les services ne filtrent pas.
+ * `vie` : valeurs de la vie locale (vieLocale.ts) ; sans elles, aucune ligne de vie locale ne filtre.
  */
-export function evaluer(communes: Commune[], r: Reglages, proches: ProchePret[] = [], prix: ReglagePrix = PRIX_DEPART, emploi?: Emploi, services?: Services): Resultat {
+export function evaluer(communes: Commune[], r: Reglages, proches: ProchePret[] = [], prix: ReglagePrix = PRIX_DEPART, emploi?: Emploi, services?: Services, vie?: VieLocale): Resultat {
   // R53 de services : chaque service filtré, sans note ; rien tant que les temps ne sont pas chargés.
   const filtresSrv = services ? filtresServices(r.services) : [];
+  // R68 de vie-locale : chaque ligne cochée, sans note ; rien tant que le fichier n'est pas chargé.
+  const filtresDeVie = vie ? filtresVie(r.vie) : [];
   // Critères qui notent : prix, mer, montagne, proches prêts (état « sans plafond » si aucun, details.md de cadre-de-vie).
   const actif = r.loyer != null || r.mer != null || r.montagne != null || proches.length > 0;
   // R46 : pour chaque métier à niveau coché, les bassins de ce niveau (par index de bassin) ; un métier sans niveau, ou
@@ -324,6 +334,11 @@ export function evaluer(communes: Commune[], r: Reglages, proches: ProchePret[] 
     if (r.mairies?.length) {
       const b = c.bord ?? null;
       if (b == null || !r.mairies.includes(b)) raisons.push({ critere: 'bord', bord: b });
+    }
+    // H222 de vie-locale : les lignes de vie locale après la mairie et avant les métiers, dans l'ordre fixe de R70.
+    for (const f of filtresDeVie) {
+      const x = raisonVie(vie!, c, f);
+      if (x) raisons.push(x);
     }
     // R46 : passe si la ville principale d'au moins un bassin du niveau est à 30 km ou moins ; une raison par métier.
     for (const { raison, garde } of filtresMetier) {

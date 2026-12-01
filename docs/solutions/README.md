@@ -3,6 +3,8 @@ Généré par studio (`scripts/solutions-index.sh`) — ne pas éditer à la mai
 
 | Date | Leçon | Étiquettes | Revu | Note |
 |---|---|---|---|---|
+| 2026-12-01 | Pendant que Playwright tourne, n'écrire aucun fichier dans le dépôt, même un `.md` de `docs/` : Tailwind recharge toutes les pages ouvertes | tests, outil, process | — | [2026-12-01-ne-rien-ecrire-dans-le-depot-pendant-playwright.md](2026-12-01-ne-rien-ecrire-dans-le-depot-pendant-playwright.md) |
+| 2026-12-01 | Pour remettre de vrais accents à la place de codes Unicode échappés dans un fichier, passer par un texte sans accent : Edit réécrit sinon les mêmes codes | outil, tests, build | — | [2026-12-01-edit-garde-les-echappements-unicode.md](2026-12-01-edit-garde-les-echappements-unicode.md) |
 | 2026-11-27 | Noter les titres de colonne d'un classeur tels que la machine les lit (espaces finales comprises), tous, pas seulement celui qu'on a remarqué | data, spec, process | — | [2026-11-27-titres-de-colonne-notes-avec-leurs-espaces.md](2026-11-27-titres-de-colonne-notes-avec-leurs-espaces.md) |
 | 2026-11-27 | Raccourcir `spec.md` : chaque fait déplacé doit atterrir dans la règle qui le cite, et un relecteur refait les additions | spec, process | — | [2026-11-27-raccourcir-spec-md-sans-perdre-les-poids.md](2026-11-27-raccourcir-spec-md-sans-perdre-les-poids.md) |
 | 2026-11-27 | Ne pas écrire qu'une note en temps de trajet « ne peut qu'augmenter » la note par présence : vérifier le plancher sur une grande ville | data, spec, tests | — | [2026-11-27-note-en-temps-peut-etre-sous-la-presence-seule.md](2026-11-27-note-en-temps-peut-etre-sous-la-presence-seule.md) |

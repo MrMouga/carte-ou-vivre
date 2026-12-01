@@ -74,3 +74,134 @@ export function ecrireVieLocale(lignes: { code: string; valeurs?: ValeursVieFixt
   const colonnes = Object.fromEntries(CLES_VIE.map((cle) => [cle, lignes.map((l) => valeur(cle, l))])) as Record<CleVie, (number | null)[]>;
   return { codes: lignes.map((l) => l.code), ...colonnes, age_france: enDixiemes(ageFrance) };
 }
+
+// ——— Tâche 1 : le réglage et ses filtres effectifs (R70), le filtre et ses raisons (R68), les textes de la fiche (R69) ———
+// Ce fichier a son espace insécable et sa mise en forme à lui, et n'importe rien de format.ts (qui, lui, importe ses
+// libellés : pas d'import en rond).
+
+/** État du fichier de la vie locale dans la page (R71) : chargé à part, comme celui des services. */
+export type EtatVieLocale = { etat: 'chargement' } | { etat: 'erreur' } | { etat: 'pret'; vie: VieLocale };
+
+const NBSP = String.fromCharCode(0xa0);
+const ANS = `${NBSP}ans`;
+const NIVEAUX_NOTE = [30, 60, 75] as const;
+const PASTILLES_OFFRE = ['Limitée', 'Satisfaisante', 'Diversifiée'] as const;
+
+/**
+ * Les six lignes, dans l'ordre du panneau (R64), de l'adresse (R70) et des raisons (H222) : clé du fichier, nom dans
+ * l'adresse (H223), libellé (R64), niveaux valides (R70) et libellé de la pastille de chaque niveau (H212 : « Bonne » pour
+ * les soins ; « 38 ans » avec une espace insécable).
+ */
+export const LIGNES_VIE = [
+  { cle: 'commerces', adresse: 'commerces', libelle: 'Commerces', niveaux: NIVEAUX_NOTE, pastilles: PASTILLES_OFFRE },
+  { cle: 'restaurants', adresse: 'restaurants', libelle: 'Restaurants', niveaux: [1, 3, 10], pastilles: ['1', '3', '10'] },
+  { cle: 'services', adresse: 'services', libelle: 'Services de proximité', niveaux: NIVEAUX_NOTE, pastilles: PASTILLES_OFFRE },
+  { cle: 'culture', adresse: 'culture', libelle: 'Culture', niveaux: NIVEAUX_NOTE, pastilles: PASTILLES_OFFRE },
+  { cle: 'soins', adresse: 'soins', libelle: 'Soins', niveaux: NIVEAUX_NOTE, pastilles: ['Limitée', 'Satisfaisante', 'Bonne'] },
+  { cle: 'age', adresse: 'age', libelle: 'Âge moyen', niveaux: [38, 42, 50], pastilles: [`38${ANS}`, `42${ANS}`, `50${ANS}`] },
+] as const satisfies readonly { cle: CleVie; adresse: string; libelle: string; niveaux: readonly number[]; pastilles: readonly string[] }[];
+
+const ligneVie = (cle: CleVie) => LIGNES_VIE.find((l) => l.cle === cle)!;
+
+/**
+ * Le réglage (plan, « Le réglage ») : le niveau coché de chaque ligne, un des niveaux de R70 ; une clé absente = aucune
+ * pastille cochée. Le champ `vie` des réglages est absent quand rien n'est coché.
+ */
+export type ReglageVie = Partial<Record<CleVie, number>>;
+
+/** Une ligne qui filtre et son niveau coché (pour l'âge : le plafond en années). */
+export type FiltreVie = { cle: CleVie; niveau: number };
+
+/**
+ * La seule fonction des filtres effectifs (plan, « Le réglage ») : l'évaluation, l'adresse et le résumé replié passent
+ * par elle. Dans l'ordre fixe de R70 ; un niveau qui n'est pas un de ceux de la ligne ne filtre pas.
+ */
+export function filtresVie(v?: ReglageVie): FiltreVie[] {
+  if (!v) return [];
+  return LIGNES_VIE.flatMap(({ cle, niveaux }) => {
+    const niveau = v[cle];
+    return niveau != null && (niveaux as readonly number[]).includes(niveau) ? [{ cle, niveau }] : [];
+  });
+}
+
+/**
+ * Raison d'une ligne cochée qui écarte une commune (R68) : sa valeur est du mauvais côté du niveau (`valeur` telle que
+ * servie : note, nombre de restaurants, âge en dixièmes d'année), ou la commune n'a pas d'habitant.
+ */
+export type RaisonVie =
+  | { critere: 'vie'; ligne: CleVie; cas: 'valeur'; valeur: number; niveau: number }
+  | { critere: 'vie'; ligne: CleVie; cas: 'sans-habitant'; niveau: number };
+
+/**
+ * R68 : `null` si la commune passe cette ligne. Une commune de population 0 (lue dans communes.json) ne passe jamais ;
+ * sans chiffre (ou absente du fichier), elle passe ; une note ou un nombre de restaurants passe s'il est supérieur ou égal
+ * au niveau coché ; l'âge passe s'il est **strictement inférieur** au plafond, comparé en dixièmes sur la valeur servie
+ * (41,9 passe « 42 ans », 42,0 ne passe pas). La page n'arrondit rien (H215).
+ */
+export function raisonVie(vie: VieLocale, c: { code: string; population: number | null }, { cle, niveau }: FiltreVie): RaisonVie | null {
+  if (c.population === 0) return { critere: 'vie', ligne: cle, cas: 'sans-habitant', niveau };
+  const valeur = vie.valeurs.get(c.code)?.[cle] ?? null;
+  if (valeur == null) return null;
+  const passe = cle === 'age' ? valeur < niveau * 10 : valeur >= niveau;
+  return passe ? null : { critere: 'vie', ligne: cle, cas: 'valeur', valeur, niveau };
+}
+
+/** Un entier avec l'espace insécable des milliers : « 9 800 ». */
+const entier = (n: number) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, NBSP);
+/** Un âge servi en dixièmes d'année, à une décimale, sans calcul : 434 → « 43,4 », 420 → « 42,0 ». */
+const annees = (dixiemes: number) => `${Math.floor(dixiemes / 10)},${dixiemes % 10}`;
+
+/**
+ * Texte d'une raison (R68) : « Commerces 60 : sous ton niveau « Diversifiée » (75) », « Restaurants 2 : sous ton minimum
+ * de 3 », « Âge moyen 43,4 ans : au-dessus de ton plafond de 42 ans », « <Ligne> : pas de chiffre, commune sans habitant ».
+ * Espace insécable avant « : », avant « ans », et à l'intérieur des guillemets.
+ */
+export function raisonVieTexte(r: RaisonVie): string {
+  const { libelle, niveaux, pastilles } = ligneVie(r.ligne);
+  if (r.cas === 'sans-habitant') return `${libelle}${NBSP}: pas de chiffre, commune sans habitant`;
+  if (r.ligne === 'restaurants') return `${libelle} ${entier(r.valeur)}${NBSP}: sous ton minimum de ${r.niveau}`;
+  if (r.ligne === 'age') return `${libelle} ${annees(r.valeur)}${ANS}${NBSP}: au-dessus de ton plafond de ${r.niveau}${ANS}`;
+  const pastille = pastilles[(niveaux as readonly number[]).indexOf(r.niveau)];
+  return `${libelle} ${r.valeur}${NBSP}: sous ton niveau «${NBSP}${pastille}${NBSP}» (${r.niveau})`;
+}
+
+/** Les quatre lignes qui portent une note sur 100. */
+export type CleNote = 'commerces' | 'services' | 'culture' | 'soins';
+
+/** H221 : libellés d'une note, de 75 à 100, de 60 à 74, de 30 à 59, de 1 à 29, puis 0. */
+const LIBELLES_NOTE: Record<CleNote, readonly [string, string, string, string, string]> = {
+  commerces: ['offre diversifiée', 'offre satisfaisante', 'offre limitée', 'offre très limitée', 'aucun commerce recensé'],
+  services: ['offre diversifiée', 'offre satisfaisante', 'offre limitée', 'offre très limitée', 'aucun service recensé'],
+  culture: ['offre culturelle diversifiée', 'offre culturelle satisfaisante', 'offre culturelle limitée', 'offre culturelle très limitée', 'aucune offre culturelle accessible'],
+  soins: ['bonne offre de soins', 'offre de soins satisfaisante', 'offre de soins limitée', 'offre de soins très limitée', 'aucune offre accessible'],
+};
+
+/** H221 : le libellé d'une note servie (un entier de 0 à 100). */
+export function libelleNote(cle: CleNote, note: number): string {
+  return LIBELLES_NOTE[cle][note >= 75 ? 0 : note >= 60 ? 1 : note >= 30 ? 2 : note >= 1 ? 3 : 4];
+}
+
+/**
+ * Les six lignes de la fiche, dans l'ordre de R69 : libellé et texte de la valeur (la fiche écrit « <libellé> : <valeur> »).
+ * « offre diversifiée (90) » ; « 12 », « 9 800 », « aucun recensé » pour 0 restaurant ; « 43,4 ans (France : 42,0) », l'âge
+ * moyen des Français lu dans le fichier (H218) ; « pas de chiffre » sans valeur, ou pour une commune absente du fichier.
+ */
+export function lignesVie(vie: VieLocale, c: { code: string }): { cle: CleVie; libelle: string; valeur: string }[] {
+  const valeurs = vie.valeurs.get(c.code);
+  return LIGNES_VIE.map(({ cle, libelle }) => {
+    const v = valeurs?.[cle] ?? null;
+    let valeur: string;
+    if (v == null) valeur = 'pas de chiffre';
+    else if (cle === 'restaurants') valeur = v === 0 ? 'aucun recensé' : entier(v);
+    else if (cle === 'age') valeur = `${annees(v)}${ANS} (France${NBSP}: ${annees(vie.ageFrance)})`;
+    else valeur = `${libelleNote(cle, v)} (${v})`;
+    return { cle, libelle, valeur };
+  });
+}
+
+/** H221 : phrase des limites, toujours affichée sous les six lignes ; insécables avant « : » et dans « 65 ans ». */
+export const LIMITES_VIE =
+  `Commerces, restaurants et services${NBSP}: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. ` +
+  `Culture et soins${NBSP}: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. ` +
+  `Soins${NBSP}: médecins de 65${ANS} ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. ` +
+  `Âge moyen${NBSP}: recensement 2023.`;

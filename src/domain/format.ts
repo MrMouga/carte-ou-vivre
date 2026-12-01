@@ -1,5 +1,6 @@
 import { SURFACE_M2, loyerPour, PROCHE, tempsMer, type Bord, type Commune, type Raison, type Reglages, type Taille, type TempsMer, type TypeEnv } from './score';
 import { estGare, estScolarite, filtresServices, libelleService, texteValeur } from './services';
+import { filtresVie, raisonVieTexte } from './vieLocale';
 import { couverture, marque } from '../proches/etat';
 import { RAYON_KM, type LigneMetier } from './emploi';
 import { achatDe, estimationSecteur, estimationTousBiens, PRIX_DEPART, prixM2, valeurAffichee, type PrixCommune, type ReglagePrix } from './prix';
@@ -163,8 +164,15 @@ export function resumeCadre(r: Reglages): string {
   return parts.length ? parts.join(' · ') : 'Peu importe';
 }
 
-/** Résumé de la catégorie « Vie locale » repliée (H110 de mairies) : « Peu importe », sinon « 1 choix », « 2 choix »… */
-export const resumeVieLocale = (r: Reglages) => (r.mairies?.length ? `${r.mairies.length}${NBSP}choix` : 'Peu importe');
+/**
+ * Résumé de la catégorie « Vie locale » repliée (H110 de mairies, étendue par H213 de vie-locale) : « Peu importe » si
+ * rien ne filtre ; sinon le nombre de lignes de vie locale qui filtrent (`filtresVie`) plus le nombre de blocs de mairie
+ * cochés : « 1 choix », « 2 choix »…
+ */
+export const resumeVieLocale = (r: Reglages) => {
+  const n = filtresVie(r.vie).length + (r.mairies?.length ?? 0);
+  return n ? `${n}${NBSP}choix` : 'Peu importe';
+};
 
 /** Résumé de la catégorie « Emploi » repliée (H132 d'emploi) : « Peu importe », « 1 métier », « 2 métiers ». */
 export const resumeEmploi = (r: Reglages) => {
@@ -318,6 +326,9 @@ export function raisonTexte(r: Raison): string {
       return `Environnement : ${LIBELLE_TYPE[r.type].toLowerCase()}, hors des types choisis`;
     case 'bord':
       return `Mairie : ${r.bord == null ? 'aucun résultat en 2026' : LIBELLE_BORD[r.bord].toLowerCase()}, hors des mairies choisies`;
+    case 'vie':
+      // R68 de vie-locale : « Commerces 60 : sous ton niveau « Diversifiée » (75) » ; texte et mise en forme dans vieLocale.ts.
+      return raisonVieTexte(r);
     case 'metier': {
       // R46 d'emploi ; « le plus proche » ajouté par la fiche (`avecPlusProche`), absent si aucun bassin n'a de ville.
       const ou = r.niveau === 'tous' ? 'aucun bassin où ce métier recrute' : `aucun bassin parmi les ${r.niveau}${NBSP}% qui recrutent le plus`;
