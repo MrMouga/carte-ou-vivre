@@ -1,0 +1,51 @@
+# Vérificateur T1 — la version construite (dist/, HEAD 2a3536d, « npx vite preview --port 4319 »), ouverte dans Chromium ; tout ce qui n'est pas localhost est coupé (aucune requête sortante) — 2026-12-01 21:21
+# 1) adresse ouverte → adresse réécrite, titre de « Vie locale » (ouverte), compte de la liste (vraies données)
+{"ouverte":"/?loyer=1200&vie=commerces:75","adresse":"/?loyer=1200&vie=commerces:75","titre":"Vie locale","compte":"34 674 communes passent tes critères"}
+{"ouverte":"/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3","adresse":"/?loyer=1200&vie=age:42","titre":"Vie locale","compte":"34 674 communes passent tes critères"}
+{"ouverte":"/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche","adresse":"/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80","titre":"Vie locale","compte":"748 communes passent tes critères"}
+{"ouverte":"/?loyer=1200&vie=soins:10","adresse":"/?loyer=1200","titre":"Vie locale","compte":"34 674 communes passent tes critères"}
+{"ouverte":"/?loyer=1200","adresse":"/?loyer=1200","titre":"Vie locale","compte":"34 674 communes passent tes critères"}
+erreurs de page : []
+# (sortie recopiée de la console : le premier script n'écrivait pas dans un fichier)
+# 2) « Vie locale » repliée par un clic sur son titre
+{"ouverte":"/?loyer=1200&vie=commerces:75","adresse":"?loyer=1200&vie=commerces:75","titreReplie":"Vie locale1 choix"}
+{"ouverte":"/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50","adresse":"?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50","titreReplie":"Vie locale4 choix"}
+{"ouverte":"/?loyer=1200","adresse":"?loyer=1200","titreReplie":"Vie localePeu importe"}
+
+# ——— scripts jetables ———
+// Jetable : ouvre la version construite (dist/, vite preview sur 4319) et lit l'adresse et le titre « Vie locale ».
+import { chromium } from '/Users/mouga/git-repository/carte-ou-vivre/node_modules/@playwright/test/index.mjs';
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const erreurs = [];
+for (const a of ['/?loyer=1200&vie=commerces:75', '/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3', '/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche', '/?loyer=1200&vie=soins:10', '/?loyer=1200']) {
+  const page = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  page.on('pageerror', (e) => erreurs.push(a + ' → ' + e.message));
+  // Rien ne sort de la machine : tout ce qui n'est pas le serveur local est coupé.
+  await page.route((u) => u.hostname !== 'localhost', (r) => r.abort());
+  await page.goto('http://localhost:4319' + a);
+  const titre = page.getByRole('heading', { level: 2, name: /^Vie locale/ });
+  await titre.waitFor({ timeout: 20000 }).catch(() => {});
+  await page.waitForTimeout(4000);
+  const texte = await titre.first().textContent().catch(() => '(titre absent)');
+  const compte = await page.getByText(/passe(nt)? tes critères/).first().textContent().catch(() => '(pas de compte)');
+  console.log(JSON.stringify({ ouverte: a, adresse: decodeURIComponent(new URL(page.url()).pathname + new URL(page.url()).search), titre: texte, compte }));
+  await page.close();
+}
+console.log('erreurs de page : ' + JSON.stringify(erreurs));
+await b.close();
+
+import { chromium } from '/Users/mouga/git-repository/carte-ou-vivre/node_modules/@playwright/test/index.mjs';
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+for (const a of ['/?loyer=1200&vie=commerces:75', '/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50', '/?loyer=1200']) {
+  const page = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await page.route((u) => u.hostname !== 'localhost', (r) => r.abort());
+  await page.goto('http://localhost:4319' + a);
+  const titre = page.getByRole('heading', { level: 2, name: /^Vie locale/ });
+  await titre.waitFor({ timeout: 20000 });
+  await page.waitForTimeout(3000);
+  await titre.getByRole('button').click();
+  await page.waitForTimeout(500);
+  console.log(JSON.stringify({ ouverte: a, adresse: decodeURIComponent(new URL(page.url()).search), titreReplie: await titre.textContent() }));
+  await page.close();
+}
+await b.close();

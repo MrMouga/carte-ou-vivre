@@ -1,0 +1,235 @@
+# contre-épreuve du vérificateur T1 (test jetable hors du dépôt : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/t1/contre-epreuve.test.ts) — HEAD 2a3536d — 2026-12-01 21:19:45
+# premier passage : 18 verts, 1 rouge par une erreur de mon attendu (j'attendais une espace insécable dans la raison de mairie, texte d'avant la tâche, qui a une espace ordinaire) ; attendu corrigé, second passage ci-dessous
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > départ 4ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-2 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-3 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-4 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-5 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-6 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-7 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-8 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-9 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > AC-10 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > Montcher ne passe jamais le loyer de départ ; population 0 avec des valeurs servies ne passe pas non plus 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture > âge en dixièmes : 41,9 passe « 42 ans », 42,0 non ; 37,9 passe « 38 ans » 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > AC-16 — les trois réécritures, V1X80 connu des données passées > première 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > AC-16 — les trois réécritures, V1X80 connu des données passées > deuxième (avec et sans les codes connus) 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > AC-16 — les trois réécritures, V1X80 connu des données passées > troisième 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > AC-16 — les trois réécritures, V1X80 connu des données passées > vie=age:42 → { age: 42 } ; sans ligne cochée, pas de champ vie 0ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > H222 — ordre des raisons sur Terrebasse, lu depuis l’adresse > mairie, puis Commerces 60…, Restaurants 2…, Âge moyen 47,8 ans…, puis le métier 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > textes exacts, espaces insécables > R68 / R69 1ms
+ ✓ <scratchpad>/contre-epreuve.test.ts > textes exacts, espaces insécables > resumeVieLocale 0ms
+
+ Test Files  1 passed (1)
+      Tests  19 passed (19)
+   Start at  21:19:45
+   Duration  270ms (transform 69%, import 18%, tests 10%, worker 3%)
+
+# code de sortie : non relevé (erreur de ma commande) ; le résumé ci-dessus fait foi : « Tests  19 passed (19) »
+
+# ——— le test jetable, tel que lancé ———
+// Contre-épreuve jetable du vérificateur de la tâche 1 de vie-locale. Hors du dépôt ; n'écrit rien.
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { evaluer, type Bord, type Commune, type Reglages } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/score';
+import { ecrireAdresse, lireAdresse, lirePrix } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/url';
+import { raisonTexte, resumeVieLocale } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/format';
+import { lireEmploi, type EmploiJson } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/emploi';
+import { ecrireVieLocale, lireVieLocale, lignesVie, raisonVie, raisonVieTexte, LIMITES_VIE, LIGNES_VIE, filtresVie } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/vieLocale';
+
+const lire = (p: string) => JSON.parse(readFileSync('/Users/mouga/git-repository/carte-ou-vivre/docs/specs/' + p, 'utf8'));
+const fx = lire('2026-11-27-vie-locale/acceptance.json').fixture;
+const cadre = lire('2026-10-14-cadre-de-vie/acceptance.json').fixture.items as any[];
+const mairies = lire('2026-10-18-mairies/acceptance.json').fixture.items as any[];
+const N = ' ';
+
+// Jointure par code INSEE, jamais par nom ni par position.
+const parCode = <T extends { code_insee: string }>(l: T[]) => new Map(l.map((x) => [x.code_insee, x]));
+const cadreDe = parCode(cadre);
+const mairieDe = parCode(mairies);
+const communes = (variante = false): Commune[] =>
+  (fx.items as any[]).map((it) => {
+    const c = cadreDe.get(it.code_insee)!;
+    const m = mairieDe.get(it.code_insee)!;
+    const pop0 = variante && it.code_insee === '99004';
+    return {
+      code: it.code_insee, nom: it.nom, dep: c.dep, population: pop0 ? fx.variante_cas_surs.D.population : c.population,
+      loyerM2: c.loyer_m2, estimationPropre: c.estimation_propre, merKm: c.mer_km,
+      bord: m.sans_resultat ? null : ((m.mairie_bloc ?? 'sans-etiquette') as Bord),
+    };
+  });
+const vieDe = (variante = false) =>
+  lireVieLocale(ecrireVieLocale((fx.items as any[]).map((it) => ({ code: it.code_insee, valeurs: variante && it.code_insee === '99004' ? fx.variante_cas_surs.D.vie_locale : it.vie_locale }))));
+
+const CODES = new Set(['V1X80']);
+/** Ouvre une adresse comme la page : lit, évalue, réécrit. */
+function page(adresse: string, variante = false) {
+  const search = adresse.slice(1);
+  const r = lireAdresse(search, CODES);
+  const res = evaluer(communes(variante), r, [], lirePrix(search), undefined, undefined, vieDe(variante));
+  return {
+    r, res,
+    reecrite: ecrireAdresse(r, lirePrix(search)),
+    liste: res.classement.map((e) => e.commune.nom + ' ' + e.score),
+    raisons: (code: string) => res.parCode.get(code)!.raisons.map(raisonTexte),
+    resume: resumeVieLocale(r),
+  };
+}
+const DEPART = ['Terrebasse 65', 'Rhinval 52', 'Portmer 46', 'Grandeville 31', 'Quaibleu 9'];
+const QUATRE = ['Rhinval 52', 'Portmer 46', 'Grandeville 31', 'Quaibleu 9'];
+const TROIS = ['Portmer 46', 'Grandeville 31', 'Quaibleu 9'];
+
+describe('listes d’AC-2 à AC-10, recalculées à la main par le vérificateur depuis la fixture', () => {
+  it('départ', () => { expect(page('/?loyer=1200').liste).toEqual(DEPART); expect(page('/?loyer=1200').resume).toBe('Peu importe'); });
+  it('AC-2', () => {
+    const p = page('/?loyer=1200&vie=commerces:75');
+    expect(p.reecrite).toBe('/?loyer=1200&vie=commerces:75');
+    expect(p.liste).toEqual(TROIS);
+    expect(p.raisons('99004')).toContain('Commerces 60' + N + ': sous ton niveau «' + N + 'Diversifiée' + N + '» (75)');
+    expect(p.resume).toBe('1' + N + 'choix');
+  });
+  it('AC-3', () => {
+    expect(page('/?loyer=1200&vie=commerces:60').liste).toEqual(DEPART);
+    expect(page('/?loyer=1200&vie=commerces:60').reecrite).toBe('/?loyer=1200&vie=commerces:60');
+    expect(page('/?loyer=1200&vie=commerces:30').liste).toEqual(DEPART);
+    expect(page('/?loyer=1200&vie=commerces:30').reecrite).toBe('/?loyer=1200&vie=commerces:30');
+  });
+  it('AC-4', () => {
+    const t = page('/?loyer=1200&vie=restaurants:3');
+    expect(t.reecrite).toBe('/?loyer=1200&vie=restaurants:3');
+    expect(t.liste).toEqual(QUATRE);
+    expect(t.raisons('99004')).toContain('Restaurants 2' + N + ': sous ton minimum de 3');
+    const d = page('/?loyer=1200&vie=restaurants:10');
+    expect(d.liste).toEqual(TROIS);
+    expect(d.raisons('99006')).toEqual(['Restaurants 3' + N + ': sous ton minimum de 10']);
+  });
+  it('AC-5', () => {
+    expect(page('/?loyer=1200&vie=services:30').liste).toEqual(DEPART);
+    const s = page('/?loyer=1200&vie=services:60');
+    expect(s.liste).toEqual(QUATRE);
+    expect(s.raisons('99004')).toEqual(['Services de proximité 40' + N + ': sous ton niveau «' + N + 'Satisfaisante' + N + '» (60)']);
+  });
+  it('AC-6', () => {
+    const c = page('/?loyer=1200&vie=culture:60');
+    expect(c.liste).toEqual(QUATRE);
+    expect(c.raisons('99004')).toEqual(['Culture 36' + N + ': sous ton niveau «' + N + 'Satisfaisante' + N + '» (60)']);
+  });
+  it('AC-7', () => {
+    const s = page('/?loyer=1200&vie=soins:60');
+    expect(s.liste).toEqual(QUATRE);
+    expect(s.raisons('99006')).toEqual([]);
+    expect(lignesVie(vieDe(), { code: '99006' })[4]).toEqual({ cle: 'soins', libelle: 'Soins', valeur: 'pas de chiffre' });
+    const b = page('/?loyer=1200&vie=soins:75');
+    expect(b.liste).toEqual(['Rhinval 52', 'Grandeville 31']);
+    expect(b.raisons('99005')).toEqual(['Soins 74' + N + ': sous ton niveau «' + N + 'Bonne' + N + '» (75)']);
+    expect(b.raisons('99001')).toEqual(['Soins 67' + N + ': sous ton niveau «' + N + 'Bonne' + N + '» (75)']);
+    expect(b.raisons('99004')).toEqual(['Soins 36' + N + ': sous ton niveau «' + N + 'Bonne' + N + '» (75)']);
+  });
+  it('AC-8', () => {
+    const a = page('/?loyer=1200&vie=age:42');
+    expect(a.r.vie).toEqual({ age: 42 });
+    expect(a.liste).toEqual(['Rhinval 52', 'Grandeville 31']);
+    expect(a.raisons('99005')).toEqual(['Âge moyen 42,0' + N + 'ans' + N + ': au-dessus de ton plafond de 42' + N + 'ans']);
+    expect(a.raisons('99001')).toEqual(['Âge moyen 43,4' + N + 'ans' + N + ': au-dessus de ton plafond de 42' + N + 'ans']);
+    expect(page('/?loyer=1200&vie=age:50').liste).toEqual(DEPART);
+  });
+  it('AC-9', () => {
+    const p = page('/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50');
+    expect(p.reecrite).toBe('/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50');
+    expect(p.liste).toEqual(['Grandeville 31']);
+    expect(p.resume).toBe('4' + N + 'choix');
+    // Le texte de la mairie (R38 de mairies, code d'avant la tâche) a une espace ordinaire avant « : » : il n'est pas de cette tâche.
+    expect(p.raisons('99004')).toEqual(['Mairie : sans étiquette, hors des mairies choisies', 'Restaurants 2' + N + ': sous ton minimum de 10']);
+  });
+  it('AC-10', () => {
+    const fiche = lignesVie(vieDe(true), { code: '99004' }).map((l) => l.libelle + N + ': ' + l.valeur);
+    expect(fiche).toEqual(['Commerces', 'Restaurants', 'Services de proximité', 'Culture', 'Soins', 'Âge moyen'].map((l) => l + N + ': pas de chiffre'));
+    expect(page('/?loyer=1200', true).liste).toEqual(DEPART);
+    const p = page('/?loyer=1200&vie=commerces:30', true);
+    expect(p.liste).toEqual(QUATRE);
+    expect(p.raisons('99004')).toEqual(['Commerces' + N + ': pas de chiffre, commune sans habitant']);
+  });
+  it('Montcher ne passe jamais le loyer de départ ; population 0 avec des valeurs servies ne passe pas non plus', () => {
+    for (const a of ['/?loyer=1200', '/?loyer=1200&vie=commerces:75', '/?loyer=1200&vie=restaurants:10', '/?loyer=1200&vie=age:42'])
+      expect(page(a).res.parCode.get('99003')!.passe).toBe(false);
+    // Terrebasse population 0 mais ses valeurs d'origine dans le fichier : ne passe jamais une ligne cochée.
+    const res = evaluer(communes(true), { loyer: 1200, mer: null, tailles: [], vie: { commerces: 30 } }, [], undefined, undefined, undefined, vieDe(false));
+    expect(res.parCode.get('99004')!.passe).toBe(false);
+  });
+  it('âge en dixièmes : 41,9 passe « 42 ans », 42,0 non ; 37,9 passe « 38 ans »', () => {
+    const v = lireVieLocale({ codes: ['a', 'b', 'c'], commerces: [null, null, null], restaurants: [null, null, null], services: [null, null, null], culture: [null, null, null], soins: [null, null, null], age: [419, 420, 379], age_france: 420 });
+    expect(raisonVie(v, { code: 'a', population: 10 }, { cle: 'age', niveau: 42 })).toBeNull();
+    expect(raisonVie(v, { code: 'b', population: 10 }, { cle: 'age', niveau: 42 })).not.toBeNull();
+    expect(raisonVie(v, { code: 'c', population: 10 }, { cle: 'age', niveau: 38 })).toBeNull();
+  });
+});
+
+describe('AC-16 — les trois réécritures, V1X80 connu des données passées', () => {
+  const re = (a: string, codes?: Set<string>) => { const s = a.slice(1); return ecrireAdresse(lireAdresse(s, codes), lirePrix(s)); };
+  it('première', () => {
+    expect(re('/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3', CODES)).toBe('/?loyer=1200&vie=age:42');
+    expect(lireAdresse('?loyer=1200&vie=age:42,age:50,commerces:50,bars:3', CODES).vie).toEqual({ age: 42 });
+  });
+  it('deuxième (avec et sans les codes connus)', () => {
+    expect(re('/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche', CODES)).toBe('/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80');
+    expect(re('/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche')).toBe('/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80');
+  });
+  it('troisième', () => {
+    expect(re('/?loyer=1200&vie=soins:10', CODES)).toBe('/?loyer=1200');
+    expect('vie' in lireAdresse('?loyer=1200&vie=soins:10', CODES)).toBe(false);
+  });
+  it('vie=age:42 → { age: 42 } ; sans ligne cochée, pas de champ vie', () => {
+    expect(lireAdresse('?loyer=1200&vie=age:42').vie).toEqual({ age: 42 });
+    for (const s of ['?loyer=1200', '?loyer=1200&vie=', '?loyer=1200&vie=bars:3', '?loyer=1200&vie=soins:10', ''])
+      expect('vie' in lireAdresse(s)).toBe(false);
+    expect(lireAdresse('?loyer=1200')).toEqual({ loyer: 1200, mer: null, tailles: [] });
+  });
+});
+
+describe('H222 — ordre des raisons sur Terrebasse, lu depuis l’adresse', () => {
+  it('mairie, puis Commerces 60…, Restaurants 2…, Âge moyen 47,8 ans…, puis le métier', () => {
+    const six = communes();
+    const emploiJson: EmploiJson = {
+      trimestre_chomage: '2e trimestre 2026', bassins: [['B1', '99002']], zones: [],
+      metiers: [{ code: 'V1X80', libelle: 'Infirmiers', noms: [], peu_chiffre: false, bassins: [['B1', 100, '10']] }],
+      communes: six.map((c) => [c.code, 'B1', null]), distances_km: { '99002': { B1: 0 } },
+    };
+    const emploi = lireEmploi(emploiJson, six, six.map(() => [0, 0]));
+    const search = 'loyer=1200&metier=V1X80:tous&vie=age:42,restaurants:3,commerces:75&mairie=gauche';
+    const r = lireAdresse(search, new Set(emploi.metiers.keys()));
+    expect(ecrireAdresse(r)).toBe('/?loyer=1200&mairie=gauche&vie=commerces:75,restaurants:3,age:42&metier=V1X80:tous');
+    const raisons = evaluer(six, r, [], undefined, emploi, undefined, vieDe()).parCode.get('99004')!.raisons;
+    expect(raisons.map((x) => x.critere)).toEqual(['bord', 'vie', 'vie', 'vie', 'metier']);
+    expect(raisons.slice(1, 4).map(raisonTexte)).toEqual([
+      'Commerces 60' + N + ': sous ton niveau «' + N + 'Diversifiée' + N + '» (75)',
+      'Restaurants 2' + N + ': sous ton minimum de 3',
+      'Âge moyen 47,8' + N + 'ans' + N + ': au-dessus de ton plafond de 42' + N + 'ans',
+    ]);
+  });
+});
+
+describe('textes exacts, espaces insécables', () => {
+  it('R68 / R69', () => {
+    expect(raisonVieTexte({ critere: 'vie', ligne: 'restaurants', cas: 'valeur', valeur: 0, niveau: 1 })).toBe('Restaurants 0' + N + ': sous ton minimum de 1');
+    expect(raisonVieTexte({ critere: 'vie', ligne: 'age', cas: 'sans-habitant', niveau: 42 })).toBe('Âge moyen' + N + ': pas de chiffre, commune sans habitant');
+    expect(lignesVie(vieDe(), { code: '99003' })[1].valeur).toBe('9' + N + '800');
+    expect(lignesVie(vieDe(), { code: '99001' }).map((l) => l.libelle + N + ': ' + l.valeur)).toEqual([
+      'Commerces' + N + ': offre diversifiée (90)', 'Restaurants' + N + ': 12', 'Services de proximité' + N + ': offre diversifiée (85)',
+      'Culture' + N + ': offre culturelle diversifiée (83)', 'Soins' + N + ': offre de soins satisfaisante (67)', 'Âge moyen' + N + ': 43,4' + N + 'ans (France' + N + ': 42,0)',
+    ]);
+    // Aucune espace ordinaire avant « : » ni avant « ans » dans les textes produits.
+    const tous = [LIMITES_VIE, ...LIGNES_VIE.flatMap((l) => l.pastilles), ...lignesVie(vieDe(), { code: '99001' }).map((l) => l.valeur)];
+    for (const t of tous) { expect(t).not.toMatch(/ :/); expect(t).not.toMatch(/\d ans/); }
+  });
+  it('resumeVieLocale', () => {
+    const d = { loyer: 1200, mer: null, tailles: [] } as Reglages;
+    expect(resumeVieLocale(d)).toBe('Peu importe');
+    expect(resumeVieLocale({ ...d, vie: { soins: 60 } })).toBe('1' + N + 'choix');
+    expect(resumeVieLocale({ ...d, vie: { soins: 60 }, mairies: ['gauche', 'droite'] })).toBe('3' + N + 'choix');
+    expect(resumeVieLocale({ ...d, mairies: ['gauche'] })).toBe('1' + N + 'choix');
+    expect(filtresVie({ age: 42 })).toEqual([{ cle: 'age', niveau: 42 }]);
+  });
+});
