@@ -1,0 +1,65 @@
+# Relances seules des deux tests rouges de ma suite entière (captures/T2-verif-npm-test.txt), trois fois chacun, puis chrome.spec.ts (« 1 did not run »)
+# HEAD 231520a — charge au lancement : { 5.19 11.50 10.65 } — 2026-12-01 23:15:41
+
+## tests/e2e/safari.spec.ts:6 [mobile] — relance 1 — 23:15:41 — charge { 5.19 11.50 10.65 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/safari.spec.ts:6:1 › limite de Safari sur l’adresse : la page survit à 120 crans, puis l’adresse rattrape les réglages (7.0s)
+
+  1 passed (9.3s)
+# code de sortie : 0
+
+## tests/e2e/safari.spec.ts:6 [mobile] — relance 2 — 23:15:51 — charge { 5.77 11.42 10.64 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/safari.spec.ts:6:1 › limite de Safari sur l’adresse : la page survit à 120 crans, puis l’adresse rattrape les réglages (5.6s)
+
+  1 passed (7.6s)
+# code de sortie : 0
+
+## tests/e2e/safari.spec.ts:6 [mobile] — relance 3 — 23:16:00 — charge { 5.42 11.16 10.55 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/safari.spec.ts:6:1 › limite de Safari sur l’adresse : la page survit à 120 crans, puis l’adresse rattrape les réglages (5.9s)
+
+  1 passed (8.3s)
+# code de sortie : 0
+
+## tests/e2e/services.spec.ts:49 [mobile] — relance 1 — 23:16:09 — charge { 5.78 11.05 10.52 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/services.spec.ts:49:1 › AC-6 /?loyer=1200 : fiches de Portmer (11 temps dans l’ordre sous le chômage, phrase des limites, sans traversée), Terrebasse, Quaibleu et Rhinval (4.0s)
+
+  1 passed (6.2s)
+# code de sortie : 0
+
+## tests/e2e/services.spec.ts:49 [mobile] — relance 2 — 23:16:16 — charge { 5.80 10.97 10.49 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/services.spec.ts:49:1 › AC-6 /?loyer=1200 : fiches de Portmer (11 temps dans l’ordre sous le chômage, phrase des limites, sans traversée), Terrebasse, Quaibleu et Rhinval (3.8s)
+
+  1 passed (6.1s)
+# code de sortie : 0
+
+## tests/e2e/services.spec.ts:49 [mobile] — relance 3 — 23:16:23 — charge { 6.13 10.87 10.46 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/services.spec.ts:49:1 › AC-6 /?loyer=1200 : fiches de Portmer (11 temps dans l’ordre sous le chômage, phrase des limites, sans traversée), Terrebasse, Quaibleu et Rhinval (4.3s)
+
+  1 passed (6.5s)
+# code de sortie : 0
+
+## tests/e2e/chrome.spec.ts [limites], sans ses dépendances (--no-deps) — 23:16:38 — charge { 5.80 10.64 10.39 }
+
+Running 1 test using 1 worker
+
+  ✓  1 [limites] › tests/e2e/chrome.spec.ts:13:1 › limite de Chrome sur l’adresse : après 270 crans, l’adresse finit par suivre les réglages (11.4s)
+
+  1 passed (13.6s)
+# code de sortie : 0

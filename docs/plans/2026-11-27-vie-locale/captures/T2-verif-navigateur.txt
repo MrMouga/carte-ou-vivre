@@ -1,0 +1,411 @@
+# Vérification de la tâche 2 de vie-locale — R71 dans un vrai navigateur, version construite (npm run build de 23:11:33, HEAD 231520a ; npx vite preview --port 4319 --strictPort ; /version.txt = 231520ab96ff81bb200e9db12db5fdb6f9e5d9da), vraies données, Chromium de Playwright, 1 440 × 900 puis 390 × 844 au toucher.
+# Script jetable hors du dépôt (scratchpad de la session), recopié à la fin de ce fichier. Serveur arrêté ensuite (port 4319 libre).
+
+23:17:25 
+=== 1440x900 ===
+23:17:25 A. /?loyer=1200, réponse de services.json retenue par le script
+23:17:31   carte prête à 3025 ms ; communes.json à 135 ms (carte pas de carte ; focus BODY « Où vivre en FranceLogementLoue ») ; services.json à 3032 ms (carte prête ; focus BODY « 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8  ») ; vie-locale.json à 3032 ms (carte prête ; focus BODY « 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8  »)
+23:17:31   ok    vie-locale.json demandé une seule fois (fetch : 1 ; réseau : 1)
+23:17:31   ok    demandé la carte étant prête (à l'appel de fetch), après communes.json (135 ms)
+23:17:31   ok    services.json demandé et toujours sans réponse ; vie-locale.json parti quand même, réponse 200
+23:17:31   ok    la liste est là sans attendre : 34674 communes (recompte indépendant : 34674)
+23:17:31   ok    aucune alerte ni « Réessayer » dans la page
+23:17:31   ok    case « Gauche » de la mairie active
+23:17:31   ok    « Chargement de la vie locale… » : absent de la page
+23:17:32   zones d'annonce de la page : 4 — aria-live:«  » ; aria-live:«  » ; status:« 34 674 communes passent tes critères » ; aria-live:«  »
+23:17:32   ok    aucune zone d'annonce ne parle de la vie locale
+23:17:33   ok    services.json relâché : « Médecin 10 min » actif
+23:17:33   ok    toujours une seule demande de vie-locale.json
+23:17:33   ok    adresse /?loyer=1200
+23:17:33   ok    erreurs de page : aucune
+23:17:33 C. /?loyer=1200, vie-locale.json en erreur 500 (services.json normal)
+23:17:38   ok    la catégorie dit « Vie locale indisponible. », role="alert"
+23:17:38   ok    sous le titre, dans l'ordre : Vie locale indisponible. / Réessayer / Mairie élue en 2026
+23:17:38   ok    une seule alerte et un seul « Réessayer » dans la page
+23:17:38   ok    « Temps des services indisponibles. » : absent (les services ne sont pas en erreur)
+23:17:38   ok    liste : 34674 communes
+23:17:38   ok    « Gauche » cochée : adresse /?loyer=1200&mairie=gauche, liste 748 communes
+23:17:38   ok    « Médecin 10 min » actif (services.json arrivé)
+23:17:38   ok    « Médecin 10 min » filtre : adresse /?loyer=1200&services=medecin:10, liste 27895 communes
+23:17:39   ok    toujours en erreur après ces réglages
+23:17:39   1er « Réessayer » (toujours en panne) : vie-locale.json à 5715 ms (carte prête ; focus BUTTON « Vie locale »)
+23:17:39   ok    une demande de plus ; à cet instant, le focus est déjà sur le titre « Vie locale »
+23:17:40   ok    l'erreur et « Réessayer » reviennent
+23:17:40   2e « Réessayer » (fichier rétabli) : vie-locale.json à 6747 ms (carte prête ; focus BUTTON « Vie locale »)
+23:17:40   ok    une demande de plus ; focus déjà sur le titre à cet instant
+23:17:43   ok    après coup, le focus est sur : BUTTON « Vie locale » aria-expanded=true
+23:17:43   ok    l'alerte et « Réessayer » ont disparu
+23:17:43   ok    3 demandes de vie-locale.json en tout (3)
+23:17:43   ok    aucune autre donnée redemandée par « Réessayer » (0 de plus)
+23:17:43   ok    erreurs de page : aucune
+23:17:43 B. /?loyer=1200&vie=commerces:75, vie-locale.json retenu 3 s par le script
+23:17:46   demandes à l'ouverture : communes.json 122 ms, reperes.json 125 ms, achat.json 125 ms, mairies.json 125 ms, nuances.json 125 ms, emploi.json 125 ms, vie-locale.json 125 ms
+23:17:46   ok    vie-locale.json demandé avec les autres données (à 125 ms, communes.json à 122 ms), sans carte
+23:17:46   ok    après 3 s sans le fichier : ni carte ni liste
+23:17:46   ok    le fichier est toujours retenu
+23:17:48   ok    la liste arrive filtrée : 4426 communes (recompte indépendant : 4426)
+23:17:48   ok    adresse /?loyer=1200&vie=commerces:75
+23:17:51   ok    une seule demande de vie-locale.json en tout, rien de plus la carte prête (1)
+23:17:51   ok    aucune alerte
+23:17:51   ok    erreurs de page : aucune
+23:17:51 D. /?loyer=1200, vie-locale.json sans réponse, horloge simulée
+23:17:53   ok    ≈ 14 s simulées : pas encore d'erreur
+23:17:53   ok    ≈ 16 s simulées : « Vie locale indisponible. » (temps réel écoulé depuis la demande : 0.0 s)
+23:17:53   ok    moins de 12 s réelles : le délai est bien celui de la page, pas une attente
+23:17:53   ok    « Réessayer » présent, mairie active
+23:17:53   ok    la page elle-même n'est pas en erreur
+23:17:53   ok    une seule demande
+23:17:53   ok    erreurs de page : aucune
+23:17:54 E. /?loyer=1200&vie=zzz:10, vie-locale.json en erreur 500
+23:17:54   ok    erreur de la page, un seul « Réessayer », pas de « Vie locale indisponible. »
+23:17:54   ok    une demande à l'ouverture (1)
+23:18:00   ok    rétabli : liste 34674 communes, adresse /?loyer=1200
+23:18:00   ok    2 demandes en tout (2)
+23:18:00   ok    erreurs de page : aucune
+23:18:00 
+=== 390x844 ===
+23:18:00 A. /?loyer=1200, réponse de services.json retenue par le script
+23:18:05   carte prête à 1806 ms ; communes.json à 144 ms (carte pas de carte ; focus BODY « CritèresLes 10 premièresOù viv ») ; services.json à 1808 ms (carte prête ; focus BODY « 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8  ») ; vie-locale.json à 1808 ms (carte prête ; focus BODY « 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8  »)
+23:18:05   ok    vie-locale.json demandé une seule fois (fetch : 1 ; réseau : 1)
+23:18:05   ok    demandé la carte étant prête (à l'appel de fetch), après communes.json (144 ms)
+23:18:05   ok    services.json demandé et toujours sans réponse ; vie-locale.json parti quand même, réponse 200
+23:18:05   ok    la liste est là sans attendre : 34674 communes (recompte indépendant : 34674)
+23:18:05   ok    aucune alerte ni « Réessayer » dans la page
+23:18:05   ok    case « Gauche » de la mairie active
+23:18:05   ok    « Chargement de la vie locale… » : absent de la page
+23:18:05   zones d'annonce de la page : 4 — status:« 34 674 communes passent tes critères » ; aria-live:«  » ; aria-live:«  » ; aria-live:«  »
+23:18:05   ok    aucune zone d'annonce ne parle de la vie locale
+23:18:07   ok    services.json relâché : « Médecin 10 min » actif
+23:18:07   ok    toujours une seule demande de vie-locale.json
+23:18:07   ok    adresse /?loyer=1200
+23:18:07   ok    erreurs de page : aucune
+23:18:07 C. /?loyer=1200, vie-locale.json en erreur 500 (services.json normal)
+23:18:11   ok    la catégorie dit « Vie locale indisponible. », role="alert"
+23:18:11   ok    sous le titre, dans l'ordre : Vie locale indisponible. / Réessayer / Mairie élue en 2026
+23:18:11   ok    une seule alerte et un seul « Réessayer » dans la page
+23:18:11   ok    « Temps des services indisponibles. » : absent (les services ne sont pas en erreur)
+23:18:11   ok    liste : 34674 communes
+23:18:11   ok    « Gauche » cochée : adresse /?loyer=1200&mairie=gauche, liste 748 communes
+23:18:11   ok    « Médecin 10 min » actif (services.json arrivé)
+23:18:11   ok    « Médecin 10 min » filtre : adresse /?loyer=1200&services=medecin:10, liste 27895 communes
+23:18:12   ok    toujours en erreur après ces réglages
+23:18:12   1er « Réessayer » (toujours en panne) : vie-locale.json à 4814 ms (carte prête ; focus BUTTON « Vie locale »)
+23:18:12   ok    une demande de plus ; à cet instant, le focus est déjà sur le titre « Vie locale »
+23:18:13   ok    l'erreur et « Réessayer » reviennent
+23:18:13   2e « Réessayer » (fichier rétabli) : vie-locale.json à 5863 ms (carte prête ; focus BUTTON « Vie locale »)
+23:18:13   ok    une demande de plus ; focus déjà sur le titre à cet instant
+23:18:16   ok    après coup, le focus est sur : BUTTON « Vie locale » aria-expanded=true
+23:18:16   ok    l'alerte et « Réessayer » ont disparu
+23:18:16   ok    3 demandes de vie-locale.json en tout (3)
+23:18:16   ok    aucune autre donnée redemandée par « Réessayer » (0 de plus)
+23:18:16   ok    erreurs de page : aucune
+23:18:16 B. /?loyer=1200&vie=commerces:75, vie-locale.json retenu 3 s par le script
+23:18:19   demandes à l'ouverture : communes.json 161 ms, reperes.json 162 ms, achat.json 162 ms, mairies.json 162 ms, nuances.json 162 ms, emploi.json 162 ms, vie-locale.json 162 ms
+23:18:19   ok    vie-locale.json demandé avec les autres données (à 162 ms, communes.json à 161 ms), sans carte
+23:18:19   ok    après 3 s sans le fichier : ni carte ni liste
+23:18:19   ok    le fichier est toujours retenu
+23:18:22   ok    la liste arrive filtrée : 4426 communes (recompte indépendant : 4426)
+23:18:22   ok    adresse /?loyer=1200&vie=commerces:75
+23:18:25   ok    une seule demande de vie-locale.json en tout, rien de plus la carte prête (1)
+23:18:25   ok    aucune alerte
+23:18:25   ok    erreurs de page : aucune
+23:18:25 D. /?loyer=1200, vie-locale.json sans réponse, horloge simulée
+23:18:27   ok    ≈ 14 s simulées : pas encore d'erreur
+23:18:27   ok    ≈ 16 s simulées : « Vie locale indisponible. » (temps réel écoulé depuis la demande : 0.0 s)
+23:18:27   ok    moins de 12 s réelles : le délai est bien celui de la page, pas une attente
+23:18:27   ok    « Réessayer » présent, mairie active
+23:18:27   ok    la page elle-même n'est pas en erreur
+23:18:27   ok    une seule demande
+23:18:27   ok    erreurs de page : aucune
+23:18:27 E. /?loyer=1200&vie=zzz:10, vie-locale.json en erreur 500
+23:18:28   ok    erreur de la page, un seul « Réessayer », pas de « Vie locale indisponible. »
+23:18:28   ok    une demande à l'ouverture (1)
+23:18:32   ok    rétabli : liste 34674 communes, adresse /?loyer=1200
+23:18:32   ok    2 demandes en tout (2)
+23:18:32   ok    erreurs de page : aucune
+23:18:33 
+Toutes les vérifications passent.
+
+==================================================================================================
+## Source : r71-navigateur.mjs
+// Script jetable du vérificateur de la tâche 2 de vie-locale (hors du dépôt). R71 dans un vrai navigateur, sur la version
+// construite (`npm run build`, puis `npx vite preview --port 4319`), vraies données. Rien n'est écrit dans le dépôt.
+// Usage : node r71-navigateur.mjs <fichier de sortie>
+import { writeFileSync } from 'node:fs';
+import { chromium } from '/Users/mouga/git-repository/carte-ou-vivre/node_modules/@playwright/test/index.mjs';
+
+const BASE = 'http://localhost:4319';
+const SORTIE = process.argv[2];
+const BASE_ATTENDUE = 34674; // recompte.py (indépendant du code de la page)
+const FILTRE_ATTENDU = 4426; // recompte.py
+const lignes = [];
+const journal = (...a) => {
+  const l = [new Date().toLocaleTimeString('fr-FR'), ...a].join(' ');
+  lignes.push(l);
+  console.log(l);
+};
+const echecs = [];
+const verifier = (ok, quoi) => {
+  journal(ok ? '  ok   ' : '  ÉCHEC', quoi);
+  if (!ok) echecs.push(quoi);
+};
+const nbsp = (t) => (t ?? '').replace(/[  ]/g, ' ');
+const INDISPONIBLE = 'Vie locale indisponible.';
+
+const navigateur = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+const chemin = (pg) => new URL(pg.url()).pathname + new URL(pg.url()).search;
+const reglagesZone = (pg) => pg.getByRole('region', { name: 'Réglages' });
+const titreVie = (pg) => reglagesZone(pg).getByRole('heading', { level: 2, name: /^Vie locale/ }).getByRole('button');
+const contenuVie = async (pg) => pg.locator(`[id="${await titreVie(pg).getAttribute('aria-controls')}"]`);
+const mairie = (pg, nom) => reglagesZone(pg).getByRole('group', { name: 'Mairie élue en 2026' }).getByRole('button', { name: nom, exact: true });
+const medecin10 = (pg) => reglagesZone(pg).getByRole('group', { name: 'Médecin', exact: true }).getByRole('button', { name: /^10\smin$/ });
+const cartePrete = (pg) => pg.locator('[data-testid="carte"][data-carte-prete="1"]').waitFor({ timeout: 90000 });
+
+/** Dans la page : l'instant où la carte devient prête, et chaque appel de fetch vers /data/ avec l'état de la carte et le focus à cet instant précis (synchrone). */
+const guetteur = () => {
+  const t = { prete: null, fetchs: [] };
+  window.__t = t;
+  new MutationObserver(() => {
+    if (t.prete == null && document.querySelector('[data-testid="carte"][data-carte-prete="1"]')) t.prete = performance.now();
+  }).observe(document, { subtree: true, childList: true, attributes: true });
+  const f = window.fetch;
+  window.fetch = function (...a) {
+    const url = String(a[0] && a[0].url ? a[0].url : a[0]);
+    if (url.includes('/data/')) {
+      const carte = document.querySelector('[data-testid="carte"]');
+      const actif = document.activeElement;
+      t.fetchs.push({
+        fichier: url.replace(/^.*\/data\//, ''),
+        t: Math.round(performance.now()),
+        carte: carte ? (carte.getAttribute('data-carte-prete') === '1' ? 'prête' : 'pas encore prête') : 'pas de carte',
+        focus: actif ? `${actif.tagName} « ${(actif.textContent ?? '').trim().slice(0, 30)} »` : 'rien',
+      });
+    }
+    return f.apply(this, a);
+  };
+};
+const fetchs = (pg, fichier) => pg.evaluate((f) => window.__t.fetchs.filter((x) => !f || x.fichier === f), fichier);
+const dire = (xs) => xs.map((x) => `${x.fichier} à ${x.t} ms (carte ${x.carte} ; focus ${x.focus})`).join(' | ');
+
+async function compteListe(pg, mobile) {
+  if (mobile) await pg.getByRole('tab', { name: 'Les 10 premières', exact: true }).click();
+  const texte = nbsp(await pg.getByRole('region', { name: 'Les 10 premières' }).innerText());
+  if (mobile) await pg.getByRole('tab', { name: 'Critères', exact: true }).click();
+  const m = texte.match(/([\d ]+) communes? passent tes critères/);
+  return m ? Number(m[1].replace(/ /g, '')) : null;
+}
+const toucher = (loc, mobile) => (mobile ? loc.tap() : loc.click());
+
+async function page(options) {
+  const contexte = await navigateur.newContext(options);
+  await contexte.addInitScript(guetteur);
+  const pg = await contexte.newPage();
+  const erreurs = [];
+  pg.on('pageerror', (e) => erreurs.push(String(e)));
+  const reseau = [];
+  pg.on('request', (r) => r.url().includes('/data/') && reseau.push(r.url().replace(/^.*\/data\//, '')));
+  return { contexte, pg, erreurs, reseau };
+}
+
+async function parcours(nom, options, mobile) {
+  journal(`\n=== ${nom} ===`);
+
+  // A. Sans `vie`, services.json retenu : vie-locale.json part quand même, une fois, la carte étant prête.
+  {
+    journal('A. /?loyer=1200, réponse de services.json retenue par le script');
+    const { contexte, pg, erreurs, reseau } = await page(options);
+    let tenu = null;
+    await pg.route('**/data/services.json', (r) => {
+      tenu = r;
+    });
+    const reponsesVie = [];
+    pg.on('response', (r) => r.url().endsWith('/data/vie-locale.json') && reponsesVie.push(r.status()));
+    await pg.goto(`${BASE}/?loyer=1200`);
+    await cartePrete(pg);
+    await pg.waitForTimeout(3000);
+    const tPrete = await pg.evaluate(() => Math.round(window.__t.prete));
+    const vie = await fetchs(pg, 'vie-locale.json');
+    const srv = await fetchs(pg, 'services.json');
+    const communes = await fetchs(pg, 'communes.json');
+    journal(`  carte prête à ${tPrete} ms ; ${dire(communes)} ; ${dire(srv)} ; ${dire(vie)}`);
+    verifier(vie.length === 1 && reseau.filter((f) => f === 'vie-locale.json').length === 1, `vie-locale.json demandé une seule fois (fetch : ${vie.length} ; réseau : ${reseau.filter((f) => f === 'vie-locale.json').length})`);
+    verifier(vie[0]?.carte === 'prête' && vie[0].t >= tPrete - 5 && vie[0].t > communes[0].t, `demandé la carte étant prête (à l'appel de fetch), après communes.json (${communes[0].t} ms)`);
+    verifier(srv.length === 1 && tenu != null && reponsesVie.length === 1 && reponsesVie[0] === 200, `services.json demandé et toujours sans réponse ; vie-locale.json parti quand même, réponse ${reponsesVie.join(',')}`);
+    const n = await compteListe(pg, mobile);
+    verifier(n === BASE_ATTENDUE, `la liste est là sans attendre : ${n} communes (recompte indépendant : ${BASE_ATTENDUE})`);
+    verifier((await pg.getByRole('alert').count()) === 0 && (await pg.getByRole('button', { name: 'Réessayer' }).count()) === 0, 'aucune alerte ni « Réessayer » dans la page');
+    verifier(await mairie(pg, 'Gauche').isEnabled(), 'case « Gauche » de la mairie active');
+    verifier((await pg.getByText('Chargement de la vie locale').count()) === 0, '« Chargement de la vie locale… » : absent de la page');
+    const zones = await pg.evaluate(() => [...document.querySelectorAll('[role="status"], [aria-live]')].map((e) => `${e.getAttribute('role') ?? 'aria-live'}:« ${(e.textContent ?? '').trim().slice(0, 50)} »`));
+    journal(`  zones d'annonce de la page : ${zones.length} — ${nbsp(zones.join(' ; '))}`);
+    verifier(!zones.some((z) => /vie locale/i.test(z)), "aucune zone d'annonce ne parle de la vie locale");
+    await tenu.continue();
+    await medecin10(pg).waitFor({ state: 'visible' });
+    await pg.waitForTimeout(1500);
+    verifier(await medecin10(pg).isEnabled(), 'services.json relâché : « Médecin 10 min » actif');
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 1, 'toujours une seule demande de vie-locale.json');
+    verifier(chemin(pg) === '/?loyer=1200', `adresse ${chemin(pg)}`);
+    verifier(erreurs.length === 0, `erreurs de page : ${erreurs.join(' | ') || 'aucune'}`);
+    await contexte.close();
+  }
+
+  // C. vie-locale.json en erreur, services.json normal.
+  {
+    journal('C. /?loyer=1200, vie-locale.json en erreur 500 (services.json normal)');
+    const { contexte, pg, erreurs, reseau } = await page(options);
+    let panne = true;
+    await pg.route('**/data/vie-locale.json', (r) => (panne ? r.fulfill({ status: 500, body: '' }) : r.continue()));
+    await pg.goto(`${BASE}/?loyer=1200`);
+    await cartePrete(pg);
+    const contenu = await contenuVie(pg);
+    await contenu.getByRole('alert').waitFor({ timeout: 20000 });
+    await pg.waitForTimeout(2000);
+    const alerte = contenu.getByRole('alert');
+    verifier(nbsp(await alerte.innerText()) === INDISPONIBLE && (await alerte.getAttribute('role')) === 'alert', `la catégorie dit « ${nbsp(await alerte.innerText())} », role="${await alerte.getAttribute('role')}"`);
+    const textes = (await contenu.locator('p, span, button').allTextContents()).map((x) => nbsp(x).trim());
+    verifier(JSON.stringify(textes.slice(0, 3)) === JSON.stringify([INDISPONIBLE, 'Réessayer', 'Mairie élue en 2026']), `sous le titre, dans l'ordre : ${textes.slice(0, 3).join(' / ')}`);
+    verifier((await pg.getByRole('alert').count()) === 1 && (await pg.getByRole('button', { name: 'Réessayer' }).count()) === 1, 'une seule alerte et un seul « Réessayer » dans la page');
+    verifier((await pg.getByText('Temps des services indisponibles.').count()) === 0, '« Temps des services indisponibles. » : absent (les services ne sont pas en erreur)');
+    const n0 = await compteListe(pg, mobile);
+    verifier(n0 === BASE_ATTENDUE, `liste : ${n0} communes`);
+    // La mairie reste utilisable.
+    await toucher(mairie(pg, 'Gauche'), mobile);
+    await pg.waitForFunction(() => location.search.includes('mairie=gauche'));
+    const nMairie = await compteListe(pg, mobile);
+    verifier((await mairie(pg, 'Gauche').getAttribute('aria-pressed')) === 'true' && nMairie < n0 && nMairie > 0, `« Gauche » cochée : adresse ${chemin(pg)}, liste ${nMairie} communes`);
+    await toucher(mairie(pg, 'Gauche'), mobile);
+    await pg.waitForFunction(() => !location.search.includes('mairie'));
+    // « Services » marche.
+    verifier(await medecin10(pg).isEnabled(), '« Médecin 10 min » actif (services.json arrivé)');
+    await medecin10(pg).scrollIntoViewIfNeeded();
+    await toucher(medecin10(pg), mobile);
+    await pg.waitForFunction(() => location.search.includes('services=medecin:10'));
+    const nSrv = await compteListe(pg, mobile);
+    verifier(nSrv < n0 && nSrv > 0, `« Médecin 10 min » filtre : adresse ${chemin(pg)}, liste ${nSrv} communes`);
+    await toucher(medecin10(pg), mobile);
+    await pg.waitForFunction(() => !location.search.includes('services'));
+    verifier(nbsp(await alerte.innerText()) === INDISPONIBLE, 'toujours en erreur après ces réglages');
+
+    // « Réessayer », le fichier toujours en panne : une demande, le focus au titre à l'appel de fetch ; l'erreur revient.
+    const autresAvant = reseau.filter((f) => f !== 'vie-locale.json').length;
+    let avant = (await fetchs(pg, 'vie-locale.json')).length;
+    await titreVie(pg).scrollIntoViewIfNeeded();
+    await toucher(contenu.getByRole('button', { name: 'Réessayer' }), mobile);
+    await pg.waitForFunction((n) => window.__t.fetchs.filter((x) => x.fichier === 'vie-locale.json').length > n, avant);
+    let apres = await fetchs(pg, 'vie-locale.json');
+    journal(`  1er « Réessayer » (toujours en panne) : ${dire(apres.slice(avant))}`);
+    verifier(apres.length === avant + 1 && /^BUTTON « Vie locale/i.test(apres.at(-1).focus), 'une demande de plus ; à cet instant, le focus est déjà sur le titre « Vie locale »');
+    await contenu.getByRole('alert').waitFor({ timeout: 20000 });
+    await pg.waitForTimeout(1000);
+    verifier(nbsp(await alerte.innerText()) === INDISPONIBLE && (await pg.getByRole('button', { name: 'Réessayer' }).count()) === 1, "l'erreur et « Réessayer » reviennent");
+
+    // « Réessayer », le fichier rétabli.
+    panne = false;
+    avant = apres.length;
+    await toucher(contenu.getByRole('button', { name: 'Réessayer' }), mobile);
+    await pg.waitForFunction((n) => window.__t.fetchs.filter((x) => x.fichier === 'vie-locale.json').length > n, avant);
+    apres = await fetchs(pg, 'vie-locale.json');
+    journal(`  2e « Réessayer » (fichier rétabli) : ${dire(apres.slice(avant))}`);
+    verifier(apres.length === avant + 1 && /^BUTTON « Vie locale/i.test(apres.at(-1).focus), 'une demande de plus ; focus déjà sur le titre à cet instant');
+    await pg.waitForTimeout(3000);
+    const focus = await pg.evaluate(() => `${document.activeElement?.tagName} « ${(document.activeElement?.textContent ?? '').trim()} » aria-expanded=${document.activeElement?.getAttribute('aria-expanded')}`);
+    verifier(/^BUTTON « Vie locale » aria-expanded=true$/i.test(nbsp(focus)), `après coup, le focus est sur : ${nbsp(focus)}`);
+    verifier((await pg.getByRole('alert').count()) === 0 && (await pg.getByRole('button', { name: 'Réessayer' }).count()) === 0, "l'alerte et « Réessayer » ont disparu");
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 3, `3 demandes de vie-locale.json en tout (${(await fetchs(pg, 'vie-locale.json')).length})`);
+    verifier(reseau.filter((f) => f !== 'vie-locale.json').length === autresAvant, `aucune autre donnée redemandée par « Réessayer » (${reseau.filter((f) => f !== 'vie-locale.json').length - autresAvant} de plus)`);
+    verifier(erreurs.length === 0, `erreurs de page : ${erreurs.join(' | ') || 'aucune'}`);
+    await contexte.close();
+  }
+
+  // B. `vie=commerces:75` dans l'adresse, le fichier retenu 3 s.
+  {
+    journal('B. /?loyer=1200&vie=commerces:75, vie-locale.json retenu 3 s par le script');
+    const { contexte, pg, erreurs, reseau } = await page(options);
+    let tenu = null;
+    await pg.route('**/data/vie-locale.json', (r) => {
+      tenu = r;
+    });
+    await pg.goto(`${BASE}/?loyer=1200&vie=commerces:75`);
+    await pg.waitForFunction(() => window.__t.fetchs.some((x) => x.fichier === 'vie-locale.json'));
+    await pg.waitForTimeout(3000);
+    const tous = await fetchs(pg);
+    journal(`  demandes à l'ouverture : ${tous.map((x) => `${x.fichier} ${x.t} ms`).join(', ')}`);
+    const vie = tous.filter((x) => x.fichier === 'vie-locale.json');
+    const communes = tous.find((x) => x.fichier === 'communes.json');
+    verifier(vie.length === 1 && vie[0].carte === 'pas de carte' && Math.abs(vie[0].t - communes.t) <= 20, `vie-locale.json demandé avec les autres données (à ${vie[0]?.t} ms, communes.json à ${communes?.t} ms), sans carte`);
+    verifier((await pg.locator('[data-testid="carte"]').count()) === 0 && (await pg.locator('#titre-liste').count()) === 0, 'après 3 s sans le fichier : ni carte ni liste');
+    verifier(tenu != null, 'le fichier est toujours retenu');
+    await tenu.continue();
+    await cartePrete(pg);
+    const n = await compteListe(pg, mobile);
+    verifier(n === FILTRE_ATTENDU, `la liste arrive filtrée : ${n} communes (recompte indépendant : ${FILTRE_ATTENDU})`);
+    verifier(chemin(pg) === '/?loyer=1200&vie=commerces:75', `adresse ${chemin(pg)}`);
+    await pg.waitForTimeout(3000);
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 1 && reseau.filter((f) => f === 'vie-locale.json').length === 1, `une seule demande de vie-locale.json en tout, rien de plus la carte prête (${reseau.filter((f) => f === 'vie-locale.json').length})`);
+    verifier((await pg.getByRole('alert').count()) === 0, 'aucune alerte');
+    verifier(erreurs.length === 0, `erreurs de page : ${erreurs.join(' | ') || 'aucune'}`);
+    await contexte.close();
+  }
+
+  // D. Sans réponse : l'erreur à 15 s, à l'horloge simulée.
+  {
+    journal('D. /?loyer=1200, vie-locale.json sans réponse, horloge simulée');
+    const { contexte, pg, erreurs } = await page(options);
+    await pg.clock.install();
+    await pg.route('**/data/vie-locale.json', () => {});
+    await pg.goto(`${BASE}/?loyer=1200`);
+    await cartePrete(pg);
+    await pg.waitForFunction(() => window.__t.fetchs.some((x) => x.fichier === 'vie-locale.json'));
+    const debutReel = Date.now();
+    const t = await pg.evaluate(() => Date.now());
+    await pg.clock.pauseAt(t + 1000);
+    const contenu = await contenuVie(pg);
+    await pg.clock.runFor(13000);
+    verifier((await contenu.getByRole('alert').count()) === 0, '≈ 14 s simulées : pas encore d\'erreur');
+    await pg.clock.runFor(2000);
+    await contenu.getByRole('alert').waitFor({ timeout: 5000 });
+    const reel = ((Date.now() - debutReel) / 1000).toFixed(1);
+    verifier(nbsp(await contenu.getByRole('alert').innerText()) === INDISPONIBLE, `≈ 16 s simulées : « ${nbsp(await contenu.getByRole('alert').innerText())} » (temps réel écoulé depuis la demande : ${reel} s)`);
+    verifier(Number(reel) < 12, 'moins de 12 s réelles : le délai est bien celui de la page, pas une attente');
+    await pg.clock.resume();
+    verifier((await contenu.getByRole('button', { name: 'Réessayer' }).count()) === 1 && (await mairie(pg, 'Gauche').isEnabled()), '« Réessayer » présent, mairie active');
+    verifier(nbsp(await pg.getByTestId('message-carte').innerText()).trim() === '', 'la page elle-même n\'est pas en erreur');
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 1, 'une seule demande');
+    verifier(erreurs.length === 0, `erreurs de page : ${erreurs.join(' | ') || 'aucune'}`);
+    await contexte.close();
+  }
+
+  // E. `vie` sans entrée valide dans l'adresse, fichier en erreur : l'erreur de la page.
+  {
+    journal('E. /?loyer=1200&vie=zzz:10, vie-locale.json en erreur 500');
+    const { contexte, pg, erreurs } = await page(options);
+    let panne = true;
+    await pg.route('**/data/vie-locale.json', (r) => (panne ? r.fulfill({ status: 500, body: '' }) : r.continue()));
+    await pg.goto(`${BASE}/?loyer=1200&vie=zzz:10`);
+    await pg.getByText("La carte n'a pas pu se charger.").waitFor({ timeout: 20000 });
+    verifier((await pg.getByRole('button', { name: 'Réessayer' }).count()) === 1 && (await pg.getByText(INDISPONIBLE).count()) === 0, 'erreur de la page, un seul « Réessayer », pas de « Vie locale indisponible. »');
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 1, `une demande à l'ouverture (${(await fetchs(pg, 'vie-locale.json')).length})`);
+    panne = false;
+    await toucher(pg.getByRole('button', { name: 'Réessayer' }), mobile);
+    await cartePrete(pg);
+    await pg.waitForTimeout(2000);
+    const n = await compteListe(pg, mobile);
+    verifier(n === BASE_ATTENDUE && chemin(pg) === '/?loyer=1200', `rétabli : liste ${n} communes, adresse ${chemin(pg)}`);
+    verifier((await fetchs(pg, 'vie-locale.json')).length === 2, `2 demandes en tout (${(await fetchs(pg, 'vie-locale.json')).length})`);
+    verifier(erreurs.length === 0, `erreurs de page : ${erreurs.join(' | ') || 'aucune'}`);
+    await contexte.close();
+  }
+}
+
+try {
+  await parcours('1440x900', { viewport: { width: 1440, height: 900 } }, false);
+  await parcours('390x844', { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 }, true);
+} catch (e) {
+  journal(`\nARRÊT DU SCRIPT : ${e?.stack ?? e}`);
+  echecs.push(`arrêt du script : ${e?.message ?? e}`);
+} finally {
+  await navigateur.close();
+  journal(`\n${echecs.length ? `ÉCHECS : ${echecs.length}\n- ${echecs.join('\n- ')}` : 'Toutes les vérifications passent.'}`);
+  writeFileSync(SORTIE, lignes.join('\n') + '\n');
+}
+process.exit(echecs.length ? 1 : 0);

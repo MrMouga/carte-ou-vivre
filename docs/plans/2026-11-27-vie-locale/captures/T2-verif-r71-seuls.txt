@@ -1,0 +1,18 @@
+# Les tests « R71 … » de tests/e2e/vie-locale.spec.ts lancés seuls, aux deux largeurs — HEAD 231520a — 2026-12-01 23:16:52 — charge { 11.45 11.57 10.72 }
+# commande : npx playwright test tests/e2e/vie-locale.spec.ts -g 'R71'
+
+Running 10 tests using 2 workers
+
+  ✓   2 [bureau] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (4.3s)
+  ✓   1 [bureau] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (5.0s)
+  ✓   4 [bureau] › tests/e2e/vie-locale.spec.ts:201:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (2.1s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (3.0s)
+  ✓   5 [bureau] › tests/e2e/vie-locale.spec.ts:225:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (1.6s)
+  ✓   6 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (4.5s)
+  ✓   7 [mobile] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (4.8s)
+  ✓   8 [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (2.1s)
+  ✓  10 [mobile] › tests/e2e/vie-locale.spec.ts:225:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (1.2s)
+  ✓   9 [mobile] › tests/e2e/vie-locale.spec.ts:201:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (2.0s)
+
+  10 passed (18.8s)
+# code de sortie : 0

@@ -1,0 +1,13 @@
+ok 1 : la fixture a bien six communes, codes 99001, 99002, 99003, 99004, 99005, 99006
+{"codes":["99001","99002","99003","99004","99005","99006"],"commerces":[90,100,100,60,100,65],"restaurants":[12,400,9800,2,60,3],"services":[85,100,100,40,100,95],"culture":[83,100,100,36,95,78],"soins":[67,95,91,36,74,null],"age":[434,379,405,478,420,396],"age_france":420}
+ok 2 : clés dans l'ordre du plan : codes, commerces, restaurants, services, culture, soins, age, age_france
+ok 3 : age_france = 420
+ok 4 : les six communes, par code INSEE : Portmer 90 / 12 / 85 / 83 / 67 / âge 434 ; Rhinval soins null ; Quaibleu âge 420 ; Grandeville âge 379 (37,9 × 10 en flottant = 379)
+ok 5 : âges : des dixièmes entiers
+ok 6 : lireVieLocale relit les mêmes valeurs ; une commune absente n'a rien
+ok 7 : communes sans vie_locale : null dans les six colonnes, age_france 420, fichier lisible par la page
+ok 8 : jeu mélangé : valeurs pour la seule commune qui porte vie_locale
+ok 9 : variante « cas sûrs » : six null pour Terrebasse
+ok 10 : note non entière refusée
+
+10 vérifications, toutes passent.

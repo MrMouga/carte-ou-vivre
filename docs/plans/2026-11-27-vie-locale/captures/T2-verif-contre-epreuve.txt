@@ -1,0 +1,373 @@
+# Vérification de la tâche 2 de vie-locale — contrôles git et contre-épreuve — 2026-12-01 23:19:13 — HEAD 231520a, depuis 5472dbd
+
+## 1. git log --oneline 5472dbd..HEAD
+231520a feat(vie-locale): tâche 2 — rapport, heure de fin corrigée
+8da1e08 feat(vie-locale): tâche 2 — rapport de la tâche
+c6854de feat(vie-locale): tâche 2 — la page charge le fichier de la vie locale, dit quand il est indisponible et propose de réessayer ; un lien avec vie= ouvre la liste déjà filtrée
+
+## 1. git status --short (avant mes écritures : ' M docs/journal.md' seul ; ici avec mes sorties T2-verif-*)
+ M docs/journal.md
+?? docs/plans/2026-11-27-vie-locale/captures/T2-verif-build.txt
+?? docs/plans/2026-11-27-vie-locale/captures/T2-verif-npm-test.txt
+?? docs/plans/2026-11-27-vie-locale/captures/T2-verif-typecheck.txt
+
+## 5. git diff --stat 5472dbd..HEAD
+ .../T2-categorie-erreur-1440x900-detail.png        | Bin 0 -> 15452 bytes
+ .../captures/T2-categorie-erreur-1440x900.jpg      | Bin 0 -> 308166 bytes
+ .../T2-categorie-erreur-390x844-detail.png         | Bin 0 -> 36651 bytes
+ .../captures/T2-categorie-erreur-390x844.jpg       | Bin 0 -> 225890 bytes
+ .../captures/T2-categorie-retablie-1440x900.jpg    | Bin 0 -> 307332 bytes
+ .../captures/T2-categorie-retablie-390x844.jpg     | Bin 0 -> 224302 bytes
+ .../captures/T2-contre-epreuve-filtre.txt          |  66 +++
+ .../2026-11-27-vie-locale/captures/T2-npm-test.txt | 640 +++++++++++++++++++++
+ .../2026-11-27-vie-locale/captures/T2-preuve.mjs   | 176 ++++++
+ .../2026-11-27-vie-locale/captures/T2-preuve.txt   |  63 ++
+ .../captures/T2-rouge-avant-le-code.txt            | 256 +++++++++
+ docs/plans/2026-11-27-vie-locale/mesure-tache-0.md |  17 +
+ docs/plans/2026-11-27-vie-locale/taches/T2.md      |  86 +++
+ ...le-les-demandes-a-l-ouverture-dans-les-tests.md |   8 +
+ docs/solutions/README.md                           |   1 +
+ src/App.tsx                                        |  50 +-
+ src/ui/FicheServices.tsx                           |  15 +-
+ src/ui/Settings.tsx                                |   8 +-
+ src/ui/VieLocale.tsx                               |  23 +-
+ tests/e2e/lib/carte.ts                             |   8 +
+ tests/e2e/vie-locale.spec.ts                       | 246 ++++++++
+ 21 files changed, 1645 insertions(+), 18 deletions(-)
+
+## 6. git diff --stat --diff-filter=MDR 5472dbd..HEAD -- tests src scripts
+ src/App.tsx              | 50 +++++++++++++++++++++++++++++++++++++++---------
+ src/ui/FicheServices.tsx | 15 ++++++++++++---
+ src/ui/Settings.tsx      |  8 ++++++--
+ src/ui/VieLocale.tsx     | 23 ++++++++++++++++++----
+ tests/e2e/lib/carte.ts   |  8 ++++++++
+ 5 files changed, 86 insertions(+), 18 deletions(-)
+
+## 6. fichiers supprimés ou renommés (--diff-filter=DR --name-status)
+(fin de liste)
+
+## 6. .skip / .only / .fixme ajoutés dans tests, src, scripts
+grep : code 1 (1 = rien)
+
+## 7. git diff --quiet 5472dbd..HEAD -- public/data/services.json scripts/data/services.py scripts/data/services-extrait.sql docs/specs
+code 0
+## 7. git diff --quiet 5472dbd..HEAD -- docs/specs/2026-11-27-vie-locale/acceptance.json
+code 0
+## 7. git diff --quiet HEAD -- docs/specs public scripts src tests (arbre de travail = HEAD)
+code 0
+## rapport : git diff --quiet 5472dbd..HEAD -- src/domain src/ui/Services.tsx scripts/data public/data docs/specs plan.md progress.md
+code 0
+
+## 9 (1). git diff 5472dbd..HEAD -- tests/e2e/lib/carte.ts | grep '^-[^-]'
+grep : code 1 (1 = aucune ligne retirée)
+git diff --numstat : 8	0	tests/e2e/lib/carte.ts
+
+## 9 (1). lignes ajoutées à carte.ts
++import { ecrireVieLocale, type ValeursVieFixture } from '../../../src/domain/vieLocale';
++// Vie locale (spec vie-locale, plan « Fixtures », accord du plan pour ce fichier : ajout seulement) : servie à tous les
++// jeux, écrite par la fonction d'écriture de la page ; les six valeurs sont prises dans les seules communes du jeu qui
++// portent `vie_locale` (jeux de tests/e2e/vie-locale.spec.ts) ; les autres n'ont aucun chiffre. Âges en années dans la
++// fixture, écrits en dixièmes ; âge moyen des Français : 42,0 (`age_france` 420).
++export const vieLocaleJson = ({ items }: Jeu) =>
++  ecrireVieLocale(items.map((it) => ('vie_locale' in it ? { code: it.code_insee, valeurs: it.vie_locale as ValeursVieFixture } : { code: it.code_insee })));
++  await page.route('**/data/vie-locale.json', (r) => r.fulfill({ json: vieLocaleJson(jeu) }));
+
+## 9 (4). git diff 5472dbd..HEAD -- src | grep -n 'role="status"\|aria-live'
+grep : code 1 (1 = rien)
+## 9 (4). « Chargement de la vie locale » dans src et tests
+grep : code 1 (1 = absent)
+## 9 (4). role= et aria- ajoutés dans src
+grep : code 1 (1 = aucun)
+
+## 9 (5). emplois de TempsIndisponibles
+src/ui/VieLocale.tsx:7:import { TempsIndisponibles } from './FicheServices';
+src/ui/VieLocale.tsx:51:      {fichier === 'erreur' && <TempsIndisponibles texte="Vie locale indisponible." onReessayer={onReessayer} focusApres={titre} />}
+src/ui/Services.tsx:19:import { TempsIndisponibles } from './FicheServices';
+src/ui/Services.tsx:145:      {erreur && <TempsIndisponibles onReessayer={onReessayer} focusApres={titre} />}
+src/ui/FicheServices.tsx:20:export function TempsIndisponibles({
+src/ui/FicheServices.tsx:62:      {temps.etat === 'erreur' && <TempsIndisponibles onReessayer={onReessayer} focusApres={titre} />}
+
+## 9 (5). « Temps des services indisponibles. » dans src
+src/ui/FicheServices.tsx:21:  texte = 'Temps des services indisponibles.',
+
+## 9 (6). src/App.tsx, vie locale
+58:const chargerVie = () => lire<VieLocaleJson>('/data/vie-locale.json').then(lireVieLocale);
+74:    avecVie ? chargerVie() : undefined,
+119:  const [vieOuverture] = useState(() => new URLSearchParams(location.search).has('vie'));
+120:  const [vie, setVie] = useState<EtatVieLocale>({ etat: 'chargement' });
+126:    avecDelai(charger(servicesOuverture, vieOuverture), DELAI_DONNEES_MS).then(
+131:        if (d.vie) setVie({ etat: 'pret', vie: d.vie });
+140:  }, [essai, servicesOuverture, vieOuverture]);
+145:  const [essaiServices, setEssaiServices] = useState(0);
+146:  const reessayerServices = () => setEssaiServices((n) => n + 1);
+147:  const tempsPrets = temps.etat === 'pret';
+149:    if (!prete || tempsPrets) return;
+159:  }, [prete, tempsPrets, essaiServices]);
+164:  const [essaiVie, setEssaiVie] = useState(0);
+165:  const reessayerVie = () => setEssaiVie((n) => n + 1);
+166:  const viePrete = vie.etat === 'pret';
+168:    if (!prete || viePrete) return;
+170:    setVie({ etat: 'chargement' });
+171:    avecDelai(chargerVie(), DELAI_DONNEES_MS).then(
+172:      (v) => !annule && setVie({ etat: 'pret', vie: v }),
+173:      () => !annule && setVie({ etat: 'erreur' }),
+178:  }, [prete, viePrete, essaiVie]);
+303:  const tempsFiltre = temps.etat === 'pret' && reglages.services ? temps.services : undefined;
+305:  const vieFiltre = vie.etat === 'pret' && reglages.vie ? vie.vie : undefined;
+307:    () => (donnees ? evaluer(donnees.communes, reglages, proches.prets, prix, donnees.emploi, tempsFiltre, vieFiltre) : null),
+308:    [donnees, reglages, proches.prets, prix, tempsFiltre, vieFiltre],
+360:      onReessayerVie={reessayerVie}
+382:        onReessayer={reessayerServices}
+398:        onReessayerServices={reessayerServices}
+
+## 9 (6). qui écrit le champ vie des réglages (hors tests)
+src/App.tsx:77:  return { communes, reperes: r.reperes, emploi: lireEmploi(e, communes, r.reperes), services: s, vie: v };
+src/App.tsx:131:        if (d.vie) setVie({ etat: 'pret', vie: d.vie });
+src/App.tsx:172:      (v) => !annule && setVie({ etat: 'pret', vie: v }),
+src/domain/url.ts:131:  const vie: ReglageVie = {};
+src/domain/url.ts:169:    ...(vie ? { vie } : {}),
+src/domain/vieLocale.ts:83:export type EtatVieLocale = { etat: 'chargement' } | { etat: 'erreur' } | { etat: 'pret'; vie: VieLocale };
+src/domain/vieLocale.ts:141:export function raisonVie(vie: VieLocale, c: { code: string; population: number | null }, { cle, niveau }: FiltreVie): RaisonVie | null {
+src/domain/vieLocale.ts:189:export function lignesVie(vie: VieLocale, c: { code: string }): { cle: CleVie; libelle: string; valeur: string }[] {
+
+## 4. fichiers de preuve du constructeur (date, taille)
+2026-12-01 22:27:19  15452  T2-categorie-erreur-1440x900-detail.png
+2026-12-01 22:27:19  308166  T2-categorie-erreur-1440x900.jpg
+2026-12-01 22:27:19  36651  T2-categorie-erreur-390x844-detail.png
+2026-12-01 22:27:19  225890  T2-categorie-erreur-390x844.jpg
+2026-12-01 22:27:19  307332  T2-categorie-retablie-1440x900.jpg
+2026-12-01 22:27:19  224302  T2-categorie-retablie-390x844.jpg
+2026-12-01 22:27:20  5215  T2-contre-epreuve-filtre.txt
+2026-12-01 22:50:23  135902  T2-npm-test.txt
+2026-12-01 22:25:30  12171  T2-preuve.mjs
+2026-12-01 22:27:19  4072  T2-preuve.txt
+2026-12-01 22:27:20  16904  T2-rouge-avant-le-code.txt
+2026-12-01 22:27:19  15452  T2-categorie-erreur-1440x900-detail.png
+2026-12-01 22:27:19  308166  T2-categorie-erreur-1440x900.jpg
+2026-12-01 22:27:19  36651  T2-categorie-erreur-390x844-detail.png
+2026-12-01 22:27:19  225890  T2-categorie-erreur-390x844.jpg
+2026-12-01 22:27:19  307332  T2-categorie-retablie-1440x900.jpg
+2026-12-01 22:27:19  224302  T2-categorie-retablie-390x844.jpg
+
+## dates des fichiers de code et de tests de la tâche
+2026-12-01 22:15:31  src/App.tsx
+2026-12-01 22:13:34  src/ui/FicheServices.tsx
+2026-12-01 22:13:37  src/ui/Settings.tsx
+2026-12-01 22:13:39  src/ui/VieLocale.tsx
+2026-12-01 22:10:12  tests/e2e/lib/carte.ts
+2026-12-01 22:14:43  tests/e2e/vie-locale.spec.ts
+
+## 9 (2). Script jetable ecrire-vie-locale.mjs (hors du dépôt) : sortie
+communes de la fixture : 99001 Portmer, 99002 Grandeville, 99003 Montcher, 99004 Terrebasse, 99005 Quaibleu, 99006 Rhinval
+{"codes":["99001","99002","99003","99004","99005","99006"],"commerces":[90,100,100,60,100,65],"restaurants":[12,400,9800,2,60,3],"services":[85,100,100,40,100,95],"culture":[83,100,100,36,95,78],"soins":[67,95,91,36,74,null],"age":[434,379,405,478,420,396],"age_france":420}
+ok : six communes, Portmer {"commerces":90,"restaurants":12,"services":85,"culture":83,"soins":67,"age":434} ; Rhinval soins null ; age_france 420
+{"codes":["99001","99002"],"commerces":[null,null],"restaurants":[null,null],"services":[null,null],"culture":[null,null],"soins":[null,null],"age":[null,null],"age_france":420}
+ok : sans vie_locale, null partout, age_france 420
+ok : variante cas sûrs, six null
+ok : relu par lireVieLocale
+lireAdresse non importable par node seul (imports sans extension) : contrôle fait autrement
+
+## 9 (2). Test jetable vie-fixture.jetable.ts (hors du dépôt), lancé par : npx playwright test -c <scratchpad>/jetable/pw/playwright.config.mjs --tsconfig tsconfig.json — sortie
+
+Running 8 tests using 1 worker
+
+5 communes : 5 codes ; clés codes, commerces, restaurants, services, culture, soins, age, age_france ; age_france 420
+  ✓  1 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:19:3 › vieLocaleJson, jeu « 5 communes » : un fichier servi, null partout, age_france 420 (13ms)
+métropole : 7 codes ; clés codes, commerces, restaurants, services, culture, soins, age, age_france ; age_france 420
+  ✓  2 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:19:3 › vieLocaleJson, jeu « métropole » : un fichier servi, null partout, age_france 420 (6ms)
+D tous biens : 6 codes ; clés codes, commerces, restaurants, services, culture, soins, age, age_france ; age_france 420
+  ✓  3 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:19:3 › vieLocaleJson, jeu « D tous biens » : un fichier servi, null partout, age_france 420 (2ms)
+6 communes sans vie_locale : 6 codes ; clés codes, commerces, restaurants, services, culture, soins, age, age_france ; age_france 420
+  ✓  4 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:19:3 › vieLocaleJson, jeu « 6 communes sans vie_locale » : un fichier servi, null partout, age_france 420 (3ms)
+{"codes":["99001","99002","99003","99004","99005","99006"],"commerces":[90,100,100,60,100,65],"restaurants":[12,400,9800,2,60,3],"services":[85,100,100,40,100,95],"culture":[83,100,100,36,95,78],"soins":[67,95,91,36,74,null],"age":[434,379,405,478,420,396],"age_france":420}
+  ✓  5 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:31:1 › vieLocaleJson, jeu « 6 communes · vie locale » : les valeurs de la fixture, âges en dixièmes entiers (7ms)
+{"codes":["99001","99002","99003","99004","99005","99006"],"commerces":[90,null,100,null,100,null],"restaurants":[12,null,9800,null,60,null],"services":[85,null,100,null,100,null],"culture":[83,null,100,null,95,null],"soins":[67,null,91,null,74,null],"age":[434,null,405,null,420,null],"age_france":420}
+  ✓  6 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:45:1 › vieLocaleJson, jeu mêlé : seules les communes qui portent vie_locale ont des valeurs (1ms)
+  ✓  7 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:59:1 › variante « cas sûrs » : Terrebasse population 0, six null (0ms)
+?vie=commerces:75                  vie = {"commerces":75} · filtres : 1 · adresse réécrite : /?loyer=1200&vie=commerces:75
+?vie=zzz:10                        vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=                              vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie                               vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=commerces:74                  vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=commerces:75,age:42           vie = {"commerces":75,"age":42} · filtres : 2 · adresse réécrite : /?loyer=1200&vie=commerces:75,age:42
+?vie=commerces:075                 vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?loyer=1200                        vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=age:42:1                      vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=commerces:75,commerces:30     vie = {"commerces":75} · filtres : 1 · adresse réécrite : /?loyer=1200&vie=commerces:75
+?vie=,,                            vie = undefined · filtres : 0 · adresse réécrite : /?loyer=1200
+?vie=restaurants:10,soins:1        vie = {"restaurants":10} · filtres : 1 · adresse réécrite : /?loyer=1200&vie=restaurants:10
+  ✓  8 <scratchpad>/jetable/pw/vie-fixture.jetable.ts:67:1 › contrôle 6 : `reglages.vie` présent si et seulement si une ligne filtre (lireAdresse) (6ms)
+
+  8 passed (1.1s)
+
+## 9 (3). Recompte indépendant recompte.py (hors du dépôt) : sortie
+communes : 34746 · codes de vie-locale.json : 34746 · age_france : 420
+clés de vie-locale.json : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+/?loyer=1200 : 34674 communes
+/?loyer=1200&vie=commerces:75 : 4426 communes ; 30248 écartées
+dont population 0 dans la base : 6 ; sans chiffre de commerces dans la base : 6
+toutes les valeurs sont des entiers positifs ou null
+
+==================================================================================================
+## Source : ecrire-vie-locale.mjs
+// Script jetable du vérificateur (hors du dépôt) : appelle ecrireVieLocale et lireVieLocale de la page sur les six
+// communes de la fixture de acceptance.json. Lecture seule du dépôt.
+import { readFileSync } from 'node:fs';
+import assert from 'node:assert/strict';
+const R = '/Users/mouga/git-repository/carte-ou-vivre';
+const { ecrireVieLocale, lireVieLocale, CLES_VIE, filtresVie } = await import(`${R}/src/domain/vieLocale.ts`);
+const acc = JSON.parse(readFileSync(`${R}/docs/specs/2026-11-27-vie-locale/acceptance.json`, 'utf8'));
+const items = acc.fixture.items;
+console.log('communes de la fixture :', items.map((i) => `${i.code_insee} ${i.nom}`).join(', '));
+// Comme vieLocaleJson de carte.ts : valeurs seulement pour les communes qui portent vie_locale.
+const json = ecrireVieLocale(items.map((it) => ('vie_locale' in it ? { code: it.code_insee, valeurs: it.vie_locale } : { code: it.code_insee })));
+console.log(JSON.stringify(json));
+assert.deepEqual(Object.keys(json), ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']);
+assert.equal(json.age_france, 420);
+const i = (code) => json.codes.indexOf(code);
+const ligne = (code) => Object.fromEntries(CLES_VIE.map((c) => [c, json[c][i(code)]]));
+assert.deepEqual(ligne('99001'), { commerces: 90, restaurants: 12, services: 85, culture: 83, soins: 67, age: 434 });
+assert.deepEqual(ligne('99002'), { commerces: 100, restaurants: 400, services: 100, culture: 100, soins: 95, age: 379 });
+assert.deepEqual(ligne('99003'), { commerces: 100, restaurants: 9800, services: 100, culture: 100, soins: 91, age: 405 });
+assert.deepEqual(ligne('99004'), { commerces: 60, restaurants: 2, services: 40, culture: 36, soins: 36, age: 478 });
+assert.deepEqual(ligne('99005'), { commerces: 100, restaurants: 60, services: 100, culture: 95, soins: 74, age: 420 });
+assert.deepEqual(ligne('99006'), { commerces: 65, restaurants: 3, services: 95, culture: 78, soins: null, age: 396 });
+for (const c of json.age) assert.ok(c === null || Number.isInteger(c), `âge non entier : ${c}`);
+console.log('ok : six communes, Portmer', JSON.stringify(ligne('99001')), '; Rhinval soins', ligne('99006').soins, '; age_france', json.age_france);
+// Communes sans vie_locale (les autres jeux) : null partout.
+const sans = ecrireVieLocale([{ code: '99001' }, { code: '99002' }]);
+console.log(JSON.stringify(sans));
+for (const c of CLES_VIE) assert.deepEqual(sans[c], [null, null]);
+assert.equal(sans.age_france, 420);
+console.log('ok : sans vie_locale, null partout, age_france 420');
+// Variante « cas sûrs » : Terrebasse population 0, six null.
+const v = acc.fixture.variante_cas_surs.D.vie_locale;
+const cs = ecrireVieLocale([{ code: '99004', valeurs: v }]);
+for (const c of CLES_VIE) assert.deepEqual(cs[c], [null]);
+console.log('ok : variante cas sûrs, six null');
+// Relu par la page : la jointure par code, mêmes valeurs.
+const lu = lireVieLocale(json);
+assert.equal(lu.ageFrance, 420);
+assert.deepEqual(lu.valeurs.get('99001'), { commerces: 90, restaurants: 12, services: 85, culture: 83, soins: 67, age: 434 });
+assert.equal(lu.valeurs.get('99006').soins, null);
+assert.equal(lu.valeurs.get('00000'), undefined);
+console.log('ok : relu par lireVieLocale');
+// reglages.vie présent <=> au moins un filtre (pour le contrôle 6) : sur des adresses.
+const { lireAdresse } = await import(`${R}/src/domain/url.ts`).catch((e) => ({ erreur: e }));
+if (lireAdresse) {
+  for (const s of ['?vie=commerces:75', '?vie=zzz:10', '?vie=', '?vie=commerces:74', '?vie=commerces:75,age:42', '?vie=commerces:075', '?loyer=1200', '?vie=age:42:1', '?vie=commerces:75,commerces:30']) {
+    const r = lireAdresse(s);
+    console.log(s.padEnd(34), 'vie =', JSON.stringify(r.vie), '· filtres :', filtresVie(r.vie).length, '· égal :', !!r.vie === filtresVie(r.vie).length > 0);
+    assert.equal(!!r.vie, filtresVie(r.vie).length > 0);
+  }
+  console.log('ok : reglages.vie présent <=> au moins une ligne filtre (lireAdresse)');
+} else console.log('lireAdresse non importable par node seul (imports sans extension) : contrôle fait autrement');
+
+==================================================================================================
+## Source : pw/playwright.config.mjs
+// Config jetable du vérificateur (hors du dépôt) : aucun serveur, aucun navigateur ; sert seulement à charger les modules
+// TypeScript du dépôt (tests/e2e/lib/carte.ts et src/domain) comme le fait Playwright.
+export default { testDir: '.', testMatch: '*.jetable.ts', reporter: 'list', workers: 1, outputDir: './resultats' };
+## Source : pw/package.json
+{ "name": "jetable-verif-t2", "private": true, "type": "module" }
+
+## Source : pw/vie-fixture.jetable.ts
+// Test jetable du vérificateur de la tâche 2 de vie-locale (hors du dépôt, lecture seule du dépôt).
+import { expect, test } from '/Users/mouga/git-repository/carte-ou-vivre/node_modules/@playwright/test/index.mjs';
+import cadreDeVie from '/Users/mouga/git-repository/carte-ou-vivre/docs/specs/2026-10-14-cadre-de-vie/acceptance.json' with { type: 'json' };
+import services from '/Users/mouga/git-repository/carte-ou-vivre/docs/specs/2026-11-23-services/acceptance.json' with { type: 'json' };
+import vieLocale from '/Users/mouga/git-repository/carte-ou-vivre/docs/specs/2026-11-27-vie-locale/acceptance.json' with { type: 'json' };
+import { D_TOUS_BIENS, FIXTURE, METROPOLE, vieLocaleJson, type Jeu } from '/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte';
+import { ecrireAdresse, lireAdresse, lirePrix } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/url';
+import { CLES_VIE, filtresVie, lireVieLocale } from '/Users/mouga/git-repository/carte-ou-vivre/src/domain/vieLocale';
+
+const tempsParCode = new Map(services.fixture.items.map((it) => [it.code_insee, { temps_services: it.temps_services, ile_sans_pont: it.ile_sans_pont }]));
+const vieParCode = new Map(vieLocale.fixture.items.map((it) => [it.code_insee, { vie_locale: it.vie_locale }]));
+const SIX_VIE = {
+  items: cadreDeVie.fixture.items.map((it) => ({ ...it, ...tempsParCode.get(it.code_insee), ...vieParCode.get(it.code_insee) })),
+  tuiles: new URL('file:///nulle-part/'),
+} as unknown as Jeu;
+const ligne = (json: ReturnType<typeof vieLocaleJson>, code: string) => Object.fromEntries(CLES_VIE.map((c) => [c, json[c][json.codes.indexOf(code)]]));
+
+for (const [nom, jeu] of Object.entries({ '5 communes': FIXTURE, 'métropole': METROPOLE, 'D tous biens': D_TOUS_BIENS, '6 communes sans vie_locale': { ...SIX_VIE, items: cadreDeVie.fixture.items } as unknown as Jeu })) {
+  test(`vieLocaleJson, jeu « ${nom} » : un fichier servi, null partout, age_france 420`, () => {
+    const json = vieLocaleJson(jeu);
+    console.log(`${nom} : ${json.codes.length} codes ; clés ${Object.keys(json).join(', ')} ; age_france ${json.age_france}`);
+    expect(Object.keys(json)).toEqual(['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']);
+    expect(json.codes).toEqual(jeu.items.map((it) => it.code_insee));
+    expect(json.codes.length).toBeGreaterThan(0);
+    for (const c of CLES_VIE) expect(json[c].every((v) => v === null) && json[c].length === json.codes.length).toBe(true);
+    expect(json.age_france).toBe(420);
+    expect(lireVieLocale(json).ageFrance).toBe(420); // lisible par la page
+  });
+}
+
+test('vieLocaleJson, jeu « 6 communes · vie locale » : les valeurs de la fixture, âges en dixièmes entiers', () => {
+  const json = vieLocaleJson(SIX_VIE);
+  console.log(JSON.stringify(json));
+  expect(json.codes).toEqual(['99001', '99002', '99003', '99004', '99005', '99006']);
+  expect(ligne(json, '99001')).toEqual({ commerces: 90, restaurants: 12, services: 85, culture: 83, soins: 67, age: 434 });
+  expect(ligne(json, '99002')).toEqual({ commerces: 100, restaurants: 400, services: 100, culture: 100, soins: 95, age: 379 });
+  expect(ligne(json, '99003')).toEqual({ commerces: 100, restaurants: 9800, services: 100, culture: 100, soins: 91, age: 405 });
+  expect(ligne(json, '99004')).toEqual({ commerces: 60, restaurants: 2, services: 40, culture: 36, soins: 36, age: 478 });
+  expect(ligne(json, '99005')).toEqual({ commerces: 100, restaurants: 60, services: 100, culture: 95, soins: 74, age: 420 });
+  expect(ligne(json, '99006')).toEqual({ commerces: 65, restaurants: 3, services: 95, culture: 78, soins: null, age: 396 });
+  expect(json.age.every((a) => a === null || Number.isInteger(a))).toBe(true);
+  expect(json.age_france).toBe(420);
+});
+
+test('vieLocaleJson, jeu mêlé : seules les communes qui portent vie_locale ont des valeurs', () => {
+  const items = SIX_VIE.items.map((it, i) => {
+    if (i % 2 === 0) return it;
+    const { vie_locale: _, ...sans } = it as unknown as Record<string, unknown>;
+    return sans;
+  });
+  const json = vieLocaleJson({ ...SIX_VIE, items } as unknown as Jeu);
+  console.log(JSON.stringify(json));
+  expect(ligne(json, '99001')).toEqual({ commerces: 90, restaurants: 12, services: 85, culture: 83, soins: 67, age: 434 });
+  expect(ligne(json, '99002')).toEqual({ commerces: null, restaurants: null, services: null, culture: null, soins: null, age: null });
+  expect(ligne(json, '99003').age).toBe(405);
+  expect(ligne(json, '99004').commerces).toBeNull();
+});
+
+test('variante « cas sûrs » : Terrebasse population 0, six null', () => {
+  const v = vieLocale.fixture.variante_cas_surs.D.vie_locale;
+  const items = SIX_VIE.items.map((it) => (it.code_insee === '99004' ? { ...it, population: 0, vie_locale: v } : it));
+  const json = vieLocaleJson({ ...SIX_VIE, items } as unknown as Jeu);
+  expect(ligne(json, '99004')).toEqual({ commerces: null, restaurants: null, services: null, culture: null, soins: null, age: null });
+  expect(ligne(json, '99001').age).toBe(434);
+});
+
+test('contrôle 6 : `reglages.vie` présent si et seulement si une ligne filtre (lireAdresse)', () => {
+  for (const s of ['?vie=commerces:75', '?vie=zzz:10', '?vie=', '?vie', '?vie=commerces:74', '?vie=commerces:75,age:42', '?vie=commerces:075', '?loyer=1200', '?vie=age:42:1', '?vie=commerces:75,commerces:30', '?vie=,,', '?vie=restaurants:10,soins:1']) {
+    const r = lireAdresse(s);
+    console.log(s.padEnd(34), 'vie =', JSON.stringify(r.vie), '· filtres :', filtresVie(r.vie).length, '· adresse réécrite :', ecrireAdresse(r, lirePrix(s)));
+    expect(!!r.vie).toBe(filtresVie(r.vie).length > 0);
+  }
+});
+
+==================================================================================================
+## Source : recompte.py
+# Script jetable du vérificateur (hors du dépôt) : recompte indépendant sur les fichiers servis, sans le code de la page.
+# /?loyer=1200 : loyer d'appartement pour 52 m², arrondi comme Math.round, au plus 1 200 € ; puis vie=commerces:75 (R68) :
+# population 0 ne passe jamais ; sans chiffre passe ; note >= 75 passe. Jointure par code INSEE.
+import json, math, sys
+R = '/Users/mouga/git-repository/carte-ou-vivre/public/data/'
+c = json.load(open(R + 'communes.json'))
+v = json.load(open(R + 'vie-locale.json'))
+ch = c['champs']
+i_code, i_pop, i_loyer = ch.index('code'), ch.index('population'), ch.index('loyer_m2')
+print('communes :', len(c['communes']), '· codes de vie-locale.json :', len(v['codes']), '· age_france :', v['age_france'])
+print('clés de vie-locale.json :', list(v.keys()))
+assert [l[i_code] for l in c['communes']] == v['codes'], 'codes dans un autre ordre que communes.json'
+commerces = dict(zip(v['codes'], v['commerces']))
+base = [l for l in c['communes'] if l[i_loyer] is None or math.floor(l[i_loyer] * 52 + 0.5) <= 1200]
+filtre = [l for l in base if l[i_pop] != 0 and (commerces.get(l[i_code]) is None or commerces[l[i_code]] >= 75)]
+print('/?loyer=1200 :', len(base), 'communes')
+print('/?loyer=1200&vie=commerces:75 :', len(filtre), 'communes ;', len(base) - len(filtre), 'écartées')
+print('dont population 0 dans la base :', sum(1 for l in base if l[i_pop] == 0), '; sans chiffre de commerces dans la base :', sum(1 for l in base if commerces.get(l[i_code]) is None))
+for k in ('commerces', 'restaurants', 'services', 'culture', 'soins', 'age'):
+    col = v[k]
+    assert len(col) == len(v['codes'])
+    assert all(x is None or (isinstance(x, int) and not isinstance(x, bool) and x >= 0) for x in col), k
+print('toutes les valeurs sont des entiers positifs ou null')

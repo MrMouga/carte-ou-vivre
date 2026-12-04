@@ -1,0 +1,17 @@
+communes.json   : 3312146 octets, sha256 f66894051e5813c2
+vie-locale.json : 872529 octets, sha256 b9c78f327f33b9b8
+clés de vie-locale.json, dans l'ordre : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+communes : 34746 ; codes de vie-locale.json : 34746 ; codes distincts : 34746 ; age_france : 420
+mêmes codes, même ordre que communes.json : True ; mêmes ensembles : True
+  commerces  :     6 null ; min 0 ; max 100
+  restaurants:     6 null ; min 0 ; max 12553
+  services   :     6 null ; min 0 ; max 100
+  culture    :    10 null ; min 0 ; max 100
+  soins      :    13 null ; min 3 ; max 100
+  age        :     6 null ; min 283 ; max 736
+/?loyer=1200 (décimal exact)            : 34674 communes ; (flottants) : 34674
+/?loyer=1200&vie=commerces:75 (décimal) : 4426 communes ; (flottants) : 4426 ; écartées : 30248
+  sans loyer dans la base : 0 ; population 0 dans la base : 6 ; population null : 0
+  dans le filtre : note >= 75 : 4426 ; sans chiffre (passent) : 0
+  toutes communes, note de commerces >= 75 : 4490 ; = 75 exactement : 1297 ; = 74 : 0
+# recompte à part, /?loyer=1200&mairie=gauche (mairies.json et nuances.json, par code INSEE) : 748 communes ; toutes communes à gauche : 760
