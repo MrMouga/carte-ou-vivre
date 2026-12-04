@@ -28,6 +28,7 @@ Tâche 2 : faite — commits c6854de..231520a — preuve : trois suites entière
   Les 2 rouges du premier passage du vérificateur 1 (`safari.spec.ts:6`, `services.spec.ts:49` AC-6 : carte pas prête en 5 s) : attribués à la machine (charge 11,5, un agent en parallèle), verts seuls trois fois et verts dans trois autres suites entières ; la tâche ne demande le fichier qu'une fois la carte prête.
   Tests existants modifiés : aucun (`tests/e2e/lib/carte.ts` : 8 lignes ajoutées, 0 changée, accord du plan ; `tests/e2e/vie-locale.spec.ts` nouveau).
   À porter : (tâche 3) clé des raisons dans `src/ui/Fiche.tsx` ; (tâche 4) **ne pas mettre en ligne avant** : un lien `vie=commerces:75` filtre maintenant la liste sans pastille visible.
+Tâche 3 : lancée le 2026-12-04 à 22:40 (constructeur, puis vérificateur neuf, l'un après l'autre, aucun agent en parallèle), depuis le commit 248edce. Reprise si coupure : `git status` et `git log 248edce..HEAD` ; rapports attendus taches/T3.md puis taches/T3-verification.md ; si le constructeur a fini et que le vérificateur a été coupé, relancer le seul vérificateur. Condition d'arrêt de la tâche : plus de 350 px ajoutés à 390 px, ou un libellé de case coupé à 375 px → retour à Vincent.
 
 ## Décisions prises à la place de Vincent
 - (2, constructeur) *Décidé par Claude* : pendant le chargement du fichier, la catégorie « Vie locale » n'affiche rien de plus (pas de « Chargement… ») : R71 ne donne cette phrase qu'à la fiche. Coût si c'est faux : une ligne de texte à ajouter.
