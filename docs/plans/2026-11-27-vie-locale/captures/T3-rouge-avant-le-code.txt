@@ -1,0 +1,466 @@
+
+Running 22 tests using 2 workers
+
+  ✓   2 [bureau] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (4.4s)
+  ✓   1 [bureau] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (5.0s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (3.3s)
+  ✓   4 [bureau] › tests/e2e/vie-locale.spec.ts:201:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (2.9s)
+  ✓   5 [bureau] › tests/e2e/vie-locale.spec.ts:225:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (1.7s)
+  ✘   6 [bureau] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » (1.6s)
+  ✘   7 [bureau] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » (6.2s)
+  ✘   8 [bureau] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 (8.4s)
+  ✘   9 [bureau] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent (4.1s)
+[WebServer] 10:40:44 PM [vite] (client) [console.error] Encountered two children with the same key, `vie`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+  ✘  10 [bureau] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) (9.4s)
+  ✘  11 [bureau] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes (6.4s)
+  ✘  12 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (6.0s)
+  ✓  13 [mobile] › tests/e2e/vie-locale.spec.ts:122:1 › R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale indisponible. » et « Réessayer » sous son titre ; la mairie et « Services » marchent ; « Réessayer » relance lui seul et rend le focus au titre (9.2s)
+  ✓  14 [mobile] › tests/e2e/vie-locale.spec.ts:173:1 › R71 : avec vie=commerces:75 dans l’adresse, la page attend le fichier avec les autres données (ni carte ni liste avant) ; la liste arrive directement filtrée, 3 communes (7.7s)
+  ✓  15 [mobile] › tests/e2e/vie-locale.spec.ts:201:1 › R71 : avec `vie` dans l’adresse, même sans entrée valide, le fichier en erreur met la page en erreur (un seul « Réessayer ») ; rétabli, « Réessayer » ouvre la page (2.5s)
+  ✓  16 [mobile] › tests/e2e/vie-locale.spec.ts:225:1 › R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. » à 15 s dans la catégorie (horloge simulée) ; la mairie reste active (1.9s)
+  ✘  17 [mobile] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » (1.5s)
+  ✘  18 [mobile] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » (9.0s)
+  ✘  19 [mobile] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 (6.6s)
+  ✘  20 [mobile] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent (3.5s)
+[WebServer] 10:41:19 PM [vite] (client) [console.error] Encountered two children with the same key, `vie`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+[WebServer] 10:41:19 PM [vite] (client) [console.error] Encountered two children with the same key, `vie`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+  ✘  21 [mobile] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) (4.4s)
+  ✘  22 [mobile] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes (8.1s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 26
+    + Received  +  0
+
+    @@ -1,32 +1,6 @@
+      Array [
+    -   "Commerces",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Restaurants",
+    -   "Au moins",
+    -   "1",
+    -   "3",
+    -   "10",
+    -   "Services de proximité",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Culture",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Soins",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Bonne",
+    -   "Âge moyen",
+    -   "Sous",
+    -   "38 ans",
+    -   "42 ans",
+    -   "50 ans",
+        "Mairie élue en 2026",
+        "Gauche",
+        "Divers",
+        "Centre",
+        "Droite",
+
+      297 |   // L'ordre de ce qu'on lit : titre de ligne, titre visible « Au moins » ou « Sous », pastilles ; puis la mairie.
+      298 |   const textes = (await contenu.locator('span, button').allTextContents()).map((t) => nbsp(t).trim());
+    > 299 |   expect(textes).toEqual([
+          |                  ^
+      300 |     'Commerces', 'Limitée', 'Satisfaisante', 'Diversifiée',
+      301 |     'Restaurants', 'Au moins', '1', '3', '10',
+      302 |     'Services de proximité', 'Limitée', 'Satisfaisante', 'Diversifiée',
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:299:18
+
+    Error Context: test-results/vie-locale-AC-1-loyer-1200-d7f25-ête-repliée-«-Peu-importe-»-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » 
+
+    Error: expect(locator).toBeEnabled() failed
+
+    Locator: getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+    Expected: enabled
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeEnabled" getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+
+
+      269 | async function toucher(bouton: Locator) {
+      270 |   await voirCriteres(bouton.page());
+    > 271 |   await expect(bouton).toBeEnabled();
+          |                        ^
+      272 |   await bouton.click();
+      273 | }
+      274 | const fiche = (page: Page) => page.getByRole('region', { name: /\(\w+\)$/ }); // \w : départements 2A et 2B
+        at toucher (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:271:24)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:334:3
+
+    Error Context: test-results/vie-locale-AC-2-loyer-1200-05749-rebasse-repliée-«-1-choix-»-bureau/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+    Expected: "true"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+
+
+      352 |   await ouvrir(page, '/?loyer=1200&vie=commerces:75', { jeu: SIX_VIE });
+      353 |   await voirCriteres(page);
+    > 354 |   await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toHaveAttribute('aria-pressed', 'true');
+          |                                                               ^
+      355 |   await listeEst(page, '3 communes passent tes critères', LISTE_COMMERCES_75);
+      356 |
+      357 |   await toucher(pastilleVie(page, 'Commerces', 'Satisfaisante'));
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:354:63
+
+    Error Context: test-results/vie-locale-AC-3-loyer-1200-ba266-Limitée-»-encore-loyer-1200-bureau/error-context.md
+
+  4) [bureau] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 20
+    + Received  +  1
+
+    - Array [
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    - ]
+    + Array []
+
+      388 |
+      389 |   // En chargement.
+    > 390 |   expect(await inactives()).toEqual(Array(18).fill(true));
+          |                             ^
+      391 |   await expect(caseMairie(page, 'Gauche')).toBeEnabled();
+      392 |   // En erreur.
+      393 |   await v.echouer();
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:390:29
+
+    Error Context: test-results/vie-locale-R71-les-18-past-2867b-chier-reçu-elles-s’activent-bureau/error-context.md
+
+  5) [bureau] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. vie",
+    + ]
+
+      418 |   expect(c).toBeGreaterThanOrEqual(0);
+      419 |   expect(n).toBe(c + 1);
+    > 420 |   expect(erreurs.filter((e) => /same key/.test(e))).toEqual([]);
+          |                                                     ^
+      421 | });
+      422 |
+      423 | // Hors critère (H226, conditions d'arrêt de la tâche 3) : la hauteur que les six lignes ajoutent au panneau du téléphone,
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:420:53
+
+    Error Context: test-results/vie-locale-Fiche-loyer-120-8e486-ent-de-clé-dans-la-console--bureau/error-context.md
+
+  6) [bureau] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:428:3
+
+    Error Context: test-results/vie-locale-H226-à-390-px-l-e214d-le-coupé-ni-sur-deux-lignes-bureau/error-context.md
+
+  7) [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('carte')
+    Expected: "1"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+      24 | const liste = (page: Page) => page.getByRole('region', { name: 'Les 10 premières' });
+      25 | const reglagesZone = (page: Page) => page.getByRole('region', { name: 'Réglages' });
+    > 26 | const prete = (page: Page) => expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+         |                                                                 ^
+      27 | /** Les lignes de la liste, « Rhinval (67) · 52 » (nom et score). */
+      28 | const nomsEtScores = async (page: Page) => (await lignes(page)).map((l) => l.split(' · ').slice(1, 3).join(' · '));
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+        at prete (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:26:65)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:96:9
+
+    Error Context: test-results/vie-locale-R71-sans-vie-da-642ee-ée-ne-change-aucune-annonce-mobile/error-context.md
+
+  8) [mobile] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 26
+    + Received  +  0
+
+    @@ -1,32 +1,6 @@
+      Array [
+    -   "Commerces",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Restaurants",
+    -   "Au moins",
+    -   "1",
+    -   "3",
+    -   "10",
+    -   "Services de proximité",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Culture",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Diversifiée",
+    -   "Soins",
+    -   "Limitée",
+    -   "Satisfaisante",
+    -   "Bonne",
+    -   "Âge moyen",
+    -   "Sous",
+    -   "38 ans",
+    -   "42 ans",
+    -   "50 ans",
+        "Mairie élue en 2026",
+        "Gauche",
+        "Divers",
+        "Centre",
+        "Droite",
+
+      297 |   // L'ordre de ce qu'on lit : titre de ligne, titre visible « Au moins » ou « Sous », pastilles ; puis la mairie.
+      298 |   const textes = (await contenu.locator('span, button').allTextContents()).map((t) => nbsp(t).trim());
+    > 299 |   expect(textes).toEqual([
+          |                  ^
+      300 |     'Commerces', 'Limitée', 'Satisfaisante', 'Diversifiée',
+      301 |     'Restaurants', 'Au moins', '1', '3', '10',
+      302 |     'Services de proximité', 'Limitée', 'Satisfaisante', 'Diversifiée',
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:299:18
+
+    Error Context: test-results/vie-locale-AC-1-loyer-1200-d7f25-ête-repliée-«-Peu-importe-»-mobile/error-context.md
+
+  9) [mobile] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » 
+
+    Error: expect(locator).toBeEnabled() failed
+
+    Locator: getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+    Expected: enabled
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeEnabled" getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+
+
+      269 | async function toucher(bouton: Locator) {
+      270 |   await voirCriteres(bouton.page());
+    > 271 |   await expect(bouton).toBeEnabled();
+          |                        ^
+      272 |   await bouton.click();
+      273 | }
+      274 | const fiche = (page: Page) => page.getByRole('region', { name: /\(\w+\)$/ }); // \w : départements 2A et 2B
+        at toucher (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:271:24)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:334:3
+
+    Error Context: test-results/vie-locale-AC-2-loyer-1200-05749-rebasse-repliée-«-1-choix-»-mobile/error-context.md
+
+  10) [mobile] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:352:3
+
+    Error Context: test-results/vie-locale-AC-3-loyer-1200-ba266-Limitée-»-encore-loyer-1200-mobile/error-context.md
+
+  11) [mobile] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 20
+    + Received  +  1
+
+    - Array [
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    -   true,
+    - ]
+    + Array []
+
+      388 |
+      389 |   // En chargement.
+    > 390 |   expect(await inactives()).toEqual(Array(18).fill(true));
+          |                             ^
+      391 |   await expect(caseMairie(page, 'Gauche')).toBeEnabled();
+      392 |   // En erreur.
+      393 |   await v.echouer();
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:390:29
+
+    Error Context: test-results/vie-locale-R71-les-18-past-2867b-chier-reçu-elles-s’activent-mobile/error-context.md
+
+  12) [mobile] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 4
+
+    - Array []
+    + Array [
+    +   "Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. vie",
+    +   "Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. vie",
+    + ]
+
+      418 |   expect(c).toBeGreaterThanOrEqual(0);
+      419 |   expect(n).toBe(c + 1);
+    > 420 |   expect(erreurs.filter((e) => /same key/.test(e))).toEqual([]);
+          |                                                     ^
+      421 | });
+      422 |
+      423 | // Hors critère (H226, conditions d'arrêt de la tâche 3) : la hauteur que les six lignes ajoutent au panneau du téléphone,
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:420:53
+
+    Error Context: test-results/vie-locale-Fiche-loyer-120-8e486-ent-de-clé-dans-la-console--mobile/error-context.md
+
+  13) [mobile] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes 
+
+    Error: expect(locator).toBeEnabled() failed
+
+    Locator: getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+    Expected: enabled
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeEnabled" getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Réglages' }).getByRole('group', { name: 'Commerces', exact: true }).getByRole('button', { name: 'Diversifiée', exact: true })
+
+
+      428 |   await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+      429 |   await voirCriteres(page);
+    > 430 |   await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toBeEnabled();
+          |                                                               ^
+      431 |   const { contenu } = await categorieVie(page);
+      432 |   const ajoutee = async () => (await reglagesZone(page).getByText('Mairie élue en 2026', { exact: true }).boundingBox())!.y - (await contenu.boundingBox())!.y;
+      433 |   const a390 = await ajoutee();
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:430:63
+
+    Error Context: test-results/vie-locale-H226-à-390-px-l-e214d-le-coupé-ni-sur-deux-lignes-mobile/error-context.md
+
+  13 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » 
+    [bureau] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » 
+    [bureau] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 
+    [bureau] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent 
+    [bureau] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) 
+    [bureau] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce 
+    [mobile] › tests/e2e/vie-locale.spec.ts:289:1 › AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe » 
+    [mobile] › tests/e2e/vie-locale.spec.ts:332:1 › AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix » 
+    [mobile] › tests/e2e/vie-locale.spec.ts:351:1 › AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200 
+    [mobile] › tests/e2e/vie-locale.spec.ts:377:1 › R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent 
+    [mobile] › tests/e2e/vie-locale.spec.ts:411:1 › Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console) 
+    [mobile] › tests/e2e/vie-locale.spec.ts:426:1 › H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes 
+  9 passed (1.3m)

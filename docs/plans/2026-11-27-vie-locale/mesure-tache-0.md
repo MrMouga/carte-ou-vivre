@@ -448,3 +448,37 @@ La page charge maintenant `public/data/vie-locale.json`. Mesuré sur la version 
 
 ## Ce que cette mesure ne couvre pas
 Le délai de 15 s sans réponse (prouvé par le test à l'horloge simulée, pas sur la version construite) ; l'hébergeur (poids compressé et vitesse en ligne : tâche 6) ; les six lignes et le bloc de la fiche, qui n'existent pas encore. « 4 426 » dépend des valeurs servies : un retrait décidé à la démo le change.
+
+# Tâche 3 — les six lignes mesurées dans la vraie page (2026-12-04, 22:49 à 22:51)
+
+## En bref
+Les six lignes sont dans « Vie locale », devant « Mairie élue en 2026 ». Mesuré sur la version construite (`npm run build`, servie par `npx vite preview --port 4180`), vraies données, police du site, dans un Chromium piloté par [captures/T3-preuve.mjs](captures/T3-preuve.mjs) : bureau (1 440 × 900), puis 390 × 844, 375 × 667 et 375 × 548 au toucher ; sortie : [captures/T3-preuve.txt](captures/T3-preuve.txt) (42 vérifications, toutes « ok »).
+
+**Hauteur ajoutée au téléphone (H226, condition d'arrêt de la tâche) : 333 px à 390 px, pour une limite de 350.** C'est le chiffre attendu par le plan, au pixel près : 6 lignes de 46 px, 5 écarts de 8 px, et 17 px pour le filet (8 + 1 + 8). Mesure : la distance, dans la page, entre le haut du contenu de la catégorie et le titre « Mairie élue en 2026 », qui commençait en haut de ce contenu avant la tâche. Même chiffre à 375 px.
+
+| Mesure dans la page | Limite ou attendu | 390 × 844 | 375 × 667 | Bureau 1 440 × 900 |
+|---|---|---|---|---|
+| Hauteur ajoutée par les six lignes et le filet | 350 px au plus à 390 px (H226) ; 333 attendus (plan) | **333 px** | 333 px | 493,7 px (forme B, sans limite) |
+| Hauteur d'une ligne | 46 px (plan) | 46 px, les six | 46 px, les six | 66,3 px ; 85,8 px avec « Au moins » ou « Sous » |
+| Hauteur d'une case | 44 px au moins au toucher | 44 px | 44 px | 44 px |
+| Place du texte dans une case | plus que le plus long libellé | 80 px | 76 px | 93 px |
+| « Satisfaisante », le plus long libellé de case | tient dans la case, sur une ligne | 69,4 px | 69,4 px | 69,4 px |
+| « Diversifiée », « Limitée », « Bonne », « 38 ans », « 10 » | idem | 56,7 · 40,6 · 35,4 · 34,6 · 12,9 px | les mêmes | les mêmes |
+| « Services de proximité » (116 px sur une ligne) | sur deux lignes au téléphone (forme A) | 2 lignes, 61,3 px dans 84 | 2 lignes, 61,3 px dans 80 | 1 ligne |
+| « Commerces », « Restaurants », « Âge moyen » | sur une ligne dans leur colonne | 64,4 · 64,2 · 59,8 px dans 84 | dans 80 | — |
+| Libellés de case coupés ou sur deux lignes (condition d'arrêt à 375 px) | aucun | aucun | **aucun** | aucun |
+
+Les largeurs retrouvent celles de /breakdown (« Satisfaisante » 70 px, « Diversifiée » 57, « Limitée » 41 ; 80 px par case à 390 px, 76 à 375).
+
+| Parcours sur les vraies données | Attendu | Trouvé |
+|---|---|---|
+| `/?loyer=1200` : ce qu'on lit dans la catégorie | six lignes dans l'ordre de R64, « Au moins » et « Sous », puis la mairie ; 24 pastilles, aucune cochée, aucune inactive une fois le fichier arrivé | conforme, aux trois largeurs |
+| « Diversifiée » pour « Commerces » | adresse `/?loyer=1200&vie=commerces:75` ; liste de 4 426 communes (recompte à la main du script, sans le code du filtre, le même qu'en tâche 2) | 4 426, aux trois largeurs, au clic et au toucher |
+| « Vie locale » repliée | « 1 choix » | « 1 choix » |
+| Au clavier, en bureau : Entrée sur « Satisfaisante », puis Tab et Espace | `vie=commerces:60`, 6 975 communes (recompte à la main), « Diversifiée » décochée ; puis `vie=commerces:75` | conforme |
+| Fiche de Saint-Véran (05157, commerces 30), ouverte par la recherche avec « Diversifiée » cochée | raison « Commerces 30 : sous ton niveau « Diversifiée » (75) » | la même |
+| « Diversifiée » touchée encore | décochée, adresse `/?loyer=1200`, 34 674 communes | conforme |
+| 375 × 548, à l'ouverture | le curseur « Loyer maximum » entier dans la feuille et à l'écran (H48 d'interface-telephone) | curseur de 518,5 à 536,5 px, feuille à partir de 210 px, écran de 548 px |
+
+## Ce que cette mesure ne couvre pas
+Un vrai téléphone : c'est un Chromium réglé à ces tailles, avec le toucher ; les largeurs de texte de Safari sur iPhone peuvent différer d'un pixel (la marge est de 6,6 px à 375 px pour « Satisfaisante »). La taille du texte agrandie par l'utilisateur dans son téléphone. Les cinq autres lignes de bout en bout (tâche 4), le bloc de la fiche (tâche 5), la réaction de la carte (tâche 4). « 4 426 » et « 6 975 » dépendent des valeurs servies.
