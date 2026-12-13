@@ -67,10 +67,12 @@ function avecServices(r: Reglages, s: ReglageServices): Reglages {
 /**
  * Cases collées (contrat du système) : boutons à bascule exclusifs, comme les distances de la mer (H153, D12 de
  * cadre-de-vie) ; cocher une case décoche l'autre, toucher la case cochée la décoche (`null` = peu importe). Le groupe est
- * nommé par sa ligne (`nomId`, ou `nom`).
+ * nommé par sa ligne (`nomId`, ou `nom`). Sert aussi aux six lignes de « Vie locale » (H212 de vie-locale), avec le libellé
+ * de chaque cran (`libelles`, dans l'ordre de `crans`) ; sans lui, une case dit « <n> min ».
  */
-function Temps({ crans, valeur, onChange, disabled, nomId, nom, decritId, className }: {
+export function Temps({ crans, libelles, valeur, onChange, disabled, nomId, nom, decritId, className }: {
   crans: readonly number[];
+  libelles?: readonly string[];
   valeur: number | null;
   onChange: (v: number | null) => void;
   disabled: boolean;
@@ -88,7 +90,7 @@ function Temps({ crans, valeur, onChange, disabled, nomId, nom, decritId, classN
       aria-describedby={decritId}
       className={cn('grid grid-cols-3 gap-px rounded-chip border border-border bg-border', className)}
     >
-      {crans.map((m) => {
+      {crans.map((m, i) => {
         const cochee = valeur === m;
         return (
           <button
@@ -103,7 +105,7 @@ function Temps({ crans, valeur, onChange, disabled, nomId, nom, decritId, classN
             }}
             className={cn(CASE, 'bg-card first:rounded-l-chip last:rounded-r-chip aria-pressed:bg-primary aria-pressed:text-primary-foreground')}
           >
-            {m}&nbsp;min
+            {libelles ? libelles[i] : <>{m}&nbsp;min</>}
           </button>
         );
       })}

@@ -31,9 +31,11 @@ type Props = {
 
 /**
  * Deux métiers peuvent écarter la même commune : la clé d'une raison de métier porte son code ; de même, celle d'un
- * service porte son nom (plusieurs services filtrés, R53).
+ * service porte son nom (plusieurs services filtrés, R53), et celle d'une ligne de vie locale porte sa ligne (R68 de
+ * vie-locale).
  */
-const cleRaison = (r: Raison) => (r.critere === 'metier' ? `metier-${r.code}` : r.critere === 'service' ? `service-${r.service}` : r.critere);
+const cleRaison = (r: Raison) =>
+  r.critere === 'metier' ? `metier-${r.code}` : r.critere === 'service' ? `service-${r.service}` : r.critere === 'vie' ? `vie-${r.ligne}` : r.critere;
 
 /**
  * Ligne d'un proche dans la fiche (details.md) : « Parents de Léa : 3 h 30 en voiture », « … : calcul en cours » ;

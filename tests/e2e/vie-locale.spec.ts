@@ -1,8 +1,8 @@
-import { expect, test, type Page, type Route } from '@playwright/test';
+import { expect, test, type Locator, type Page, type Route } from '@playwright/test';
 import cadreDeVie from '../../docs/specs/2026-10-14-cadre-de-vie/acceptance.json' with { type: 'json' };
 import services from '../../docs/specs/2026-11-23-services/acceptance.json' with { type: 'json' };
 import vieLocale from '../../docs/specs/2026-11-27-vie-locale/acceptance.json' with { type: 'json' };
-import { servicesJson, servirFixture, vieLocaleJson, type Jeu } from './lib/carte';
+import { ouvrir, servicesJson, servirFixture, vieLocaleJson, vue, type Jeu } from './lib/carte';
 import { voirCriteres, voirListe } from './lib/feuille';
 import { lignes } from './lib/proches';
 
@@ -132,9 +132,10 @@ test('R71 : fichier de la vie locale en erreur, la catégorie dit « Vie locale 
   await voirCriteres(page);
   const { titre, contenu } = await categorieVie(page);
   await expect(contenu.getByRole('alert')).toHaveText(INDISPONIBLE);
-  // Sous le titre, avant « Mairie élue en 2026 ».
+  // Sous le titre, avant la première des six lignes (tâche 3 : elles viennent devant « Mairie élue en 2026 », H211).
   const textes = (await contenu.locator('p, span, button').allTextContents()).map((x) => nbsp(x).trim());
-  expect(textes.slice(0, 3)).toEqual([INDISPONIBLE, 'Réessayer', 'Mairie élue en 2026']);
+  expect(textes.slice(0, 3)).toEqual([INDISPONIBLE, 'Réessayer', 'Commerces']);
+  expect(textes.indexOf('Mairie élue en 2026')).toBeGreaterThan(2);
   // Une seule erreur dans la page : ni la carte ni « Services » ne sont touchés.
   await expect(page.getByRole('alert')).toHaveCount(1);
   await expect(page.getByRole('button', { name: 'Réessayer' })).toHaveCount(1);
@@ -243,4 +244,217 @@ test('R71 : fichier de la vie locale sans réponse, « Vie locale indisponible. 
   await expect(caseMairie(page, 'Gauche')).toBeEnabled();
   await expect(page.getByTestId('message-carte')).toHaveText(''); // la page, elle, n'est pas en erreur
   expect(v.etat.demandes).toBe(1);
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Tâche 3 : la catégorie à six lignes (R64, H211, H212) et « Commerces » de bout en bout (R68) : AC-1, AC-2, AC-3. Les
+// autres lignes, l'adresse ouverte par un lien, les mentions et le téléphone au toucher sont en tâche 4 ; le bloc de la
+// fiche en tâche 5.
+
+/** R64, AC-1 : les six lignes dans l'ordre, leur titre visible (H212) et leurs trois pastilles. */
+const LIGNES: { nom: string; titre?: string; pastilles: string[] }[] = [
+  { nom: 'Commerces', pastilles: ['Limitée', 'Satisfaisante', 'Diversifiée'] },
+  { nom: 'Restaurants', titre: 'Au moins', pastilles: ['1', '3', '10'] },
+  { nom: 'Services de proximité', pastilles: ['Limitée', 'Satisfaisante', 'Diversifiée'] },
+  { nom: 'Culture', pastilles: ['Limitée', 'Satisfaisante', 'Diversifiée'] },
+  { nom: 'Soins', pastilles: ['Limitée', 'Satisfaisante', 'Bonne'] },
+  { nom: 'Âge moyen', titre: 'Sous', pastilles: ['38 ans', '42 ans', '50 ans'] },
+];
+/** Le groupe d'une ligne, nommé exactement par son titre (« Services de proximité » n'est pas « Services »). */
+const groupeVie = (page: Page, ligne: string) => reglagesZone(page).getByRole('group', { name: ligne, exact: true });
+/** Une pastille d'une ligne, par son libellé entier (« Diversifiée » contient « Divers », « 10 » est dans « 10 min »). */
+const pastilleVie = (page: Page, ligne: string, nom: string) => groupeVie(page, ligne).getByRole('button', { name: nom, exact: true });
+/** Les pastilles cochées de toute la catégorie (six lignes et mairie). */
+const cocheesVie = async (page: Page) => (await (await categorieVie(page)).contenu.getByRole('button', { pressed: true }).allTextContents()).map(nbsp);
+/** Coche ou décoche une pastille, une fois le fichier de la vie locale arrivé (elle doit être active). */
+async function toucher(bouton: Locator) {
+  await voirCriteres(bouton.page());
+  await expect(bouton).toBeEnabled();
+  await bouton.click();
+}
+const fiche = (page: Page) => page.getByRole('region', { name: /\(\w+\)$/ }); // \w : départements 2A et 2B
+const raisonsFiche = async (page: Page) => (await fiche(page).getByRole('listitem').allTextContents()).map(nbsp);
+const ID_DE: Record<string, string> = Object.fromEntries(vieLocale.fixture.items.map((it) => [it.nom, it.id]));
+/**
+ * Ouvre la fiche d'une commune sur la carte (une commune écartée n'est pas dans la liste). L'adresse est rouverte d'abord :
+ * les points de `vue()` sont ceux de la vue d'ouverture (leçon 2026-10-19-clic-sur-la-carte-apres-un-choix-de-commune).
+ */
+async function ficheDeCarte(page: Page, nom: string, jeu: Jeu = SIX_VIE) {
+  const u = new URL(page.url());
+  await ouvrir(page, u.pathname + u.search, { jeu });
+  const { centre } = vue(page, jeu);
+  await page.mouse.click(centre(ID_DE[nom]).x, centre(ID_DE[nom]).y);
+  await expect(fiche(page).getByRole('heading', { level: 2 })).toContainText(nom);
+}
+
+test('AC-1 / : /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » ; six lignes dans l’ordre, groupes nommés par leur titre, « Au moins » et « Sous », puis « Mairie élue en 2026 » ; aucune pastille cochée ; 5 communes, Terrebasse (23) 65 en tête ; repliée, « Peu importe »', async ({ page }) => {
+  await ouvrir(page, '/', { jeu: SIX_VIE });
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200');
+  const titres = (await reglagesZone(page).getByRole('heading', { level: 2 }).allTextContents()).map((t) => nbsp(t).trim());
+  expect(titres.indexOf('Vie locale')).toBe(titres.indexOf('Cadre de vie') + 1);
+  const { titre, contenu } = await categorieVie(page);
+  await expect(titre).toHaveAttribute('aria-expanded', 'true');
+
+  // L'ordre de ce qu'on lit : titre de ligne, titre visible « Au moins » ou « Sous », pastilles ; puis la mairie.
+  const textes = (await contenu.locator('span, button').allTextContents()).map((t) => nbsp(t).trim());
+  expect(textes).toEqual([
+    'Commerces', 'Limitée', 'Satisfaisante', 'Diversifiée',
+    'Restaurants', 'Au moins', '1', '3', '10',
+    'Services de proximité', 'Limitée', 'Satisfaisante', 'Diversifiée',
+    'Culture', 'Limitée', 'Satisfaisante', 'Diversifiée',
+    'Soins', 'Limitée', 'Satisfaisante', 'Bonne',
+    'Âge moyen', 'Sous', '38 ans', '42 ans', '50 ans',
+    'Mairie élue en 2026', 'Gauche', 'Divers', 'Centre', 'Droite', 'Extrême droite', 'Sans étiquette',
+  ]);
+  await expect(contenu.getByText('Au moins', { exact: true })).toBeVisible();
+  await expect(contenu.getByText('Sous', { exact: true })).toBeVisible();
+  // Chaque ligne est un groupe nommé par son titre, dans l'ordre du document ; la mairie vient après.
+  const groupes = await contenu.getByRole('group').evaluateAll((els) =>
+    els.map((g) => g.getAttribute('aria-label') ?? document.getElementById(g.getAttribute('aria-labelledby')!)!.textContent),
+  );
+  expect(groupes).toEqual(['Commerces', 'Restaurants', 'Services de proximité', 'Culture', 'Soins', 'Âge moyen', 'Mairie élue en 2026']);
+  for (const l of LIGNES) {
+    await expect(groupeVie(page, l.nom)).toHaveCount(1);
+    expect((await groupeVie(page, l.nom).getByRole('button').allTextContents()).map(nbsp)).toEqual(l.pastilles);
+    for (const p of l.pastilles) await expect(pastilleVie(page, l.nom, p)).toHaveAttribute('aria-pressed', 'false');
+  }
+  // Aucune pastille cochée, mairie comprise ; le fichier arrivé, les six lignes se règlent.
+  expect(await cocheesVie(page)).toEqual([]);
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toBeEnabled();
+
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+  await voirCriteres(page);
+  await titre.click();
+  await expect(titre).toHaveAttribute('aria-expanded', 'false');
+  expect(nbsp(await titre.textContent())).toBe('Vie localePeu importe');
+  await expect(contenu).toBeHidden();
+});
+
+test('AC-2 /?loyer=1200, « Diversifiée » pour « Commerces » : vie=commerces:75, 3 communes (Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés) ; raison de Terrebasse ; repliée, « 1 choix »', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Commerces', 'Diversifiée'));
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toHaveAttribute('aria-pressed', 'true');
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=commerces:75');
+  expect(await cocheesVie(page)).toEqual(['Diversifiée']);
+  await listeEst(page, '3 communes passent tes critères', LISTE_COMMERCES_75);
+
+  await voirCriteres(page);
+  const { titre } = await categorieVie(page);
+  await titre.click();
+  await expect(titre).toHaveAttribute('aria-expanded', 'false');
+  expect(nbsp(await titre.textContent())).toBe('Vie locale1 choix');
+
+  await ficheDeCarte(page, 'Terrebasse');
+  expect(await raisonsFiche(page)).toContain('Commerces 60 : sous ton niveau « Diversifiée » (75)');
+  expect(adresse(page)).toBe('/?loyer=1200&vie=commerces:75');
+});
+
+test('AC-3 /?loyer=1200&vie=commerces:75, « Satisfaisante » puis « Limitée » pour « Commerces » : commerces:60 (« Diversifiée » décochée, 5 communes, Terrebasse à 60 passe), commerces:30 (mêmes 5 communes) ; « Limitée » encore : /?loyer=1200', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200&vie=commerces:75', { jeu: SIX_VIE });
+  await voirCriteres(page);
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toHaveAttribute('aria-pressed', 'true');
+  await listeEst(page, '3 communes passent tes critères', LISTE_COMMERCES_75);
+
+  await toucher(pastilleVie(page, 'Commerces', 'Satisfaisante'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=commerces:60');
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toHaveAttribute('aria-pressed', 'false');
+  expect(await cocheesVie(page)).toEqual(['Satisfaisante']);
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+
+  await toucher(pastilleVie(page, 'Commerces', 'Limitée'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=commerces:30');
+  expect(await cocheesVie(page)).toEqual(['Limitée']);
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+
+  // Toucher la pastille cochée la décoche (H212).
+  await toucher(pastilleVie(page, 'Commerces', 'Limitée'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200');
+  expect(await cocheesVie(page)).toEqual([]);
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+});
+
+// Hors critère (R71, plan tâche 3, sortie 2) : les six lignes dépendent du fichier, pas la mairie. AC-18 entier (avec le
+// bloc de la fiche) est en tâche 5.
+test('R71 : les 18 pastilles des six lignes sont inactives tant que le fichier n’est pas arrivé, puis en erreur ; la mairie reste active ; le fichier reçu, elles s’activent', async ({ page }) => {
+  await servirFixture(page, { jeu: SIX_VIE });
+  const v = await retenirVieLocale(page, SIX_VIE);
+  await page.goto('/?loyer=1200');
+  await prete(page);
+  await expect.poll(() => v.etat.demandes).toBe(1);
+  await voirCriteres(page);
+  const { contenu } = await categorieVie(page);
+  /** Pour chaque pastille des six lignes, dans l'ordre : inactive ou non. */
+  const inactives = async () =>
+    (await Promise.all(LIGNES.map((l) => groupeVie(page, l.nom).getByRole('button').evaluateAll((bs) => bs.map((b) => (b as HTMLButtonElement).disabled))))).flat();
+
+  // En chargement.
+  expect(await inactives()).toEqual(Array(18).fill(true));
+  await expect(caseMairie(page, 'Gauche')).toBeEnabled();
+  // En erreur.
+  await v.echouer();
+  await expect(contenu.getByRole('alert')).toHaveText(INDISPONIBLE);
+  expect(await inactives()).toEqual(Array(18).fill(true));
+  await expect(caseMairie(page, 'Gauche')).toBeEnabled();
+  expect(adresse(page)).toBe('/?loyer=1200');
+  // « Réessayer », puis le fichier : les six lignes se règlent.
+  await contenu.getByRole('button', { name: 'Réessayer' }).click();
+  await expect.poll(() => v.etat.demandes).toBe(2);
+  expect(await inactives()).toEqual(Array(18).fill(true));
+  await v.repondre();
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toBeEnabled();
+  expect(await inactives()).toEqual(Array(18).fill(false));
+  await toucher(pastilleVie(page, 'Commerces', 'Diversifiée'));
+  await listeEst(page, '3 communes passent tes critères', LISTE_COMMERCES_75);
+});
+
+// Hors critère (plan tâche 3, sortie 4) : deux lignes de vie locale peuvent écarter la même commune ; la clé d'une raison
+// porte sa ligne. Le serveur de test (mode développement de React) écrit une erreur dans la console pour deux clés égales.
+test('Fiche : /?loyer=1200&vie=commerces:75,restaurants:10, Terrebasse a deux raisons de vie locale, chacune avec sa clé (aucun avertissement de clé dans la console)', async ({ page }) => {
+  const erreurs: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
+  await ouvrir(page, '/?loyer=1200&vie=commerces:75,restaurants:10', { jeu: SIX_VIE });
+  await ficheDeCarte(page, 'Terrebasse');
+  const r = await raisonsFiche(page);
+  const [c, n] = ['Commerces 60 : sous ton niveau « Diversifiée » (75)', 'Restaurants 2 : sous ton minimum de 10'].map((x) => r.indexOf(x));
+  expect(c).toBeGreaterThanOrEqual(0);
+  expect(n).toBe(c + 1);
+  expect(erreurs.filter((e) => /same key/.test(e))).toEqual([]);
+});
+
+// Hors critère (H226, conditions d'arrêt de la tâche 3) : la hauteur que les six lignes ajoutent au panneau du téléphone,
+// et la place des libellés dans leurs pastilles à 375 px. Avant la tâche, « Mairie élue en 2026 » commençait en haut du
+// contenu de la catégorie : sa distance au haut du contenu est la hauteur ajoutée (six lignes, écarts et filet).
+test('H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à « Vie locale » ; à 375 px, aucun libellé de pastille coupé ni sur deux lignes', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await voirCriteres(page);
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toBeEnabled();
+  const { contenu } = await categorieVie(page);
+  const ajoutee = async () => (await reglagesZone(page).getByText('Mairie élue en 2026', { exact: true }).boundingBox())!.y - (await contenu.boundingBox())!.y;
+  const a390 = await ajoutee();
+  expect(a390).toBeGreaterThan(0);
+  expect(a390).toBeLessThanOrEqual(350);
+
+  await page.setViewportSize({ width: 375, height: 667 });
+  expect(await ajoutee()).toBeLessThanOrEqual(350);
+  for (const l of LIGNES) {
+    const mesures = await groupeVie(page, l.nom).getByRole('button').evaluateAll((bs) =>
+      bs.map((b) => {
+        const texte = document.createRange();
+        texte.selectNodeContents(b);
+        const s = getComputedStyle(b);
+        return {
+          libelle: b.textContent,
+          lignes: texte.getClientRects().length,
+          largeur: texte.getBoundingClientRect().width,
+          place: b.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight),
+        };
+      }),
+    );
+    expect(mesures).toHaveLength(3);
+    for (const m of mesures) {
+      expect(m.lignes, `${l.nom} · ${m.libelle} : sur une ligne`).toBe(1);
+      expect(m.largeur, `${l.nom} · ${m.libelle} : ${m.largeur} px pour ${m.place}`).toBeLessThanOrEqual(m.place);
+    }
+  }
 });
