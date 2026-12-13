@@ -1,0 +1,18 @@
+# Vérificateur 2, tâche 3, contrôle (5) : clé des raisons, serveur de développement (npx vite --port 4192, mode développement de React), vraies données, 2026-12-13 20:50:01. IGN coupé pour la page (fond de secours) : les « net::ERR_FAILED » sont ces coupures. Script cles.mjs (scratchpad).
+=== bureau ===
+adresse ?loyer=1200&vie=commerces:75,restaurants:10
+titre Saint-Véran (05)
+raisons ["Commerces 30 : sous ton niveau « Diversifiée » (75)","Restaurants 9 : sous ton minimum de 10","Médecin : 17 min","Urgences : 55 min","Supermarché : 35 min","Crèche : 5 min","École : 2 min","Collège : 33 min","Lycée : 55 min","Supérieur : plus d'une heure","Gare : 40 min","Gare régionale : 40 min","Gare grandes lignes : plus d'une heure"]
+raisons de vie locale ["Commerces 30 : sous ton niveau « Diversifiée » (75)","Restaurants 9 : sous ton minimum de 10"]
+console (tout) : ["info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold","error: Failed to load resource: net::ERR_FAILED","error: Failed to load resource: net::ERR_FAILED","warning: [.WebGL-0x1040044e000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x1040044e000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x1040044e000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x1040044e000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"]
+avertissements de clé : []
+ok
+=== telephone ===
+adresse ?loyer=1200&vie=commerces:75,restaurants:10
+titre Saint-Véran (05)
+raisons ["Commerces 30 : sous ton niveau « Diversifiée » (75)","Restaurants 9 : sous ton minimum de 10","Médecin : 17 min","Urgences : 55 min","Supermarché : 35 min","Crèche : 5 min","École : 2 min","Collège : 33 min","Lycée : 55 min","Supérieur : plus d'une heure","Gare : 40 min","Gare régionale : 40 min","Gare grandes lignes : plus d'une heure"]
+raisons de vie locale ["Commerces 30 : sous ton niveau « Diversifiée » (75)","Restaurants 9 : sous ton minimum de 10"]
+console (tout) : ["info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold","error: Failed to load resource: net::ERR_FAILED","error: Failed to load resource: net::ERR_FAILED"]
+avertissements de clé : []
+ok
+Toutes les vérifications passent.

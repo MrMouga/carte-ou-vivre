@@ -1,0 +1,221 @@
+# Vérificateur 2, tâche 3 — mesures dans la page (version construite 81d7930, npx vite preview --port 4191, vraies données). Script : scratchpad de la session, mesure.mjs.
+# Essai 1 (20:42, fond Plan IGN réel) : 390 × 844 complet ; 375 × 667 : carte jamais prête en 90 s (tuiles de data.geopf.fr sans réponse, sonde ci-dessous).
+
+=== telephone 390 × 844 ===
+  carte prête en 7735 ms
+  ok     « Vie locale » ouverte
+  textes lus : Commerces | Limitée | Satisfaisante | Diversifiée | Restaurants | Au moins | 1 | 3 | 10 | Services de proximité | Limitée | Satisfaisante | Diversifiée | Culture | Limitée | Satisfaisante | Diversifiée | Soins | Limitée | Satisfaisante | Bonne | Âge moyen | Sous | 38 ans | 42 ans | 50 ans | Mairie élue en 2026 | Gauche | Divers | Centre | Droite | Extrême droite | Sans étiquette | Moins de 3 500 habitants : le ministère ne classe pas les listes.
+  ok     groupes (role=group) dans l'ordre : Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, Mairie élue en 2026
+  ok     aucune ligne n'est un titre (titres trouvés de même nom : [])
+  ok     Commerces : Limitée / Satisfaisante / Diversifiée
+  ok     Restaurants : 1 / 3 / 10
+  ok     Restaurants : titre visible « Au moins » (visible true, décrit le groupe : Au moins)
+  ok     Services de proximité : Limitée / Satisfaisante / Diversifiée
+  ok     Culture : Limitée / Satisfaisante / Diversifiée
+  ok     Soins : Limitée / Satisfaisante / Bonne
+  ok     Âge moyen : 38 ans / 42 ans / 50 ans
+  ok     Âge moyen : espace insécable avant « ans » (["38 ans","42 ans","50 ans"])
+  ok     Âge moyen : titre visible « Sous » (visible true, décrit le groupe : Sous)
+  ok     filet au-dessus de « Mairie élue en 2026 » : {"haut":"1px","style":"solid","couleur":"rgb(221, 216, 207)"}
+  ok     aucune pastille cochée ([])
+  ok     Services · Médecin : ["5 min","10 min","15 min"] (U+00A0)
+  mesures : {"contenuHaut":615.078125,"paddingTop":"0px","gap":"8px","premiereLigneHaut":615.078125,"mairieSpanHaut":948.078125,"mairieBlocHaut":939.078125,"hauteursLignes":[46,46,46,46,46,46],"ecarts":[8,8,8,8,8],"enFormeA":[true,true,true,true,true,true]}
+  hauteur ajoutée (haut du contenu → « Mairie élue en 2026 ») : 333 px ; depuis le haut de la 1re ligne : 333 px ; padding-top du contenu 0px
+  ok     H226 : 333 px ajoutés ≤ 350
+  ok     forme A (libellé à gauche des cases) : true,true,true,true,true,true
+   Commerces · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Commerces · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Commerces · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Restaurants · « 1 » sw 88 / cw 88, 1 ligne(s), texte 6.5 px pour 80, haut 44
+   Restaurants · « 3 » sw 88 / cw 88, 1 ligne(s), texte 6.5 px pour 80, haut 44
+   Restaurants · « 10 » sw 88 / cw 88, 1 ligne(s), texte 12.9 px pour 80, haut 44
+   Services de proximité · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Services de proximité · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Services de proximité · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Culture · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Culture · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Culture · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Soins · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Soins · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Soins · « Bonne » sw 88 / cw 88, 1 ligne(s), texte 35.4 px pour 80, haut 44
+   Âge moyen · « 38 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+   Âge moyen · « 42 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+   Âge moyen · « 50 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+  ok     aucun libellé coupé ni sur deux lignes ()
+  ok     liste au départ : 34674
+  ok     adresse : /?loyer=1200&vie=commerces:75
+  ok     « Diversifiée » cochée
+  ok     liste : 4426 communes
+  ok     une seule cochée dans « Commerces » : ["Satisfaisante"] ; adresse /?loyer=1200&vie=commerces:60
+  ok     second clic sur « Diversifiée » : adresse /?loyer=1200
+  ok     liste après le second clic : 34674
+  ok     deux lignes cochées : /?loyer=1200&vie=restaurants:3,age:42
+  ÉCHEC  console : ["warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"]
+
+=== seul 375 × 667 ===
+EXCEPTION TimeoutError: locator.waitFor: Timeout 90000ms exceeded.
+Call log:
+  - waiting for locator('[data-testid="carte"][data-carte-prete="1"]') to be visible
+
+
+2 échec(s) : console : ["warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x13c00449e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"] ; TimeoutError: locator.waitFor: Timeout 90000ms exceeded.
+
+# Sonde (20:4x) : deux tuiles data.geopf.fr/wmts en attente depuis 29 s, message « Chargement de la carte… » ; tuiles abandonnées à 8 s : toujours pas prête en 45 s.
+
+# Essai 3 (IGN=0 : data.geopf.fr coupé pour la page, qui prend son fond de secours, R8 ; les « net::ERR_FAILED » de la console sont ces coupures voulues, pas un défaut).
+
+=== telephone 390 × 844 ===
+  carte prête en 4139 ms
+  ok     « Vie locale » ouverte
+  textes lus : Commerces | Limitée | Satisfaisante | Diversifiée | Restaurants | Au moins | 1 | 3 | 10 | Services de proximité | Limitée | Satisfaisante | Diversifiée | Culture | Limitée | Satisfaisante | Diversifiée | Soins | Limitée | Satisfaisante | Bonne | Âge moyen | Sous | 38 ans | 42 ans | 50 ans | Mairie élue en 2026 | Gauche | Divers | Centre | Droite | Extrême droite | Sans étiquette | Moins de 3 500 habitants : le ministère ne classe pas les listes.
+  ok     groupes (role=group) dans l'ordre : Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, Mairie élue en 2026
+  ok     aucune ligne n'est un titre (titres trouvés de même nom : [])
+  ok     Commerces : Limitée / Satisfaisante / Diversifiée
+  ok     Restaurants : 1 / 3 / 10
+  ok     Restaurants : titre visible « Au moins » (visible true, décrit le groupe : Au moins)
+  ok     Services de proximité : Limitée / Satisfaisante / Diversifiée
+  ok     Culture : Limitée / Satisfaisante / Diversifiée
+  ok     Soins : Limitée / Satisfaisante / Bonne
+  ok     Âge moyen : 38 ans / 42 ans / 50 ans
+  ok     Âge moyen : espace insécable avant « ans » (["38 ans","42 ans","50 ans"])
+  ok     Âge moyen : titre visible « Sous » (visible true, décrit le groupe : Sous)
+  ok     filet au-dessus de « Mairie élue en 2026 » : {"haut":"1px","style":"solid","couleur":"rgb(221, 216, 207)"}
+  ok     aucune pastille cochée ([])
+  ok     Services · Médecin : ["5 min","10 min","15 min"] (U+00A0)
+  mesures : {"contenuHaut":615.078125,"paddingTop":"0px","gap":"8px","premiereLigneHaut":615.078125,"mairieSpanHaut":948.078125,"mairieBlocHaut":939.078125,"hauteursLignes":[46,46,46,46,46,46],"ecarts":[8,8,8,8,8],"enFormeA":[true,true,true,true,true,true]}
+  hauteur ajoutée (haut du contenu → « Mairie élue en 2026 ») : 333 px ; depuis le haut de la 1re ligne : 333 px ; padding-top du contenu 0px
+  ok     H226 : 333 px ajoutés ≤ 350
+  ok     forme A (libellé à gauche des cases) : true,true,true,true,true,true
+   Commerces · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Commerces · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Commerces · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Restaurants · « 1 » sw 88 / cw 88, 1 ligne(s), texte 6.5 px pour 80, haut 44
+   Restaurants · « 3 » sw 88 / cw 88, 1 ligne(s), texte 6.5 px pour 80, haut 44
+   Restaurants · « 10 » sw 88 / cw 88, 1 ligne(s), texte 12.9 px pour 80, haut 44
+   Services de proximité · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Services de proximité · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Services de proximité · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Culture · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Culture · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Culture · « Diversifiée » sw 88 / cw 88, 1 ligne(s), texte 56.7 px pour 80, haut 44
+   Soins · « Limitée » sw 88 / cw 88, 1 ligne(s), texte 40.6 px pour 80, haut 44
+   Soins · « Satisfaisante » sw 88 / cw 88, 1 ligne(s), texte 69.4 px pour 80, haut 44
+   Soins · « Bonne » sw 88 / cw 88, 1 ligne(s), texte 35.4 px pour 80, haut 44
+   Âge moyen · « 38 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+   Âge moyen · « 42 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+   Âge moyen · « 50 ans » sw 88 / cw 88, 1 ligne(s), texte 34.6 px pour 80, haut 44
+  ok     aucun libellé coupé ni sur deux lignes ()
+  ok     liste au départ : 34674
+  ok     adresse : /?loyer=1200&vie=commerces:75
+  ok     « Diversifiée » cochée
+  ok     liste : 4426 communes
+  ok     une seule cochée dans « Commerces » : ["Satisfaisante"] ; adresse /?loyer=1200&vie=commerces:60
+  ok     second clic sur « Diversifiée » : adresse /?loyer=1200
+  ok     liste après le second clic : 34674
+  ok     deux lignes cochées : /?loyer=1200&vie=restaurants:3,age:42
+  ÉCHEC  console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"]
+
+=== seul 375 × 667 ===
+  carte prête en 2451 ms
+  ok     « Vie locale » ouverte
+  textes lus : Commerces | Limitée | Satisfaisante | Diversifiée | Restaurants | Au moins | 1 | 3 | 10 | Services de proximité | Limitée | Satisfaisante | Diversifiée | Culture | Limitée | Satisfaisante | Diversifiée | Soins | Limitée | Satisfaisante | Bonne | Âge moyen | Sous | 38 ans | 42 ans | 50 ans | Mairie élue en 2026 | Gauche | Divers | Centre | Droite | Extrême droite | Sans étiquette | Moins de 3 500 habitants : le ministère ne classe pas les listes.
+  ok     groupes (role=group) dans l'ordre : Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, Mairie élue en 2026
+  ok     aucune ligne n'est un titre (titres trouvés de même nom : [])
+  ok     Commerces : Limitée / Satisfaisante / Diversifiée
+  ok     Restaurants : 1 / 3 / 10
+  ok     Restaurants : titre visible « Au moins » (visible true, décrit le groupe : Au moins)
+  ok     Services de proximité : Limitée / Satisfaisante / Diversifiée
+  ok     Culture : Limitée / Satisfaisante / Diversifiée
+  ok     Soins : Limitée / Satisfaisante / Bonne
+  ok     Âge moyen : 38 ans / 42 ans / 50 ans
+  ok     Âge moyen : espace insécable avant « ans » (["38 ans","42 ans","50 ans"])
+  ok     Âge moyen : titre visible « Sous » (visible true, décrit le groupe : Sous)
+  ok     filet au-dessus de « Mairie élue en 2026 » : {"haut":"1px","style":"solid","couleur":"rgb(221, 216, 207)"}
+  ok     aucune pastille cochée ([])
+  ok     Services · Médecin : ["5 min","10 min","15 min"] (U+00A0)
+  mesures : {"contenuHaut":479.875,"paddingTop":"0px","gap":"8px","premiereLigneHaut":479.875,"mairieSpanHaut":812.875,"mairieBlocHaut":803.875,"hauteursLignes":[46,46,46,46,46,46],"ecarts":[8,8,8,8,8],"enFormeA":[true,true,true,true,true,true]}
+  hauteur ajoutée (haut du contenu → « Mairie élue en 2026 ») : 333 px ; depuis le haut de la 1re ligne : 333 px ; padding-top du contenu 0px
+  ok     H226 : 333 px ajoutés ≤ 350
+  ok     forme A (libellé à gauche des cases) : true,true,true,true,true,true
+   Commerces · « Limitée » sw 84 / cw 84, 1 ligne(s), texte 40.6 px pour 76, haut 44
+   Commerces · « Satisfaisante » sw 84 / cw 84, 1 ligne(s), texte 69.4 px pour 76, haut 44
+   Commerces · « Diversifiée » sw 84 / cw 84, 1 ligne(s), texte 56.7 px pour 76, haut 44
+   Restaurants · « 1 » sw 84 / cw 84, 1 ligne(s), texte 6.5 px pour 76, haut 44
+   Restaurants · « 3 » sw 84 / cw 84, 1 ligne(s), texte 6.5 px pour 76, haut 44
+   Restaurants · « 10 » sw 84 / cw 84, 1 ligne(s), texte 12.9 px pour 76, haut 44
+   Services de proximité · « Limitée » sw 84 / cw 84, 1 ligne(s), texte 40.6 px pour 76, haut 44
+   Services de proximité · « Satisfaisante » sw 84 / cw 84, 1 ligne(s), texte 69.4 px pour 76, haut 44
+   Services de proximité · « Diversifiée » sw 84 / cw 84, 1 ligne(s), texte 56.7 px pour 76, haut 44
+   Culture · « Limitée » sw 84 / cw 84, 1 ligne(s), texte 40.6 px pour 76, haut 44
+   Culture · « Satisfaisante » sw 84 / cw 84, 1 ligne(s), texte 69.4 px pour 76, haut 44
+   Culture · « Diversifiée » sw 84 / cw 84, 1 ligne(s), texte 56.7 px pour 76, haut 44
+   Soins · « Limitée » sw 84 / cw 84, 1 ligne(s), texte 40.6 px pour 76, haut 44
+   Soins · « Satisfaisante » sw 84 / cw 84, 1 ligne(s), texte 69.4 px pour 76, haut 44
+   Soins · « Bonne » sw 84 / cw 84, 1 ligne(s), texte 35.4 px pour 76, haut 44
+   Âge moyen · « 38 ans » sw 84 / cw 84, 1 ligne(s), texte 34.6 px pour 76, haut 44
+   Âge moyen · « 42 ans » sw 84 / cw 84, 1 ligne(s), texte 34.6 px pour 76, haut 44
+   Âge moyen · « 50 ans » sw 84 / cw 84, 1 ligne(s), texte 34.6 px pour 76, haut 44
+  ok     aucun libellé coupé ni sur deux lignes ()
+  ÉCHEC  console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"]
+
+=== bureau 1440 × 900 ===
+  carte prête en 3553 ms
+  ok     « Vie locale » ouverte
+  textes lus : Commerces | Limitée | Satisfaisante | Diversifiée | Restaurants | Au moins | 1 | 3 | 10 | Services de proximité | Limitée | Satisfaisante | Diversifiée | Culture | Limitée | Satisfaisante | Diversifiée | Soins | Limitée | Satisfaisante | Bonne | Âge moyen | Sous | 38 ans | 42 ans | 50 ans | Mairie élue en 2026 | Gauche | Divers | Centre | Droite | Extrême droite | Sans étiquette | Moins de 3 500 habitants : le ministère ne classe pas les listes.
+  ok     groupes (role=group) dans l'ordre : Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, Mairie élue en 2026
+  ok     aucune ligne n'est un titre (titres trouvés de même nom : [])
+  ok     Commerces : Limitée / Satisfaisante / Diversifiée
+  ok     Restaurants : 1 / 3 / 10
+  ok     Restaurants : titre visible « Au moins » (visible true, décrit le groupe : Au moins)
+  ok     Services de proximité : Limitée / Satisfaisante / Diversifiée
+  ok     Culture : Limitée / Satisfaisante / Diversifiée
+  ok     Soins : Limitée / Satisfaisante / Bonne
+  ok     Âge moyen : 38 ans / 42 ans / 50 ans
+  ok     Âge moyen : espace insécable avant « ans » (["38 ans","42 ans","50 ans"])
+  ok     Âge moyen : titre visible « Sous » (visible true, décrit le groupe : Sous)
+  ok     filet au-dessus de « Mairie élue en 2026 » : {"haut":"1px","style":"solid","couleur":"rgb(221, 216, 207)"}
+  ok     aucune pastille cochée ([])
+  ok     Services · Médecin : ["5 min","10 min","15 min"] (U+00A0)
+  mesures : {"contenuHaut":49.375,"paddingTop":"0px","gap":"8px","premiereLigneHaut":49.375,"mairieSpanHaut":543.0625,"mairieBlocHaut":534.0625,"hauteursLignes":[66.3,85.8,66.3,66.3,66.3,85.8],"ecarts":[8,8,8,8,8],"enFormeA":[false,false,false,false,false,false]}
+  hauteur ajoutée (haut du contenu → « Mairie élue en 2026 ») : 493.7 px ; depuis le haut de la 1re ligne : 493.7 px ; padding-top du contenu 0px
+  ok     forme B (libellé au-dessus des cases) : true,true,true,true,true,true
+  largeur du panneau des réglages : 340 px ; groupe Commerces 306 px dans 306 px
+   Commerces · « Limitée » sw 101 / cw 101, 1 ligne(s), texte 40.6 px pour 93, haut 44
+   Commerces · « Satisfaisante » sw 101 / cw 101, 1 ligne(s), texte 69.4 px pour 93, haut 44
+   Commerces · « Diversifiée » sw 101 / cw 101, 1 ligne(s), texte 56.7 px pour 93, haut 44
+   Restaurants · « 1 » sw 101 / cw 101, 1 ligne(s), texte 6.5 px pour 93, haut 44
+   Restaurants · « 3 » sw 101 / cw 101, 1 ligne(s), texte 6.5 px pour 93, haut 44
+   Restaurants · « 10 » sw 101 / cw 101, 1 ligne(s), texte 12.9 px pour 93, haut 44
+   Services de proximité · « Limitée » sw 101 / cw 101, 1 ligne(s), texte 40.6 px pour 93, haut 44
+   Services de proximité · « Satisfaisante » sw 101 / cw 101, 1 ligne(s), texte 69.4 px pour 93, haut 44
+   Services de proximité · « Diversifiée » sw 101 / cw 101, 1 ligne(s), texte 56.7 px pour 93, haut 44
+   Culture · « Limitée » sw 101 / cw 101, 1 ligne(s), texte 40.6 px pour 93, haut 44
+   Culture · « Satisfaisante » sw 101 / cw 101, 1 ligne(s), texte 69.4 px pour 93, haut 44
+   Culture · « Diversifiée » sw 101 / cw 101, 1 ligne(s), texte 56.7 px pour 93, haut 44
+   Soins · « Limitée » sw 101 / cw 101, 1 ligne(s), texte 40.6 px pour 93, haut 44
+   Soins · « Satisfaisante » sw 101 / cw 101, 1 ligne(s), texte 69.4 px pour 93, haut 44
+   Soins · « Bonne » sw 101 / cw 101, 1 ligne(s), texte 35.4 px pour 93, haut 44
+   Âge moyen · « 38 ans » sw 101 / cw 101, 1 ligne(s), texte 34.6 px pour 93, haut 44
+   Âge moyen · « 42 ans » sw 101 / cw 101, 1 ligne(s), texte 34.6 px pour 93, haut 44
+   Âge moyen · « 50 ans » sw 101 / cw 101, 1 ligne(s), texte 34.6 px pour 93, haut 44
+  ok     aucun libellé coupé ni sur deux lignes ()
+  ok     liste au départ : 34674
+  ok     adresse : /?loyer=1200&vie=commerces:75
+  ok     « Diversifiée » cochée
+  ok     liste : 4426 communes
+  ok     fiche de Saint-Véran dans la session : ["Commerces 30 : sous ton niveau « Diversifiée » (75)"] (attendu, espaces insécables comprises : "Commerces 30 : sous ton niveau « Diversifiée » (75)")
+  ok     adresse avec la fiche : /?loyer=1200&vie=commerces:75
+  ok     une seule cochée dans « Commerces » : ["Satisfaisante"] ; adresse /?loyer=1200&vie=commerces:60
+  ok     second clic sur « Diversifiée » : adresse /?loyer=1200
+  ok     liste après le second clic : 34674
+  ok     deux lignes cochées : /?loyer=1200&vie=restaurants:3,age:42
+  ÉCHEC  console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"]
+
+=== 375 × 548 à l'ouverture ===
+  ok     curseur « Loyer maximum » de 518.5 à 536.5 px (écran 548) ; au point central : le curseur
+
+=== fichier pas prêt, puis en erreur (390 × 844) ===
+  ok     en chargement : 18 pastilles inactives (18/18) ; mairie actives : true
+  ok     en erreur (« Vie locale indisponible. ») : 18 inactives, mairie active
+
+3 échec(s) : console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"] ; console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"] ; console (hors avertissements WebGL du rendu logiciel) : ["error: Failed to load resource: net::ERR_FAILED"]

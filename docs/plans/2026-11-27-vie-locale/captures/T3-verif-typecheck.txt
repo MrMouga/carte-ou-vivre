@@ -1,0 +1,6 @@
+2026-12-13 20:31:48 npm run typecheck
+
+> carte-ou-vivre@0.0.0 typecheck
+> tsc --noEmit -p .
+
+CODE_SORTIE=0

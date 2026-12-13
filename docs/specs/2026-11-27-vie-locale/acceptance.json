@@ -89,7 +89,7 @@
       "given": "Fixture « 6 communes »",
       "when": "l'utilisateur ouvre / et regarde « Vie locale »",
       "then": "l'adresse devient /?loyer=1200 ; « Vie locale », ouverte, suit « Cadre de vie » et montre, dans l'ordre, « Commerces », « Services de proximité » et « Culture » avec « Limitée », « Satisfaisante », « Diversifiée » ; « Soins » avec « Limitée », « Satisfaisante », « Bonne » ; « Restaurants » avec le titre « Au moins » puis « 1 », « 3 », « 10 » ; « Âge moyen » avec le titre « Sous » puis « 38 ans », « 42 ans », « 50 ans » ; l'ordre des lignes est Commerces, Restaurants, Services de proximité, Culture, Soins, Âge moyen, puis le groupe « Mairie élue en 2026 » ; aucune pastille cochée ; chaque ligne est un groupe nommé par son titre ; la liste montre 5 communes, Terrebasse (23) 65 en tête ; repliée, la catégorie dit « Peu importe »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-2",
@@ -97,7 +97,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « Diversifiée » pour « Commerces » et ouvre la fiche de Terrebasse",
       "then": "l'adresse devient /?loyer=1200&vie=commerces:75 ; la liste montre « 3 communes passent tes critères » puis, dans l'ordre, Portmer (17) 46, Grandeville (33) 31, Quaibleu (13) 9 (scores inchangés) ; les raisons de la fiche de Terrebasse (23) contiennent « Commerces 60 : sous ton niveau « Diversifiée » (75) » ; repliée, « Vie locale » dit « 1 choix »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-3",
@@ -105,7 +105,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200&vie=commerces:75",
       "when": "l'utilisateur coche « Satisfaisante » pour « Commerces », puis « Limitée »",
       "then": "avec « Satisfaisante » : l'adresse devient /?loyer=1200&vie=commerces:60, « Diversifiée » est décochée, la liste montre « 5 communes passent tes critères » avec Terrebasse (23) 65 en tête (note 60, égale au niveau, elle passe) ; avec « Limitée » : /?loyer=1200&vie=commerces:30, mêmes 5 communes ; toucher « Limitée » encore la décoche : /?loyer=1200",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-4",
