@@ -1,0 +1,101 @@
+début 2026-12-13 15:02:00
+
+> carte-ou-vivre@0.0.0 test
+> vitest run && node scripts/check-tokens.mjs && playwright test
+
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ❯ scripts/data/communes.test.ts (30 tests | 1 failed) 9730ms
+   ❯ public/data/achat.json (11)
+     × D8 Strasbourg (67482) : inconnu-alsace-moselle pour les deux biens, comme toute la Moselle, le Bas-Rhin et le Haut-Rhin 6628ms
+ ❯ scripts/data/codes_postaux.test.ts (8 tests | 1 failed) 12834ms
+   ❯ scripts/data/codes_postaux.py --extrait (R58) (8)
+     × Lyon et Marseille : les codes de leurs arrondissements vont à la ville (69123, 13055) 7043ms
+ ❯ scripts/data/mer_minutes.test.ts (10 tests | 1 failed) 24833ms
+   ❯ scripts/data/mer_minutes.py --lots-extrait (formation des lots) (2)
+     × un point de plus de 3 500 communes est coupé en plusieurs lots (3 500, 3 500, 100), une seule destination chacun 6317ms
+ ❯ scripts/data/vie_locale.test.ts (18 tests | 2 failed) 26462ms
+   ❯ scripts/data/vie_locale.py --extrait-equipements (R65) (3)
+     × R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant 6121ms
+   ❯ scripts/data/vie_locale.py --extrait-temps (R66, culture) (3)
+     × R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte qui a une colonne de temps ne compte jamais par présence 6998ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  scripts/data/codes_postaux.test.ts > scripts/data/codes_postaux.py --extrait (R58) > Lyon et Marseille : les codes de leurs arrondissements vont à la ville (69123, 13055)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/data/codes_postaux.test.ts:30:3
+     28|   });
+     29|
+     30|   it('Lyon et Marseille : les codes de leurs arrondissements vont à la…
+       |   ^
+     31|     expect(codes({ carte: ['69123', '13055'], lignes: [['69381', '6900…
+     32|       .toEqual({ '69001': ['69123'], '13008': ['13055'] });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  scripts/data/communes.test.ts > public/data/achat.json > D8 Strasbourg (67482) : inconnu-alsace-moselle pour les deux biens, comme toute la Moselle, le Bas-Rhin et le Haut-Rhin
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/data/communes.test.ts:189:3
+    187|   });
+    188|
+    189|   it('D8 Strasbourg (67482) : inconnu-alsace-moselle pour les deux bie…
+       |   ^
+    190|     expect(prix('67482')).toEqual({ code: '67482', appartement_m2: nul…
+    191|     const am = communes.filter((r) => ['57', '67', '68'].includes(r[co…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  scripts/data/mer_minutes.test.ts > scripts/data/mer_minutes.py --lots-extrait (formation des lots) > un point de plus de 3 500 communes est coupé en plusieurs lots (3 500, 3 500, 100), une seule destination chacun
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/data/mer_minutes.test.ts:76:3
+     74|   });
+     75|
+     76|   it('un point de plus de 3 500 communes est coupé en plusieurs lots (…
+       |   ^
+     77|     const gros = surPoint(7100, 20000, [-1.2, 46.1]);
+     78|     const autres = surPoint(3, 40000, [5.3, 43.2]);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-equipements (R65) > R65 : un équipement de métropole dans une commune inconnue du calcul arrête le script en la nommant
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/data/vie_locale.test.ts:170:3
+    168|   });
+    169|
+    170|   it("R65 : un équipement de métropole dans une commune inconnue du ca…
+       |   ^
+    171|     const inconnue: LigneEquipement = { depcom: '99199', dep: '17', ty…
+    172|     expect(() => calculer({ equipements: [...EQUIPEMENTS, inconnue] })…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  scripts/data/vie_locale.test.ts > scripts/data/vie_locale.py --extrait-temps (R66, culture) > R66 : sans temps pour aucune sorte, pas de chiffre même avec un patrimoine dans la commune ; une sorte qui a une colonne de temps ne compte jamais par présence
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ scripts/data/vie_locale.test.ts:315:3
+    313|   });
+    314|
+    315|   it("R66 : sans temps pour aucune sorte, pas de chiffre même avec un …
+       |   ^
+    316|     // Construit par le test. R a un patrimoine (présence) mais aucun …
+    317|     const patrimoineDeR: LigneEquipement = { depcom: '99107', dep: '17…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
+ Test Files  4 failed | 25 passed (29)
+      Tests  5 failed | 522 passed (527)
+   Start at  15:02:09
+   Duration  30.66s (tests 72%, transform 16%, import 12%)
+
+    Isolate  29 workers spawned · ~1.80s startup each (spawn + environment, per file)
+             at least ~4.00s faster with isolate: false — reuses workers across files instead of one per file
+
+code de sortie 1
+fin 2026-12-13 15:02:40
