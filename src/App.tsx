@@ -396,6 +396,8 @@ export function App() {
         metiers={reglages.metiers}
         temps={temps}
         onReessayerServices={reessayerServices}
+        vie={vie}
+        onReessayerVie={reessayerVie}
         onRetour={retourListe}
       />
     ) : null;

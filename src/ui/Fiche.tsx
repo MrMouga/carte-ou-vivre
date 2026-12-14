@@ -8,7 +8,9 @@ import { cn } from '@/lib/cn';
 import type { Proche } from '@/proches/useProches';
 import { CLASSES_PALIER } from './Legend';
 import { FicheServices } from './FicheServices';
+import { FicheVieLocale } from './FicheVieLocale';
 import type { EtatServices } from '@/domain/services';
+import type { EtatVieLocale } from '@/domain/vieLocale';
 
 type Props = {
   evaluation: Evaluation;
@@ -26,6 +28,9 @@ type Props = {
   /** Temps des services (R54, R57) et « Réessayer » du seul fichier des temps. */
   temps: EtatServices;
   onReessayerServices: () => void;
+  /** Fichier de la vie locale (R69, R71 de vie-locale) et « Réessayer » de ce seul fichier. */
+  vie: EtatVieLocale;
+  onReessayerVie: () => void;
   onRetour: () => void;
 };
 
@@ -51,7 +56,7 @@ export function ligneProche(p: Proche, index: number): string {
 // Fiche (Figma « Fiche », frames 5:154 et 5:235) : passe (score, rang), ne passe pas (raisons), sans plafond ; commune sans
 // note (R25 d'immobilier : passe, prix inconnu, aucun autre critère qui note) : ni score ni rang, la ligne dit pourquoi.
 // Tranche proches (Figma 22:307) : sous la mer, « Tes proches » et une ligne par proche, dans tous les états de la fiche.
-export function Fiche({ evaluation: e, total, prix, proches, index, emploi, metiers = [], temps, onReessayerServices, onRetour }: Props) {
+export function Fiche({ evaluation: e, total, prix, proches, index, emploi, metiers = [], temps, onReessayerServices, vie, onReessayerVie, onRetour }: Props) {
   const c = e.commune;
   const estimation = estimationTexte(c, prix);
   const titre = useRef<HTMLHeadingElement>(null);
@@ -129,6 +134,8 @@ export function Fiche({ evaluation: e, total, prix, proches, index, emploi, meti
       )}
       {/* Services, R54 : sous le chômage et, quand il existe, sous « Tes proches ». */}
       <FicheServices commune={c} temps={temps} onReessayer={onReessayerServices} />
+      {/* Vie locale, R69 (H221) : en fin de fiche, après « Services en voiture ». */}
+      <FicheVieLocale commune={c} vie={vie} onReessayer={onReessayerVie} />
     </section>
   );
 }

@@ -633,6 +633,274 @@ test('H222 : /?loyer=1200&vie=commerces:75,restaurants:3,age:42, fiche de Terreb
   expect(erreurs.filter((e) => /same key/.test(e))).toEqual([]);
 });
 
+// ---------------------------------------------------------------------------------------------------------------------
+// Tâche 5 : le bloc « Vie locale » de la fiche (R69, H221) et ses états (R71) : AC-7, AC-10, AC-15, AC-18 ; hors critère,
+// les milliers (R69), les valeurs entre parenthèses d'AC-6 à AC-9 lues dans la fiche, et la fiche longue en bureau.
+
+/** L'espace insécable (U+00A0), écrite par son code pour qu'on la voie. */
+const NB = String.fromCharCode(0xa0);
+/** H221, mot pour mot (insécables remises en espaces). */
+const LIMITES_VIE =
+  "Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.";
+/** AC-15 : les six lignes de Portmer, dans l'ordre de R69. */
+const VIE_PORTMER = [
+  'Commerces : offre diversifiée (90)',
+  'Restaurants : 12',
+  'Services de proximité : offre diversifiée (85)',
+  'Culture : offre culturelle diversifiée (83)',
+  'Soins : offre de soins satisfaisante (67)',
+  'Âge moyen : 43,4 ans (France : 42,0)',
+];
+/**
+ * Les textes de la fiche dans l'ordre du document, tels qu'écrits (titres, paragraphes, lignes de liste et lignes de
+ * listes de définitions) ; `textesFiche` les donne avec les insécables remises en espaces.
+ */
+const textesBruts = (page: Page) => fiche(page).locator('h3, p, li, dl > div').allTextContents();
+const textesFiche = async (page: Page) => (await textesBruts(page)).map((t) => nbsp(t).replace(/\s+/g, ' ').trim());
+/** Le bloc « Vie locale » de la fiche : de son titre à la fin de la fiche (le dernier bloc, R69). */
+async function blocVieFiche(page: Page) {
+  const t = await textesFiche(page);
+  const i = t.indexOf('Vie locale');
+  expect(i).toBeGreaterThanOrEqual(0);
+  return t.slice(i);
+}
+/** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+async function ficheDeListe(page: Page, nom: string) {
+  await voirListe(page);
+  await liste(page).getByRole('button', { name: new RegExp(` ${nom} \\(`) }).click();
+  await expect(fiche(page).getByRole('heading', { level: 2 })).toContainText(nom);
+}
+const retour = (page: Page) => fiche(page).getByRole('button', { name: '← Les 10 premières' }).click();
+/** Pour chaque pastille des six lignes, dans l'ordre : inactive ou non. */
+const pastillesInactives = async (page: Page) =>
+  (await Promise.all(LIGNES.map((l) => groupeVie(page, l.nom).getByRole('button').evaluateAll((bs) => bs.map((b) => (b as HTMLButtonElement).disabled))))).flat();
+
+/**
+ * Variante « cas sûrs » (AC-10) : celle de services (îles de Portmer et Montcher, population 0 et temps vides de
+ * Terrebasse, Quaibleu en 2B), où Terrebasse prend aussi les six valeurs vides de la variante de vie-locale.
+ */
+const VARIANTE_SERVICES = services.fixture.variante_cas_surs as unknown as Record<string, Record<string, unknown>>;
+const VARIANTE_VIE = vieLocale.fixture.variante_cas_surs as unknown as Record<string, Record<string, unknown>>;
+const CAS_SURS_VIE = {
+  ...SIX_VIE,
+  items: SIX_VIE.items.map((it) => {
+    const id = (it as unknown as { id: string }).id;
+    const [s, v] = [VARIANTE_SERVICES[id], VARIANTE_VIE[id]];
+    if (!s && !v) return it;
+    const { departement, ...reste } = (s ?? {}) as { departement?: string };
+    return { ...it, ...reste, ...(departement ? { dep: departement } : {}), ...v };
+  }),
+} as unknown as Jeu;
+
+test('AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Soins', 'Satisfaisante'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=soins:60');
+  expect(await cocheesVie(page)).toEqual(['Satisfaisante']);
+  await listeEst(page, '4 communes passent tes critères', LISTE_SANS_TERREBASSE);
+  await ficheDeListe(page, 'Rhinval');
+  expect(await blocVieFiche(page)).toContain('Soins : pas de chiffre');
+  await expect(fiche(page)).not.toContainText('Ne passe pas tes critères'); // elle passe, sans raison
+  expect((await raisonsFiche(page)).filter((r) => r.startsWith('Soins') && r.includes('niveau'))).toEqual([]);
+
+  await rouvrir(page);
+  await toucher(pastilleVie(page, 'Soins', 'Bonne'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=soins:75');
+  expect(await cocheesVie(page)).toEqual(['Bonne']);
+  await listeEst(page, '2 communes passent tes critères', ['Rhinval (67) · 52', 'Grandeville (33) · 31']);
+  for (const [nom, raison] of [
+    ['Quaibleu', 'Soins 74 : sous ton niveau « Bonne » (75)'],
+    ['Portmer', 'Soins 67 : sous ton niveau « Bonne » (75)'],
+    ['Terrebasse', 'Soins 36 : sous ton niveau « Bonne » (75)'],
+  ]) {
+    await ficheDeCarte(page, nom);
+    expect(await raisonsFiche(page)).toContain(raison);
+  }
+});
+
+test('AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: CAS_SURS_VIE });
+  await ficheDeListe(page, 'Terrebasse');
+  expect(await blocVieFiche(page)).toEqual([
+    'Vie locale',
+    'Commerces : pas de chiffre',
+    'Restaurants : pas de chiffre',
+    'Services de proximité : pas de chiffre',
+    'Culture : pas de chiffre',
+    'Soins : pas de chiffre',
+    'Âge moyen : pas de chiffre',
+    LIMITES_VIE,
+  ]);
+
+  await ouvrir(page, '/?loyer=1200', { jeu: CAS_SURS_VIE });
+  await toucher(pastilleVie(page, 'Commerces', 'Limitée'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=commerces:30');
+  await voirListe(page);
+  await expect(liste(page)).toContainText('4 communes passent tes critères');
+  expect((await nomsEtScores(page)).filter((l) => l.startsWith('Terrebasse'))).toEqual([]);
+  await ficheDeCarte(page, 'Terrebasse', CAS_SURS_VIE);
+  expect(await raisonsFiche(page)).toContain('Commerces : pas de chiffre, commune sans habitant');
+});
+
+test('AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await ficheDeListe(page, 'Portmer');
+  await expect(fiche(page)).toContainText('Médecin : 4 min'); // les deux fichiers sont arrivés
+  await expect(fiche(page)).toContainText('Commerces : offre diversifiée (90)');
+  const t = await textesFiche(page);
+  const [services, limitesServices, vie] = [t.indexOf('Services en voiture'), t.findIndex((x) => x.startsWith('Temps en voiture')), t.indexOf('Vie locale')];
+  expect(services).toBeGreaterThanOrEqual(0);
+  expect(limitesServices).toBeGreaterThan(services);
+  expect(vie).toBeGreaterThan(limitesServices); // après le bloc « Services en voiture », sa phrase des limites comprise
+  expect(t.slice(vie)).toEqual(['Vie locale', ...VIE_PORTMER, LIMITES_VIE]);
+  // H221, R69 : espace insécable avant « : » (lignes et phrase), avant « ans » ; aucune espace ordinaire devant « : ».
+  const brut = (await textesBruts(page)).slice(vie);
+  expect(brut[1]).toBe(`Commerces${NB}: offre diversifiée (90)`);
+  expect(brut[6]).toBe(`Âge moyen${NB}: 43,4${NB}ans (France${NB}: 42,0)`);
+  for (const x of brut) expect(x).not.toMatch(/ :/);
+  await retour(page);
+
+  await ficheDeListe(page, 'Rhinval');
+  const rhinval = await blocVieFiche(page);
+  for (const l of ['Commerces : offre satisfaisante (65)', 'Restaurants : 3', 'Soins : pas de chiffre', 'Âge moyen : 39,6 ans (France : 42,0)']) expect(rhinval).toContain(l);
+});
+
+test('AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes', async ({ page }) => {
+  await servirFixture(page, { jeu: SIX_VIE });
+  const v = await retenirVieLocale(page, SIX_VIE); // posée après servirFixture : elle gagne
+
+  // 1. Le fichier retardé : la carte et la liste sont là, les six lignes inactives, la fiche attend.
+  await page.goto('/?loyer=1200');
+  await prete(page);
+  await expect.poll(() => v.etat.demandes).toBe(1);
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+  await voirCriteres(page);
+  expect(await pastillesInactives(page)).toEqual(Array(18).fill(true));
+  await ficheDeListe(page, 'Portmer');
+  expect(await blocVieFiche(page)).toEqual(['Vie locale', 'Chargement de la vie locale…']);
+  // R71, plan « Annonces » : hors de toute zone d'annonce.
+  expect(await fiche(page).getByText('Chargement de la vie locale…').evaluate((el) => el.closest('[role="status"], [role="alert"], [aria-live]'))).toBeNull();
+  // Reçu : la fiche montre ses six lignes, les pastilles s'activent.
+  await v.repondre();
+  await expect(fiche(page)).toContainText('Commerces : offre diversifiée (90)');
+  expect(await blocVieFiche(page)).toEqual(['Vie locale', ...VIE_PORTMER, LIMITES_VIE]);
+  await retour(page);
+  await voirCriteres(page);
+  await expect(pastilleVie(page, 'Commerces', 'Diversifiée')).toBeEnabled();
+  expect(await pastillesInactives(page)).toEqual(Array(18).fill(false));
+
+  // 2. Rouverte, le fichier en erreur : la catégorie et le bloc de la fiche le disent, avec « Réessayer ».
+  await page.goto('/?loyer=1200');
+  await prete(page);
+  await expect.poll(() => v.etat.demandes).toBe(2);
+  await v.echouer();
+  await voirCriteres(page);
+  const { contenu } = await categorieVie(page);
+  await expect(contenu.getByRole('alert')).toHaveText(INDISPONIBLE);
+  await expect(contenu.getByRole('button', { name: 'Réessayer' })).toBeVisible();
+  await ficheDeListe(page, 'Portmer');
+  await expect(fiche(page).getByRole('alert')).toHaveText(INDISPONIBLE);
+  expect(await blocVieFiche(page)).toEqual(['Vie locale', INDISPONIBLE]);
+  // « Réessayer » de la fiche : le focus au titre du bloc (le bouton disparaît), le fichier redemandé, puis ses lignes.
+  await fiche(page).getByRole('button', { name: 'Réessayer' }).click();
+  await expect(fiche(page).getByRole('heading', { level: 3, name: 'Vie locale' })).toBeFocused();
+  await expect.poll(() => v.etat.demandes).toBe(3);
+  await expect(fiche(page)).toContainText('Chargement de la vie locale…');
+  await v.repondre();
+  await expect(fiche(page)).toContainText('Commerces : offre diversifiée (90)');
+  await expect(page.getByRole('alert')).toHaveCount(0);
+  await expect(fiche(page).getByRole('heading', { level: 3, name: 'Vie locale' })).toBeFocused();
+
+  // 3. Avec vie=commerces:75 et le fichier retardé : aucune liste avant son arrivée, puis 3 communes. Une route à part
+  // (posée en dernier, elle gagne) : la carte n'existe pas avant le fichier, `retenirVieLocale` l'attendrait.
+  let retenue: Route | null = null;
+  await page.route('**/data/vie-locale.json', (r) => {
+    retenue = r;
+  });
+  await page.goto('/?loyer=1200&vie=commerces:75');
+  await expect.poll(() => retenue != null).toBe(true);
+  await page.waitForTimeout(500);
+  await expect(page.getByTestId('carte')).toHaveCount(0);
+  await expect(page.locator('#titre-liste')).toHaveCount(0); // ni affichée, ni cachée dans un onglet
+  await retenue!.fulfill({ json: vieLocaleJson(SIX_VIE) });
+  await prete(page);
+  await listeEst(page, '3 communes passent tes critères', LISTE_COMMERCES_75);
+  expect(adresse(page)).toBe('/?loyer=1200&vie=commerces:75');
+});
+
+test('R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await ficheDeCarte(page, 'Montcher');
+  await expect(fiche(page)).toContainText('Ne passe pas tes critères');
+  expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
+  expect(await blocVieFiche(page)).toEqual([
+    'Vie locale',
+    'Commerces : offre diversifiée (100)',
+    'Restaurants : 9 800',
+    'Services de proximité : offre diversifiée (100)',
+    'Culture : offre culturelle diversifiée (100)',
+    'Soins : bonne offre de soins (91)',
+    'Âge moyen : 40,5 ans (France : 42,0)',
+    LIMITES_VIE,
+  ]);
+});
+
+// Hors critère (décision de l'orchestrateur après la tâche 4) : les valeurs entre parenthèses d'AC-6 à AC-9 disent pourquoi
+// chaque commune passe ; la liste ne les montre pas (D2), la fiche de chacune les donne.
+test('R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent', async ({ page }) => {
+  const cas: [string, string[], [string, string[]][]][] = [
+    // AC-6 : culture.
+    ['/?loyer=1200&vie=culture:60', LISTE_SANS_TERREBASSE, [
+      ['Rhinval', ['Culture : offre culturelle diversifiée (78)']],
+      ['Portmer', ['Culture : offre culturelle diversifiée (83)']],
+      ['Grandeville', ['Culture : offre culturelle diversifiée (100)']],
+      ['Quaibleu', ['Culture : offre culturelle diversifiée (95)']],
+    ]],
+    // AC-7 : soins.
+    ['/?loyer=1200&vie=soins:60', LISTE_SANS_TERREBASSE, [
+      ['Rhinval', ['Soins : pas de chiffre']],
+      ['Portmer', ['Soins : offre de soins satisfaisante (67)']],
+      ['Grandeville', ['Soins : bonne offre de soins (95)']],
+      ['Quaibleu', ['Soins : offre de soins satisfaisante (74)']],
+    ]],
+    // AC-8 : âge moyen.
+    ['/?loyer=1200&vie=age:42', ['Rhinval (67) · 52', 'Grandeville (33) · 31'], [
+      ['Rhinval', ['Âge moyen : 39,6 ans (France : 42,0)']],
+      ['Grandeville', ['Âge moyen : 37,9 ans (France : 42,0)']],
+    ]],
+    // AC-9 : mairie Gauche, commerces 100, restaurants 400, âge 37,9.
+    ['/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50', ['Grandeville (33) · 31'], [
+      ['Grandeville', ['Commerces : offre diversifiée (100)', 'Restaurants : 400', 'Âge moyen : 37,9 ans (France : 42,0)']],
+    ]],
+  ];
+  for (const [chemin, noms, fiches] of cas) {
+    await ouvrir(page, chemin, { jeu: SIX_VIE });
+    await listeEst(page, `${noms.length} commune${noms.length > 1 ? 's passent' : ' passe'} tes critères`, noms);
+    for (const [nom, lignesAttendues] of fiches) {
+      await ficheDeListe(page, nom);
+      const bloc = await blocVieFiche(page);
+      for (const l of lignesAttendues) expect(bloc, `${chemin} · ${nom}`).toContain(l);
+      if (chemin.includes('mairie=gauche')) expect(await textesFiche(page)).toContainEqual(expect.stringMatching(/^Mairie : Gauche\b/));
+      await retour(page);
+    }
+  }
+});
+
+// Hors critère (leçon 2026-11-24-fiche-de-bureau-sans-defilement) : en bureau, la fiche plus haute que l'écran défile ; la
+// phrase des limites de la vie locale, sa dernière phrase, s'amène à l'écran.
+test('fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche', async ({ page }) => {
+  test.skip(page.viewportSize()!.width < 1024, 'bureau');
+  await page.setViewportSize({ width: 1440, height: 700 });
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await ficheDeListe(page, 'Portmer');
+  const derniere = fiche(page).getByText(/^Commerces, restaurants et services/);
+  await expect(derniere).toHaveCount(1);
+  expect(await fiche(page).evaluate((el) => el.scrollHeight > el.clientHeight)).toBe(true); // la fiche défile
+  await derniere.scrollIntoViewIfNeeded();
+  await expect(derniere).toBeInViewport({ ratio: 1 });
+  expect((await fiche(page).boundingBox())!.height).toBeLessThanOrEqual(700 - 2 * 16);
+});
+
 test.describe('téléphone, au toucher', () => {
   test.use({ hasTouch: true });
 

@@ -35,12 +35,17 @@ async function retour(page: Page) {
 }
 /** Les textes de la fiche, titres, paragraphes et lignes, dans l'ordre du document (espaces insécables remis en espaces). */
 const textesFiche = async (page: Page) => (await fiche(page).locator('h3, p, li').allTextContents()).map((t) => nbsp(t).replace(/\s+/g, ' ').trim());
-/** Les textes qui suivent la ligne du chômage (R47 d'emploi). */
+/**
+ * Les textes qui suivent la ligne du chômage (R47 d'emploi), jusqu'au titre du bloc « Vie locale » (R69 de vie-locale :
+ * il vient après « Services en voiture », en fin de fiche ; accord de Vincent en /breakdown de vie-locale).
+ */
 async function sousChomage(page: Page) {
   const t = await textesFiche(page);
   const i = t.findIndex((x) => x.startsWith('Chômage :'));
   expect(i).toBeGreaterThanOrEqual(0);
-  return t.slice(i + 1);
+  const fin = t.indexOf('Vie locale', i + 1);
+  expect(fin).toBeGreaterThan(i);
+  return t.slice(i + 1, fin);
 }
 
 // ---------------------------------------------------------------------------------------------------------------------

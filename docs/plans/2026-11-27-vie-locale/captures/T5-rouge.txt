@@ -1,0 +1,314 @@
+
+Running 14 tests using 2 workers
+
+[1/14] [bureau] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse
+[2/14] [bureau] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:724:10
+
+    Error Context: test-results/vie-locale-AC-10-cas-sûrs--b9d72--sans-habitant-»-4-communes-bureau/error-context.md
+
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:702:10
+
+    Error Context: test-results/vie-locale-AC-7-loyer-1200-4f2d9-Quaibleu-Portmer-Terrebasse-bureau/error-context.md
+
+
+[3/14] [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval
+[4/14] [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:780:10
+
+    Error Context: test-results/vie-locale-AC-18-fichier-r-698d6-’avec-le-fichier-3-communes-bureau/error-context.md
+
+
+[5/14] [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers
+  4) [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: /\(\w+\)$/ })
+    Expected substring: "Commerces : offre diversifiée (90)"
+    Received string:    "← Les 10 premièresPortmer (17)Ville et périphérie · 23 000 habitants46/ 1003e sur 5 communes qui passent650 € par mois pour 52 m² (12,5 €/m²)Estimation du secteur (communes voisines)5 min de la mer en voiture140 km de la montagne à vol d'oiseauMairie : Droite (Divers droite) · « Portmer Avance »Chômage : 7,1 % dans la zone d'emploi de Grandeville (2e trimestre 2026)Services en voitureMédecin : 4 minUrgences : 14 minSupermarché : 3 minCrèche : 12 minÉcole : 2 minCollège : 9 minLycée : 14 minSupérieur : 18 minGare : 6 minGare régionale : 8 minGare grandes lignes : 40 minTemps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas ; les trajets en bus ou à pied ne sont pas comptés. Médecins généralistes libéraux seulement, sans savoir s'ils prennent de nouveaux patients. Urgences : services d'urgence et SMUR, sans savoir s'ils accueillent sans appel au 15. Supermarchés et hypermarchés seulement. Crèches financées par la CAF. Supérieur : universités et grandes écoles, antennes comprises. Gare régionale : 100 000 voyageurs par an ou plus. Gare grandes lignes : gare nationale, ou au moins 4 arrêts de TGV ou d'Intercités par jour ; son temps part parfois de la mairie."
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: /\(\w+\)$/ }) with timeout 5000ms
+      - waiting for getByRole('region', { name: /\(\w+\)$/ })
+        14 × locator resolved to <section aria-labelledby="titre-fiche" class="flex flex-col items-start gap-2 p-4 max-bureau:pb-2 bureau:min-h-0 bureau:overflow-y-auto bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "← Les 10 premièresPortmer (17)Ville et périphérie · 23 000 habitants46/ 1003e sur 5 communes qui passent650 € par mois pour 52 m² (12,5 €/m²)Estimation du secteur (communes voisines)5 min de la mer en voiture140 km de la montagne à vol d'oiseauMairie : Droite (Divers droite) · « Portmer Avance »Chômage : 7,1 % dans la zone d'emploi de Grandeville (2e trimestre 2026)Services en voitureMédecin : 4 minUrgences : 14 minSupermarché : 3 minCrèche : 12 minÉcole : 2 minCollège : 9 minLycée : 14 minSupérieur : 18 minGare : 6 minGare régionale : 8 minGare grandes lignes : 40 minTemps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas ; les trajets en bus ou à pied ne sont pas comptés. Médecins généralistes libéraux seulement, sans savoir s'ils prennent de nouveaux patients. Urgences : services d'urgence et SMUR, sans savoir s'ils accueillent sans appel au 15. Supermarchés et hypermarchés seulement. Crèches financées par la CAF. Supérieur : universités et grandes écoles, antennes comprises. Gare régionale : 100 000 voyageurs par an ou plus. Gare grandes lignes : gare nationale, ou au moins 4 arrêts de TGV ou d'Intercités par jour ; son temps part parfois de la mairie."
+
+
+      747 |   await ficheDeListe(page, 'Portmer');
+      748 |   await expect(fiche(page)).toContainText('Médecin : 4 min'); // les deux fichiers sont arrivés
+    > 749 |   await expect(fiche(page)).toContainText('Commerces : offre diversifiée (90)');
+          |                             ^
+      750 |   const t = await textesFiche(page);
+      751 |   const [services, limitesServices, vie] = [t.indexOf('Services en voiture'), t.findIndex((x) => x.startsWith('Temps en voiture')), t.indexOf('Vie locale')];
+      752 |   expect(services).toBeGreaterThanOrEqual(0);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:749:29
+
+    Error Context: test-results/vie-locale-AC-15-loyer-120-0212d-es-limites-fiche-de-Rhinval-bureau/error-context.md
+
+
+[6/14] [bureau] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent
+  5) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Restaurants : 9 800"
+    Received array: ["Ville dense · 2 100 000 habitants", "Ne passe pas tes critères", "Loyer 1 560 € : au-dessus de ton plafond de 1 200 €", "1 560 € par mois pour 52 m² (30,0 €/m²)", "2 h 15 de la mer en voiture", "280 km de la montagne à vol d'oiseau", "Mairie : Divers · « Montcher demain »", "Chômage : 6,8 % dans la zone d'emploi de Montcher (2e trimestre 2026)", "Services en voiture", "Médecin : 1 min", …]
+
+      833 |   await ficheDeCarte(page, 'Montcher');
+      834 |   await expect(fiche(page)).toContainText('Ne passe pas tes critères');
+    > 835 |   expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
+          |                                   ^
+      836 |   expect(await blocVieFiche(page)).toEqual([
+      837 |     'Vie locale',
+      838 |     'Commerces : offre diversifiée (100)',
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:835:35
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+
+[7/14] [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche
+  6) [bureau] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:881:20
+
+    Error Context: test-results/vie-locale-R69-—-les-valeu-739ef-he-des-communes-qui-passent-bureau/error-context.md
+
+
+[8/14] [mobile] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse
+  7) [mobile] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:702:10
+
+    Error Context: test-results/vie-locale-AC-7-loyer-1200-4f2d9-Quaibleu-Portmer-Terrebasse-mobile/error-context.md
+
+
+[9/14] [mobile] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes
+  8) [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche 
+
+    Error: expect(locator).toHaveCount(expected) failed
+
+    Locator:  getByRole('region', { name: /\(\w+\)$/ }).getByText(/^Commerces, restaurants et services/)
+    Expected: 1
+    Received: 0
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveCount" getByRole('region', { name: /\(\w+\)$/ }).getByText(/^Commerces, restaurants et services/) with timeout 5000ms
+      - waiting for getByRole('region', { name: /\(\w+\)$/ }).getByText(/^Commerces, restaurants et services/)
+        14 × locator resolved to 0 elements
+           - unexpected value "0"
+
+
+      895 |   await ficheDeListe(page, 'Portmer');
+      896 |   const derniere = fiche(page).getByText(/^Commerces, restaurants et services/);
+    > 897 |   await expect(derniere).toHaveCount(1);
+          |                          ^
+      898 |   expect(await fiche(page).evaluate((el) => el.scrollHeight > el.clientHeight)).toBe(true); // la fiche défile
+      899 |   await derniere.scrollIntoViewIfNeeded();
+      900 |   await expect(derniere).toBeInViewport({ ratio: 1 });
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:897:26
+
+    Error Context: test-results/vie-locale-fiche-longue-en-972c3-en-faisant-défiler-la-fiche-bureau/error-context.md
+
+
+[10/14] [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval
+  9) [mobile] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:724:10
+
+    Error Context: test-results/vie-locale-AC-10-cas-sûrs--b9d72--sans-habitant-»-4-communes-mobile/error-context.md
+
+
+[11/14] [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes
+  10) [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:780:10
+
+    Error Context: test-results/vie-locale-AC-18-fichier-r-698d6-’avec-le-fichier-3-communes-mobile/error-context.md
+
+
+[12/14] [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers
+  11) [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: /\(\w+\)$/ })
+    Expected substring: "Commerces : offre diversifiée (90)"
+    Received string:    "← Les 10 premièresPortmer (17)Ville et périphérie · 23 000 habitants46/ 1003e sur 5 communes qui passent650 € par mois pour 52 m² (12,5 €/m²)Estimation du secteur (communes voisines)5 min de la mer en voiture140 km de la montagne à vol d'oiseauMairie : Droite (Divers droite) · « Portmer Avance »Chômage : 7,1 % dans la zone d'emploi de Grandeville (2e trimestre 2026)Services en voitureMédecin : 4 minUrgences : 14 minSupermarché : 3 minCrèche : 12 minÉcole : 2 minCollège : 9 minLycée : 14 minSupérieur : 18 minGare : 6 minGare régionale : 8 minGare grandes lignes : 40 minTemps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas ; les trajets en bus ou à pied ne sont pas comptés. Médecins généralistes libéraux seulement, sans savoir s'ils prennent de nouveaux patients. Urgences : services d'urgence et SMUR, sans savoir s'ils accueillent sans appel au 15. Supermarchés et hypermarchés seulement. Crèches financées par la CAF. Supérieur : universités et grandes écoles, antennes comprises. Gare régionale : 100 000 voyageurs par an ou plus. Gare grandes lignes : gare nationale, ou au moins 4 arrêts de TGV ou d'Intercités par jour ; son temps part parfois de la mairie."
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: /\(\w+\)$/ }) with timeout 5000ms
+      - waiting for getByRole('region', { name: /\(\w+\)$/ })
+        14 × locator resolved to <section aria-labelledby="titre-fiche" class="flex flex-col items-start gap-2 p-4 max-bureau:pb-2 bureau:min-h-0 bureau:overflow-y-auto bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "← Les 10 premièresPortmer (17)Ville et périphérie · 23 000 habitants46/ 1003e sur 5 communes qui passent650 € par mois pour 52 m² (12,5 €/m²)Estimation du secteur (communes voisines)5 min de la mer en voiture140 km de la montagne à vol d'oiseauMairie : Droite (Divers droite) · « Portmer Avance »Chômage : 7,1 % dans la zone d'emploi de Grandeville (2e trimestre 2026)Services en voitureMédecin : 4 minUrgences : 14 minSupermarché : 3 minCrèche : 12 minÉcole : 2 minCollège : 9 minLycée : 14 minSupérieur : 18 minGare : 6 minGare régionale : 8 minGare grandes lignes : 40 minTemps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas ; les trajets en bus ou à pied ne sont pas comptés. Médecins généralistes libéraux seulement, sans savoir s'ils prennent de nouveaux patients. Urgences : services d'urgence et SMUR, sans savoir s'ils accueillent sans appel au 15. Supermarchés et hypermarchés seulement. Crèches financées par la CAF. Supérieur : universités et grandes écoles, antennes comprises. Gare régionale : 100 000 voyageurs par an ou plus. Gare grandes lignes : gare nationale, ou au moins 4 arrêts de TGV ou d'Intercités par jour ; son temps part parfois de la mairie."
+
+
+      747 |   await ficheDeListe(page, 'Portmer');
+      748 |   await expect(fiche(page)).toContainText('Médecin : 4 min'); // les deux fichiers sont arrivés
+    > 749 |   await expect(fiche(page)).toContainText('Commerces : offre diversifiée (90)');
+          |                             ^
+      750 |   const t = await textesFiche(page);
+      751 |   const [services, limitesServices, vie] = [t.indexOf('Services en voiture'), t.findIndex((x) => x.startsWith('Temps en voiture')), t.indexOf('Vie locale')];
+      752 |   expect(services).toBeGreaterThanOrEqual(0);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:749:29
+
+    Error Context: test-results/vie-locale-AC-15-loyer-120-0212d-es-limites-fiche-de-Rhinval-mobile/error-context.md
+
+
+[13/14] [mobile] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent
+  12) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Restaurants : 9 800"
+    Received array: ["Ville dense · 2 100 000 habitants", "Ne passe pas tes critères", "Loyer 1 560 € : au-dessus de ton plafond de 1 200 €", "1 560 € par mois pour 52 m² (30,0 €/m²)", "2 h 15 de la mer en voiture", "280 km de la montagne à vol d'oiseau", "Mairie : Divers · « Montcher demain »", "Chômage : 6,8 % dans la zone d'emploi de Montcher (2e trimestre 2026)", "Services en voiture", "Médecin : 1 min", …]
+
+      833 |   await ficheDeCarte(page, 'Montcher');
+      834 |   await expect(fiche(page)).toContainText('Ne passe pas tes critères');
+    > 835 |   expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
+          |                                   ^
+      836 |   expect(await blocVieFiche(page)).toEqual([
+      837 |     'Vie locale',
+      838 |     'Commerces : offre diversifiée (100)',
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:835:35
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+
+[14/14] [mobile] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche
+  13) [mobile] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent 
+
+    Error: expect(received).toBeGreaterThanOrEqual(expected)
+
+    Expected: >= 0
+    Received:    -1
+
+      662 |   const t = await textesFiche(page);
+      663 |   const i = t.indexOf('Vie locale');
+    > 664 |   expect(i).toBeGreaterThanOrEqual(0);
+          |             ^
+      665 |   return t.slice(i);
+      666 | }
+      667 | /** Ouvre la fiche de `nom` depuis la liste (390 px : son onglet), puis attend qu'elle soit affichée. */
+        at blocVieFiche (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:664:13)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:881:20
+
+    Error Context: test-results/vie-locale-R69-—-les-valeu-739ef-he-des-communes-qui-passent-mobile/error-context.md
+
+
+  13 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse 
+    [bureau] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes 
+    [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+    [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent 
+    [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche 
+    [mobile] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse 
+    [mobile] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+    [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent 
+  1 skipped
