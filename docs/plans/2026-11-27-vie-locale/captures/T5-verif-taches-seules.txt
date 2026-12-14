@@ -1,0 +1,34 @@
+2026-12-14 18:45:27 HEAD d4bc3b9 charge { 5.87 7.10 7.33 }
+
+Running 26 tests using 2 workers
+
+  ✓   1 [bureau] › tests/e2e/services.spec.ts:96:1 › AC-7 / : le pied de page cite l’Insee (temps d’accès) et les gares grandes lignes, à côté des mentions des tranches précédentes (2.0s)
+  ✓   2 [bureau] › tests/e2e/services.spec.ts:54:1 › AC-6 /?loyer=1200 : fiches de Portmer (11 temps dans l’ordre sous le chômage, phrase des limites, sans traversée), Terrebasse, Quaibleu et Rhinval (2.7s)
+  ✓   3 [bureau] › tests/e2e/services.spec.ts:205:1 › fiche longue en bureau (1 440 × 700) : la phrase de la traversée de Portmer s’amène à l’écran en faisant défiler la fiche (1.3s)
+  ✓   4 [bureau] › tests/e2e/services.spec.ts:425:1 › AC-10 /?loyer=1200&services=gare:10 : changer de type garde « 10 min » ; sans temps coché, le type ne filtre pas (1.2s)
+  ✓   5 [bureau] › tests/e2e/services.spec.ts:462:1 › AC-18 /?loyer=1200, « 30 min » pour « Urgences » : urgences:30, 4 communes, raison de Terrebasse ; puis « 15 min » : urgences:15, 2 communes, raisons de Quaibleu et de Rhinval (3.6s)
+  ✓   6 [bureau] › tests/e2e/services.spec.ts:675:1 › AC-15 fichier des temps retardé : carte, liste et fiche « Chargement des temps… », réglages inactifs ; en erreur, catégorie et fiche disent l’erreur, « Réessayer » ; avec services=medecin:10, aucune liste avant le fichier (3.3s)
+  ✓   8 [bureau] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes (3.0s)
+  ✓   9 [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (1.5s)
+  ✓   7 [bureau] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse (5.1s)
+  ✓  11 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (1.6s)
+  ✓  10 [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (3.7s)
+  ✓  13 [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche (1.1s)
+  ✓  12 [bureau] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent (4.4s)
+  ✓  14 [mobile] › tests/e2e/services.spec.ts:54:1 › AC-6 /?loyer=1200 : fiches de Portmer (11 temps dans l’ordre sous le chômage, phrase des limites, sans traversée), Terrebasse, Quaibleu et Rhinval (2.3s)
+  -  16 [mobile] › tests/e2e/services.spec.ts:205:1 › fiche longue en bureau (1 440 × 700) : la phrase de la traversée de Portmer s’amène à l’écran en faisant défiler la fiche
+  ✓  15 [mobile] › tests/e2e/services.spec.ts:96:1 › AC-7 / : le pied de page cite l’Insee (temps d’accès) et les gares grandes lignes, à côté des mentions des tranches précédentes (1.9s)
+  ✓  17 [mobile] › tests/e2e/services.spec.ts:425:1 › AC-10 /?loyer=1200&services=gare:10 : changer de type garde « 10 min » ; sans temps coché, le type ne filtre pas (986ms)
+  ✓  18 [mobile] › tests/e2e/services.spec.ts:462:1 › AC-18 /?loyer=1200, « 30 min » pour « Urgences » : urgences:30, 4 communes, raison de Terrebasse ; puis « 15 min » : urgences:15, 2 communes, raisons de Quaibleu et de Rhinval (2.5s)
+  ✓  19 [mobile] › tests/e2e/services.spec.ts:675:1 › AC-15 fichier des temps retardé : carte, liste et fiche « Chargement des temps… », réglages inactifs ; en erreur, catégorie et fiche disent l’erreur, « Réessayer » ; avec services=medecin:10, aucune liste avant le fichier (2.7s)
+  ✓  21 [mobile] › tests/e2e/vie-locale.spec.ts:721:1 › AC-10 cas sûrs (Terrebasse population 0), /?loyer=1200 : fiche de Terrebasse, six « pas de chiffre » ; « Limitée » pour « Commerces » : Terrebasse écartée, « Commerces : pas de chiffre, commune sans habitant », 4 communes (2.1s)
+  ✓  22 [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (1.0s)
+  ✓  20 [mobile] › tests/e2e/vie-locale.spec.ts:695:1 › AC-7 /?loyer=1200, « Satisfaisante » pour « Soins » : vie=soins:60, 4 communes (Rhinval sans chiffre passe, sans raison ; fiche « Soins : pas de chiffre ») ; « Bonne » : vie=soins:75, 2 communes (Rhinval, Grandeville) ; raisons de Quaibleu, Portmer, Terrebasse (3.4s)
+  ✓  24 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (1.3s)
+  ✓  23 [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (2.7s)
+  -  26 [mobile] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche
+  ✓  25 [mobile] › tests/e2e/vie-locale.spec.ts:850:1 › R69 — les valeurs entre parenthèses d’AC-6, AC-7, AC-8 et AC-9 se lisent dans la fiche des communes qui passent (3.0s)
+
+  2 skipped
+  24 passed (31.9s)
+code de sortie 0

@@ -1,0 +1,6 @@
+2026-12-14 18:45:19 HEAD d4bc3b9
+
+> carte-ou-vivre@0.0.0 typecheck
+> tsc --noEmit -p .
+
+code de sortie 0

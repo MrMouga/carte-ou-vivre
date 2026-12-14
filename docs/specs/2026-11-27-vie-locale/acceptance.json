@@ -137,7 +137,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « Satisfaisante » pour « Soins » et ouvre la fiche de Rhinval, puis coche « Bonne » et ouvre la fiche de Quaibleu",
       "then": "avec « Satisfaisante » : l'adresse devient /?loyer=1200&vie=soins:60 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (sans chiffre, elle passe, sans raison), Portmer (17) 46 (67), Grandeville (33) 31 (95), Quaibleu (13) 9 (74) ; la fiche de Rhinval contient « Soins : pas de chiffre » ; avec « Bonne » : /?loyer=1200&vie=soins:75, « 2 communes passent tes critères » puis Rhinval (67) 52, Grandeville (33) 31 ; Quaibleu écartée (74 sous 75) avec la raison « Soins 74 : sous ton niveau « Bonne » (75) », Portmer avec « Soins 67 : sous ton niveau « Bonne » (75) », Terrebasse avec « Soins 36 : sous ton niveau « Bonne » (75) »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-8",
@@ -161,7 +161,7 @@
       "given": "Fixture « 6 communes », variante « cas sûrs » (Terrebasse population 0), page ouverte sur /?loyer=1200",
       "when": "l'utilisateur ouvre la fiche de Terrebasse, puis coche « Limitée » pour « Commerces »",
       "then": "la fiche contient « Commerces : pas de chiffre », « Restaurants : pas de chiffre », « Services de proximité : pas de chiffre », « Culture : pas de chiffre », « Soins : pas de chiffre », « Âge moyen : pas de chiffre » ; avec « Limitée » : Terrebasse est écartée avec la raison « Commerces : pas de chiffre, commune sans habitant » ; la liste montre « 4 communes passent tes critères »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-11",
@@ -201,7 +201,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur ouvre la fiche de Portmer, puis celle de Rhinval",
       "then": "la fiche de Portmer contient, après le bloc « Services en voiture » et dans l'ordre, « Vie locale », « Commerces : offre diversifiée (90) », « Restaurants : 12 », « Services de proximité : offre diversifiée (85) », « Culture : offre culturelle diversifiée (83) », « Soins : offre de soins satisfaisante (67) », « Âge moyen : 43,4 ans (France : 42,0) », puis la phrase des limites de H221 ; la fiche de Rhinval contient « Commerces : offre satisfaisante (65) », « Restaurants : 3 », « Soins : pas de chiffre », « Âge moyen : 39,6 ans (France : 42,0) »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-16",
@@ -225,7 +225,7 @@
       "given": "Fixture « 6 communes », le fichier de la vie locale retardé de 3 s par le test, puis mis en erreur",
       "when": "l'utilisateur ouvre /?loyer=1200, puis /?loyer=1200&vie=commerces:75",
       "then": "sur /?loyer=1200, la carte et la liste (5 communes) s'affichent avant que le fichier réponde ; pendant ce temps les pastilles des six lignes sont inactives et la fiche de Portmer dit « Chargement de la vie locale… » ; une fois le fichier reçu, les pastilles s'activent et la fiche montre ses six lignes ; en erreur, la catégorie et le bloc de la fiche disent « Vie locale indisponible. » avec « Réessayer », qui recharge le fichier ; sur /?loyer=1200&vie=commerces:75, la liste n'apparaît qu'avec le fichier, directement filtrée (3 communes)",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-19",

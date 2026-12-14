@@ -1,0 +1,88 @@
+18:51:51 === A fixture 1440x900 ===
+18:51:52   A1 carte prête ; demandes 1, fichier reçu false
+18:51:52   A1 liste : « 5 communes passent tes critères » ["Terrebasse (23) · 65","Rhinval (67) · 52","Portmer (17) · 46","Grandeville (33) · 31","Quaibleu (13) · 9"] ; fichier reçu à ce moment : false
+18:51:52   A1 pastilles des six lignes : 18, inactives 18 ; fichier reçu : false
+18:51:52   A1 cases de la mairie actives : 6
+18:51:52   A1 bloc de la fiche : ["Vie locale","Chargement de la vie locale…"] ; fichier reçu : false
+18:51:52   A1 « Chargement… » dans une zone d'annonce : false
+18:51:55   A1 reçu, bloc brut : ["Vie locale","Commerces : offre diversifiée (90)","Restaurants : 12","Services de proximité : offre diversifiée (85)","Culture : offre culturelle diversifiée (83)","Soins : offre de soins satisfaisante (67)","Âge moyen : 43,4 ans (France : 42,0)","Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023."]
+18:51:55   A1 phrase des limites = H221 (blanc) : true ; « \u00a0: » 4 fois ; « ␣: » 0 fois
+18:51:55   A1 structure : {"h3":["Services en voiture","Vie locale"],"tag":"H3","enfants":["H3","DL","P"],"dernier":true,"lignesDeListe":0,"statusPage":1,"ariaLivePage":3,"groupesDansBloc":0}
+18:51:55   A1 après réception : pastilles inactives 0 sur 18
+18:51:59   A2 catégorie : alertes 1 « Vie locale indisponible. », Réessayer 1
+18:51:59   A2 fiche : bloc ["Vie locale","Vie locale indisponible.","Réessayer"] ; alertes dans la fiche 1 ; alertes dans la page 2
+18:51:59   A2 après « Réessayer » : focus H3 « Vie locale »
+18:52:03   A2 demandes /data/ après « Réessayer » : ["/data/vie-locale.json"] (compteur de la route : 2 → 3) ; alertes restantes 0
+18:52:04   A3 à +1,5 s : {"carte":0,"titreListe":0,"recu":false,"ms":1579}
+18:52:06   A3 liste après le fichier (+3413 ms) : ["Portmer (17) · 46","Grandeville (33) · 31","Quaibleu (13) · 9"] ; adresse ?loyer=1200&vie=commerces:75
+18:52:06   erreurs de page : aucune
+18:52:06 === A fixture 390x844 ===
+18:52:07   A1 carte prête ; demandes 0, fichier reçu false
+18:52:07   A1 liste : « 5 communes passent tes critères » ["Terrebasse (23) · 65","Rhinval (67) · 52","Portmer (17) · 46","Grandeville (33) · 31","Quaibleu (13) · 9"] ; fichier reçu à ce moment : false
+18:52:07   A1 pastilles des six lignes : 18, inactives 18 ; fichier reçu : false
+18:52:07   A1 cases de la mairie actives : 6
+18:52:07   A1 bloc de la fiche : ["Vie locale","Chargement de la vie locale…"] ; fichier reçu : false
+18:52:07   A1 « Chargement… » dans une zone d'annonce : false
+18:52:10   A1 reçu, bloc brut : ["Vie locale","Commerces : offre diversifiée (90)","Restaurants : 12","Services de proximité : offre diversifiée (85)","Culture : offre culturelle diversifiée (83)","Soins : offre de soins satisfaisante (67)","Âge moyen : 43,4 ans (France : 42,0)","Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023."]
+18:52:10   A1 phrase des limites = H221 (blanc) : true ; « \u00a0: » 4 fois ; « ␣: » 0 fois
+18:52:10   A1 structure : {"h3":["Services en voiture","Vie locale"],"tag":"H3","enfants":["H3","DL","P"],"dernier":true,"lignesDeListe":0,"statusPage":1,"ariaLivePage":3,"groupesDansBloc":0}
+18:52:10   A1 après réception : pastilles inactives 0 sur 18
+18:52:14   A2 catégorie : alertes 1 « Vie locale indisponible. », Réessayer 1
+18:52:14   A2 fiche : bloc ["Vie locale","Vie locale indisponible.","Réessayer"] ; alertes dans la fiche 1 ; alertes dans la page 1
+18:52:14   A2 après « Réessayer » : focus H3 « Vie locale »
+18:52:18   A2 demandes /data/ après « Réessayer » : ["/data/vie-locale.json"] (compteur de la route : 2 → 3) ; alertes restantes 0
+18:52:19   A3 à +1,5 s : {"carte":0,"titreListe":0,"recu":false,"ms":1577}
+18:52:21   A3 liste après le fichier (+3446 ms) : ["Portmer (17) · 46","Grandeville (33) · 31","Quaibleu (13) · 9"] ; adresse ?loyer=1200&vie=commerces:75
+18:52:21   erreurs de page : aucune
+18:52:21 === B vraies données (version construite) ===
+18:52:22   fond : secours
+18:52:23   Auch (32013, 32), recherche « 32000 » ; fichier servi : {"commerces":100,"restaurants":42,"services":100,"culture":95,"soins":75,"age":453}, age_france 420
+18:52:23     Vie locale
+18:52:23     Commerces : offre diversifiée (100)
+18:52:23     Restaurants : 42
+18:52:23     Services de proximité : offre diversifiée (100)
+18:52:23     Culture : offre culturelle diversifiée (95)
+18:52:23     Soins : bonne offre de soins (75)
+18:52:23     Âge moyen : 45,3 ans (France : 42,0)
+18:52:23     Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:52:24   fond : secours
+18:52:25   Île-de-Sein (29083, 29), recherche « 29990 » ; fichier servi : {"commerces":30,"restaurants":3,"services":35,"culture":null,"soins":null,"age":580}, age_france 420
+18:52:25     Vie locale
+18:52:25     Commerces : offre limitée (30)
+18:52:25     Restaurants : 3
+18:52:25     Services de proximité : offre limitée (35)
+18:52:25     Culture : pas de chiffre
+18:52:25     Soins : pas de chiffre
+18:52:25     Âge moyen : 58,0 ans (France : 42,0)
+18:52:25     Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:52:26   fond : secours
+18:52:26   Beaumont-en-Verdunois (55039, 55), recherche « 55100 » ; fichier servi : {"commerces":null,"restaurants":null,"services":null,"culture":null,"soins":null,"age":null}, age_france 420
+18:52:26     Vie locale
+18:52:26     Commerces : pas de chiffre
+18:52:26     Restaurants : pas de chiffre
+18:52:26     Services de proximité : pas de chiffre
+18:52:26     Culture : pas de chiffre
+18:52:26     Soins : pas de chiffre
+18:52:26     Âge moyen : pas de chiffre
+18:52:26     Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:52:28   fond : secours
+18:52:28   Bompas (66021, 66), recherche « 66430 » ; fichier servi : {"commerces":75,"restaurants":0,"services":80,"culture":99,"soins":85,"age":455}, age_france 420
+18:52:28     Vie locale
+18:52:28     Commerces : offre diversifiée (75)
+18:52:28     Restaurants : aucun recensé
+18:52:28     Services de proximité : offre diversifiée (80)
+18:52:28     Culture : offre culturelle diversifiée (99)
+18:52:28     Soins : bonne offre de soins (85)
+18:52:28     Âge moyen : 45,5 ans (France : 42,0)
+18:52:28     Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:52:30   fond : secours
+18:52:30   L'Île-d'Yeu (85113, 85), recherche « 85350 » ; fichier servi : {"commerces":90,"restaurants":15,"services":100,"culture":70,"soins":45,"age":499}, age_france 420
+18:52:30     Vie locale
+18:52:30     Commerces : offre diversifiée (90)
+18:52:30     Restaurants : 15
+18:52:30     Services de proximité : offre diversifiée (100)
+18:52:30     Culture : offre culturelle satisfaisante (70)
+18:52:30     Soins : offre de soins limitée (45)
+18:52:30     Âge moyen : 49,9 ans (France : 42,0)
+18:52:30     Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:52:30   L'Île-d'Yeu 1440x700 : dernière phrase avant défilement 1208-1332 px ; après : 543-667 px ; fiche 16-684 ; = H221 : true ; dernier texte du bloc = phrase : true

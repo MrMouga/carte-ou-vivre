@@ -1,0 +1,25 @@
+2026-12-14 18:45:19 HEAD d4bc3b9
+
+> carte-ou-vivre@0.0.0 build
+> vite build
+
+vite v8.3.2 building client environment for production...
+transforming...
+✓ 84 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/version.txt                                0.04 kB │ gzip:   0.05 kB
+dist/index.html                                 0.42 kB │ gzip:   0.28 kB
+dist/assets/classer.worker-CVP9F72v.js          1.07 kB
+dist/assets/maplibre-gl-worker-BAEWVkqd.js    510.98 kB
+dist/assets/index-Y65fuNMX.css                107.60 kB │ gzip:  16.66 kB
+dist/assets/index-BOeS4e9W.js               1,432.07 kB │ gzip: 406.23 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.99s
+code de sortie 0
+dist/version.txt : d4bc3b9d0e875186972ca09c0342361b96a9e6e6
