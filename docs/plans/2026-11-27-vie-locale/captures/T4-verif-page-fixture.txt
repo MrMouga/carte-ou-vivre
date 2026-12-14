@@ -1,0 +1,224 @@
+# Page de dev (vite --port 4190), fixture « 6 communes · vie locale » servie par servirFixture de tests/e2e/lib/carte.ts (emploi.json de la fixture d'emploi compris) ; spec jetable verif-t4/verif.spec.ts, 6 passed, bureau 1440x900 et mobile 390x844
+## res-AC16-bureau
+{
+ "/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3": {
+  "reecrite": "/?loyer=1200&vie=age:42",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "42 ans",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ },
+ "/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche": {
+  "reecrite": "/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "3",
+   "Gauche",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 1
+ },
+ "/?loyer=1200&vie=soins:10": {
+  "reecrite": "/?loyer=1200",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ },
+ "/?loyer=1200&metier=A9Z99&vie=restaurants:3&mairie=gauche": {
+  "reecrite": "/?loyer=1200&mairie=gauche&vie=restaurants:3",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "3",
+   "Gauche",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ }
+}
+## res-AC16-mobile
+{
+ "/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3": {
+  "reecrite": "/?loyer=1200&vie=age:42",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "42 ans",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ },
+ "/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche": {
+  "reecrite": "/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "3",
+   "Gauche",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 1
+ },
+ "/?loyer=1200&vie=soins:10": {
+  "reecrite": "/?loyer=1200",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ },
+ "/?loyer=1200&metier=A9Z99&vie=restaurants:3&mairie=gauche": {
+  "reecrite": "/?loyer=1200&mairie=gauche&vie=restaurants:3",
+  "cochees_reglages": [
+   "Louer",
+   "Appartement",
+   "Total",
+   "3",
+   "Gauche",
+   "Toutes"
+  ],
+  "libelle_infirmiers": 0
+ }
+}
+## res-AC17-bureau
+{
+ "Réglages": {
+  "texte": "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) · Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) · Âge moyen : Insee, recensement de la population 2023 · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors",
+  "dernierDuParent": false,
+  "suivant": [
+   "P",
+   "status",
+   true
+  ],
+  "parent": [
+   "SECTION",
+   null,
+   "Réglages"
+  ],
+  "rect": {
+   "x": 25,
+   "y": 309.5,
+   "width": 322,
+   "height": 438.46875,
+   "top": 309.5,
+   "right": 347,
+   "bottom": 747.96875,
+   "left": 25
+  },
+  "vh": 900
+ }
+}
+## res-AC17-mobile
+{
+ "Critères": {
+  "texte": "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) · Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) · Âge moyen : Insee, recensement de la population 2023 · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors",
+  "dernierDuParent": true,
+  "suivant": null,
+  "parent": [
+   "DIV",
+   "tabpanel",
+   null
+  ],
+  "rect": {
+   "x": 16,
+   "y": 506.515625,
+   "width": 358,
+   "height": 393.9375,
+   "top": 506.515625,
+   "right": 374,
+   "bottom": 900.453125,
+   "left": 16
+  },
+  "vh": 844
+ },
+ "Les 10 premières": {
+  "texte": "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) · Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) · Âge moyen : Insee, recensement de la population 2023 · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors",
+  "dernierDuParent": true,
+  "suivant": null,
+  "parent": [
+   "DIV",
+   "tabpanel",
+   null
+  ],
+  "rect": {
+   "x": 16,
+   "y": 506.265625,
+   "width": 358,
+   "height": 393.9375,
+   "top": 506.265625,
+   "right": 374,
+   "bottom": 900.203125,
+   "left": 16
+  },
+  "vh": 844
+ }
+}
+## res-H222-bureau
+{
+ "raisonsBrutes": [
+  "Commerces 60⍽: sous ton niveau «⍽Diversifiée⍽» (75)",
+  "Restaurants 2⍽: sous ton minimum de 3",
+  "Âge moyen 47,8⍽ans⍽: au-dessus de ton plafond de 42⍽ans",
+  "Médecin⍽: 18⍽min",
+  "Urgences⍽: plus d'une heure",
+  "Supermarché⍽: 8⍽min",
+  "Crèche⍽: 34⍽min",
+  "École⍽: 5⍽min",
+  "Collège⍽: 16⍽min",
+  "Lycée⍽: 24⍽min",
+  "Supérieur⍽: plus d'une heure",
+  "Gare⍽: 41⍽min",
+  "Gare régionale⍽: plus d'une heure",
+  "Gare grandes lignes⍽: plus d'une heure"
+ ],
+ "console": [
+  "debug: [vite] connecting...",
+  "debug: [vite] connected.",
+  "info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+  "debug: [vite] connecting...",
+  "debug: [vite] connected."
+ ],
+ "isDev": true
+}
+## res-H222-mobile
+{
+ "raisonsBrutes": [
+  "Commerces 60⍽: sous ton niveau «⍽Diversifiée⍽» (75)",
+  "Restaurants 2⍽: sous ton minimum de 3",
+  "Âge moyen 47,8⍽ans⍽: au-dessus de ton plafond de 42⍽ans",
+  "Médecin⍽: 18⍽min",
+  "Urgences⍽: plus d'une heure",
+  "Supermarché⍽: 8⍽min",
+  "Crèche⍽: 34⍽min",
+  "École⍽: 5⍽min",
+  "Collège⍽: 16⍽min",
+  "Lycée⍽: 24⍽min",
+  "Supérieur⍽: plus d'une heure",
+  "Gare⍽: 41⍽min",
+  "Gare régionale⍽: plus d'une heure",
+  "Gare grandes lignes⍽: plus d'une heure"
+ ],
+ "console": [
+  "debug: [vite] connecting...",
+  "debug: [vite] connected.",
+  "info: %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold",
+  "debug: [vite] connecting...",
+  "debug: [vite] connected."
+ ],
+ "isDev": true
+}

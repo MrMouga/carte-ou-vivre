@@ -1,0 +1,18 @@
+# Recompte Python indépendant (scratchpad verif-t4/recompte.py : jointure par code INSEE communes.json × vie-locale.json, loyer Math.round(m2*52) <= 1200, R68)
+communes.json 34746 vie-locale codes 34746 codes absents de vie: 0
+pop 0 : 6
+/?loyer=1200 34674
+/?loyer=1200&vie=commerces:60,restaurants:10,age:50 1273
+/?loyer=1200&vie=restaurants:3 4994
+/?loyer=1200&vie=age:42 10555
+/?loyer=1200&vie=soins:75 4122
+/?loyer=1200&vie=commerces:60,restaurants:3,age:42 1223
+/?loyer=1200&vie=commerces:75 4426
+/?loyer=1200&vie=restaurants:1 13994
+
+# Page construite (vite preview --port 4181, version 03bc162, vraies données, vrai fond IGN) : script verif-t4/compte-page.mjs
+version servie 03bc162725dbc64e0c95ce79f9cf447b7fbbace3
+/?loyer=1200&vie=commerces:60,restaurants:10,age:50 -> adresse ?loyer=1200&vie=commerces:60,restaurants:10,age:50 ; « 1 273 communes passent tes critères » ; fond ign ; en tête 1 · Digoin (71) · 66 · 410 € · 4 h 32 ; 9288 ms
+/?loyer=1200&vie=restaurants:3 -> adresse ?loyer=1200&vie=restaurants:3 ; « 4 994 communes passent tes critères » ; fond ign ; en tête 1 · Coucouron (07) · 72 · 342 € · 3 h 18 ; 3411 ms
+/?loyer=1200&vie=commerces:60,restaurants:3,age:42 -> adresse ?loyer=1200&vie=commerces:60,restaurants:3,age:42 ; « 1 223 communes passent tes critères » ; fond ign ; en tête 1 · Saint-Pal-de-Mons (43) · 66 · 407 € · 3 h 22 ; 3334 ms
+console : ["warning: [.WebGL-0x11c0043fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x11c0043fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x11c0043fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","warning: [.WebGL-0x11c0043fc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"]

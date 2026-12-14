@@ -113,7 +113,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « 3 » pour « Restaurants » et ouvre la fiche de Terrebasse, puis coche « 10 »",
       "then": "avec « 3 » : l'adresse devient /?loyer=1200&vie=restaurants:3 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (3 restaurants, égal au minimum, elle passe), Portmer (17) 46, Grandeville (33) 31, Quaibleu (13) 9 ; les raisons de Terrebasse contiennent « Restaurants 2 : sous ton minimum de 3 » ; avec « 10 » : /?loyer=1200&vie=restaurants:10, « 3 communes passent tes critères », Rhinval écartée avec la raison « Restaurants 3 : sous ton minimum de 10 »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-5",
@@ -121,7 +121,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « Limitée » pour « Services de proximité », puis « Satisfaisante »",
       "then": "avec « Limitée » : l'adresse devient /?loyer=1200&vie=services:30 et la liste montre 5 communes (Terrebasse, 40, passe) ; avec « Satisfaisante » : /?loyer=1200&vie=services:60, « 4 communes passent tes critères », Terrebasse écartée avec la raison « Services de proximité 40 : sous ton niveau « Satisfaisante » (60) »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-6",
@@ -129,7 +129,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « Satisfaisante » pour « Culture » et ouvre la fiche de Terrebasse",
       "then": "l'adresse devient /?loyer=1200&vie=culture:60 ; la liste montre « 4 communes passent tes critères » puis Rhinval (67) 52 (78), Portmer (17) 46 (83), Grandeville (33) 31 (100), Quaibleu (13) 9 (95) ; les raisons de Terrebasse contiennent « Culture 36 : sous ton niveau « Satisfaisante » (60) »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-7",
@@ -145,7 +145,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200",
       "when": "l'utilisateur coche « 42 ans » pour « Âge moyen » et ouvre la fiche de Quaibleu, puis coche « 50 ans »",
       "then": "avec « 42 ans » : l'adresse devient /?loyer=1200&vie=age:42 ; la liste montre « 2 communes passent tes critères » puis Rhinval (67) 52 (39,6), Grandeville (33) 31 (37,9) ; les raisons de Quaibleu contiennent « Âge moyen 42,0 ans : au-dessus de ton plafond de 42 ans » (égal au plafond : écartée), celles de Portmer « Âge moyen 43,4 ans : au-dessus de ton plafond de 42 ans » ; avec « 50 ans » : /?loyer=1200&vie=age:50, « 5 communes passent tes critères »",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-9",
@@ -153,7 +153,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200&mairie=gauche",
       "when": "l'utilisateur coche « Satisfaisante » pour « Commerces », « 10 » pour « Restaurants » et « 50 ans » pour « Âge moyen », puis replie « Vie locale » et ouvre la fiche de Terrebasse",
       "then": "l'adresse devient /?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50 ; la liste montre « 1 commune passe tes critères » puis Grandeville (33) 31 (mairie Gauche, 100, 400, 37,9) ; repliée, « Vie locale » dit « 4 choix » ; les raisons de Terrebasse (sans étiquette, hors des mairies choisies) contiennent, dans cet ordre, sa raison de mairie (texte de R38 de mairies), puis « Restaurants 2 : sous ton minimum de 10 », et aucune raison de commerces (60 passe) ni d'âge (47,8 passe)",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-10",
@@ -209,7 +209,7 @@
       "given": "Fixture « 6 communes »",
       "when": "l'utilisateur ouvre successivement /?loyer=1200&vie=age:42,age:50,commerces:50,bars:3 puis /?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche puis /?loyer=1200&vie=soins:10",
       "then": "la première adresse est réécrite /?loyer=1200&vie=age:42 (age:50 en double retiré, commerces:50 niveau inconnu retiré, bars nom inconnu retiré) et seule « 42 ans » est cochée ; la deuxième est réécrite /?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80 (`vie` entre `mairie` et `metier` ; V1X80 est le code des infirmiers de la fixture d'emploi) ; la troisième est réécrite /?loyer=1200 sans rien de coché",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-17",
@@ -217,7 +217,7 @@
       "given": "Fixture « 6 communes », page ouverte sur /?loyer=1200, en bureau puis à 390 × 844",
       "when": "l'utilisateur lit les mentions",
       "then": "en bureau, en bas du panneau de réglages, et à 390 px en bas des onglets « Critères » et « Liste », les mentions contiennent « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) », « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) » et « Âge moyen : Insee, recensement de la population 2023 », à côté des mentions des tranches précédentes",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-18",
@@ -233,7 +233,7 @@
       "given": "Fixture « 6 communes », 390 × 844, page ouverte sur /?loyer=1200",
       "when": "l'utilisateur ouvre l'onglet « Critères », fait défiler jusqu'à « Vie locale », touche « Diversifiée » pour « Commerces » puis ouvre « Les 10 premières »",
       "then": "dans l'onglet « Critères », les six lignes sont dans « Vie locale », après « Cadre de vie » et devant le groupe « Mairie élue en 2026 » ; le toucher coche « Diversifiée » ; l'adresse contient vie=commerces:75 ; « Les 10 premières » montre 3 communes, Portmer (17) 46 en tête",
-      "passes": false
+      "passes": true
     },
     {
       "id": "AC-20",
