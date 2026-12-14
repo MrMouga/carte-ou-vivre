@@ -1,0 +1,105 @@
+18:09:46 === A1 fixture, 1440x900 : /?loyer=1200, fiche de Portmer ===
+18:09:47   Vie locale
+18:09:47   Commerces : offre diversifiée (90)
+18:09:47   Restaurants : 12
+18:09:47   Services de proximité : offre diversifiée (85)
+18:09:47   Culture : offre culturelle diversifiée (83)
+18:09:47   Soins : offre de soins satisfaisante (67)
+18:09:47   Âge moyen : 43,4 ans (France : 42,0)
+18:09:47   Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:09:47   Commerces : offre diversifiée (90) — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (129 px), largeur 286 px
+18:09:47   Restaurants : 12 — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (15 px), largeur 286 px
+18:09:47   Services de proximité : offre diversifiée (85) — 30 px, libellé 1 ligne(s) (134 px), valeur 1 ligne(s) (129 px), largeur 286 px
+18:09:47   Culture : offre culturelle diversifiée (83) — 30 px, libellé 1 ligne(s) (46 px), valeur 1 ligne(s) (194 px), largeur 286 px
+18:09:47   Soins : offre de soins satisfaisante (67) — 30 px, libellé 1 ligne(s) (34 px), valeur 1 ligne(s) (198 px), largeur 286 px
+18:09:47   Âge moyen : 43,4 ans (France : 42,0) — 29 px, libellé 1 ligne(s) (69 px), valeur 1 ligne(s) (146 px), largeur 286 px
+18:09:48   captures : T5-fiche-portmer-1440x900.jpg, T5-fiche-portmer-1440x900-bloc.png
+18:09:48 === A1 fixture, 390x844 : /?loyer=1200, fiche de Portmer ===
+18:09:49   Vie locale
+18:09:49   Commerces : offre diversifiée (90)
+18:09:49   Restaurants : 12
+18:09:49   Services de proximité : offre diversifiée (85)
+18:09:49   Culture : offre culturelle diversifiée (83)
+18:09:49   Soins : offre de soins satisfaisante (67)
+18:09:49   Âge moyen : 43,4 ans (France : 42,0)
+18:09:49   Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:09:49   Commerces : offre diversifiée (90) — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (129 px), largeur 358 px
+18:09:49   Restaurants : 12 — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (15 px), largeur 358 px
+18:09:49   Services de proximité : offre diversifiée (85) — 30 px, libellé 1 ligne(s) (134 px), valeur 1 ligne(s) (129 px), largeur 358 px
+18:09:49   Culture : offre culturelle diversifiée (83) — 30 px, libellé 1 ligne(s) (46 px), valeur 1 ligne(s) (194 px), largeur 358 px
+18:09:49   Soins : offre de soins satisfaisante (67) — 30 px, libellé 1 ligne(s) (34 px), valeur 1 ligne(s) (198 px), largeur 358 px
+18:09:49   Âge moyen : 43,4 ans (France : 42,0) — 29 px, libellé 1 ligne(s) (69 px), valeur 1 ligne(s) (146 px), largeur 358 px
+18:09:50   captures : T5-fiche-portmer-390x844.jpg, T5-fiche-portmer-390x844-bloc.png
+18:09:50 === A2 fixture, 1440x900 : fichier de la vie locale retenu, puis en erreur ===
+18:09:50   en chargement : Vie locale | Chargement de la vie locale…
+18:09:51   captures : T5-fiche-chargement-1440x900.jpg, T5-fiche-chargement-1440x900-bloc.png
+18:09:51   en erreur : Vie locale | Vie locale indisponible. | Réessayer
+18:09:51   captures : T5-fiche-erreur-1440x900.jpg, T5-fiche-erreur-1440x900-bloc.png
+18:09:51   « Réessayer » : focus au titre « Vie locale » du bloc, fichier redemandé (2 demandes en tout)
+18:09:51   rétabli : Vie locale | Commerces : offre diversifiée (90) | Restaurants : 12 …
+18:09:51 === A2 fixture, 390x844 : fichier de la vie locale retenu, puis en erreur ===
+18:09:52   en chargement : Vie locale | Chargement de la vie locale…
+18:09:52   captures : T5-fiche-chargement-390x844.jpg, T5-fiche-chargement-390x844-bloc.png
+18:09:52   en erreur : Vie locale | Vie locale indisponible. | Réessayer
+18:09:53   captures : T5-fiche-erreur-390x844.jpg, T5-fiche-erreur-390x844-bloc.png
+18:09:53   « Réessayer » : focus au titre « Vie locale » du bloc, fichier redemandé (2 demandes en tout)
+18:09:53   rétabli : Vie locale | Commerces : offre diversifiée (90) | Restaurants : 12 …
+18:09:53 === B1 vraies données, 1440x700 : fiche de Auch (32013) ; fichier servi : {"commerces":100,"restaurants":42,"services":100,"culture":95,"soins":75,"age":453}, age_france 420 ===
+18:09:55   /?loyer=1200 : 1 ouverture(s), fond « ign »
+18:09:55   recherche : « 32000 »
+18:09:55   Vie locale
+18:09:55   Commerces : offre diversifiée (100)
+18:09:55   Restaurants : 42
+18:09:55   Services de proximité : offre diversifiée (100)
+18:09:55   Culture : offre culturelle diversifiée (95)
+18:09:55   Soins : bonne offre de soins (75)
+18:09:55   Âge moyen : 45,3 ans (France : 42,0)
+18:09:55   Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:09:55   Commerces : offre diversifiée (100) — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (136 px), largeur 286 px
+18:09:55   Restaurants : 42 — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (15 px), largeur 286 px
+18:09:55   Services de proximité : offre diversifiée (100) — 30 px, libellé 1 ligne(s) (134 px), valeur 1 ligne(s) (136 px), largeur 286 px
+18:09:55   Culture : offre culturelle diversifiée (95) — 30 px, libellé 1 ligne(s) (46 px), valeur 1 ligne(s) (194 px), largeur 286 px
+18:09:55   Soins : bonne offre de soins (75) — 30 px, libellé 1 ligne(s) (34 px), valeur 1 ligne(s) (158 px), largeur 286 px
+18:09:55   Âge moyen : 45,3 ans (France : 42,0) — 29 px, libellé 1 ligne(s) (69 px), valeur 1 ligne(s) (146 px), largeur 286 px
+18:09:56   captures : T5-fiche-auch-1440x700.jpg, T5-fiche-auch-1440x700-bloc.png
+18:09:56   dernière phrase entière à l'écran : de 542 à 667 px (fiche de 16 à 684 px, fenêtre 700 px) ; « Commerces, restaurants et services : recensés dans la commun… »
+18:09:56   capture : T5-fiche-auch-1440x700-bas.jpg
+18:09:56 === B1 vraies données, 1440x700 : fiche de L'Île-d'Yeu (85113) ; fichier servi : {"commerces":90,"restaurants":15,"services":100,"culture":70,"soins":45,"age":499}, age_france 420 ===
+18:09:57   /?loyer=1200 : 1 ouverture(s), fond « ign »
+18:09:57   recherche : « 85350 »
+18:09:58   Vie locale
+18:09:58   Commerces : offre diversifiée (90)
+18:09:58   Restaurants : 15
+18:09:58   Services de proximité : offre diversifiée (100)
+18:09:58   Culture : offre culturelle satisfaisante (70)
+18:09:58   Soins : offre de soins limitée (45)
+18:09:58   Âge moyen : 49,9 ans (France : 42,0)
+18:09:58   Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:09:58   Commerces : offre diversifiée (90) — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (129 px), largeur 286 px
+18:09:58   Restaurants : 15 — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (15 px), largeur 286 px
+18:09:58   Services de proximité : offre diversifiée (100) — 30 px, libellé 1 ligne(s) (134 px), valeur 1 ligne(s) (136 px), largeur 286 px
+18:09:58   Culture : offre culturelle satisfaisante (70) — 30 px, libellé 1 ligne(s) (46 px), valeur 1 ligne(s) (208 px), largeur 286 px
+18:09:58   Soins : offre de soins limitée (45) — 30 px, libellé 1 ligne(s) (34 px), valeur 1 ligne(s) (162 px), largeur 286 px
+18:09:58   Âge moyen : 49,9 ans (France : 42,0) — 29 px, libellé 1 ligne(s) (69 px), valeur 1 ligne(s) (146 px), largeur 286 px
+18:09:58   captures : T5-fiche-ile-d-yeu-1440x700.jpg, T5-fiche-ile-d-yeu-1440x700-bloc.png
+18:09:59   dernière phrase entière à l'écran : de 543 à 667 px (fiche de 16 à 684 px, fenêtre 700 px) ; « Commerces, restaurants et services : recensés dans la commun… »
+18:09:59   capture : T5-fiche-ile-d-yeu-1440x700-bas.jpg
+18:10:02 === B2 vraies données, 1440x900 : Jacob-Bellecombette (73137, 4499 habitants) ; fichier servi : {"commerces":30,"restaurants":1,"services":0,"culture":96,"soins":77,"age":409} ===
+18:10:05   /?loyer=1200 : 1 ouverture(s), fond « ign »
+18:10:05   recherche : « 73000 »
+18:10:05   Vie locale
+18:10:05   Commerces : offre limitée (30)
+18:10:05   Restaurants : 1
+18:10:05   Services de proximité : aucun service recensé (0)
+18:10:05   Culture : offre culturelle diversifiée (96)
+18:10:05   Soins : bonne offre de soins (77)
+18:10:05   Âge moyen : 40,9 ans (France : 42,0)
+18:10:05   Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.
+18:10:05   Commerces : offre limitée (30) — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (107 px), largeur 286 px
+18:10:05   Restaurants : 1 — 30 px, libellé 1 ligne(s) (74 px), valeur 1 ligne(s) (8 px), largeur 286 px
+18:10:05   Services de proximité : aucun service recensé (0) — 51 px, libellé 2 ligne(s) (126 px), valeur 2 ligne(s) (152 px), largeur 286 px
+18:10:05   Culture : offre culturelle diversifiée (96) — 30 px, libellé 1 ligne(s) (46 px), valeur 1 ligne(s) (194 px), largeur 286 px
+18:10:05   Soins : bonne offre de soins (77) — 30 px, libellé 1 ligne(s) (34 px), valeur 1 ligne(s) (158 px), largeur 286 px
+18:10:05   Âge moyen : 40,9 ans (France : 42,0) — 29 px, libellé 1 ligne(s) (69 px), valeur 1 ligne(s) (146 px), largeur 286 px
+18:10:06   captures : T5-fiche-deux-lignes-1440x900.jpg, T5-fiche-deux-lignes-1440x900-bloc.png
+18:10:06 erreurs de page ou de console (hors favicon, fond IGN et erreur voulue de A2) : aucune

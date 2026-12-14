@@ -510,3 +510,21 @@ Le style Plan IGN reste parfois sans réponse dans le Chromium du script (plus d
 
 ## Ce que cette mesure ne couvre pas
 Un ordinateur ou un téléphone réel (processeur ralenti 4 fois dans un Chromium à rendu logiciel, comme les mesures d'emploi et de services) ; les autres crans et lignes que « 1 » des restaurants et « 38 ans » (même chemin de calcul ; leur coût suit sans doute le nombre de communes recolorées, hypothèse non mesurée) ; pourquoi la machine du jour est deux fois plus lente sur « Ville dense » que le 2026-11-26 (non cherché).
+
+# Tâche 5 — le bloc « Vie locale » de la fiche, mesuré dans la vraie page (2026-12-14, 18:09 à 18:10)
+
+## En bref
+Mesuré sur la version construite du commit `2833390` (`npm run build`, servie par `npx vite preview --port 4180`), dans un Chromium piloté par [captures/T5-preuve.spec.ts](captures/T5-preuve.spec.ts) ; sortie : [captures/T5-preuve.txt](captures/T5-preuve.txt). Vraies données sur le vrai fond Plan IGN (une ouverture suffisait à chaque fois ce jour-là).
+
+| Mesure | Attendu (plan) | Trouvé |
+|---|---|---|
+| Largeur d'une ligne du bloc en bureau | 286 px utiles | **286 px** (358 px à 390 × 844) |
+| Ligne la plus longue en bureau, « Services de proximité : aucun service recensé (0) » | sur deux lignes (304 px pour 286) | **sur deux lignes** : 51 px de haut contre 30 pour une ligne simple ; le libellé (« Services de / proximité ») et la valeur (« aucun service recensé / (0) ») passent chacun sur deux lignes ([capture](captures/T5-fiche-deux-lignes-1440x900-bloc.png)) |
+| Autres lignes en bureau (Portmer, Auch, L'Île-d'Yeu, Jacob-Bellecombette) | — | une ligne chacune, 29 à 30 px ; la plus large, « Culture : offre culturelle satisfaisante (70) », 46 + 208 px dans 286 |
+| Fiche d'Auch (32013), fichier servi | Commerces 100, Restaurants 42, Services 100, âge 453 dixièmes (AC-20) | « Commerces : offre diversifiée (100) », « Restaurants : 42 », « Services de proximité : offre diversifiée (100) », « Culture : offre culturelle diversifiée (95) », « Soins : bonne offre de soins (75) », « Âge moyen : 45,3 ans (France : 42,0) » |
+| Fiche de L'Île-d'Yeu (85113) à 1 440 × 700 : dernière phrase | lisible en faisant défiler la fiche | entière à l'écran, de 543 à 667 px, fiche de 16 à 684 px |
+
+Commune sans service choisie par le script (la plus peuplée de celles dont la note de services vaut 0) : Jacob-Bellecombette (73137, 4 499 habitants), commerces 30, restaurants 1, services 0.
+
+## Ce que cette mesure ne couvre pas
+Un vrai téléphone ou un vrai ordinateur (Chromium réglé à ces tailles) ; la taille du texte agrandie par l'utilisateur ; les autres communes à « aucun … recensé » ou « aucune offre … accessible » (même largeur de bloc, libellés plus ou moins longs).

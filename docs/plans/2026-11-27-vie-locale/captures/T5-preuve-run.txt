@@ -1,0 +1,8 @@
+
+Running 4 tests using 1 worker
+
+[1/4] [preuve] › docs/plans/2026-11-27-vie-locale/captures/T5-preuve.spec.ts:71:1 › A1 — fixture : fiche de Portmer, bureau et 390 px
+[2/4] [preuve] › docs/plans/2026-11-27-vie-locale/captures/T5-preuve.spec.ts:85:1 › A2 — fixture : fiche de Portmer en chargement, en erreur, puis « Réessayer »
+[3/4] [preuve] › docs/plans/2026-11-27-vie-locale/captures/T5-preuve.spec.ts:177:1 › B1 — vraies données : fiche d’Auch et de L’Île-d’Yeu à 1 440 × 700, dernière phrase lisible
+[4/4] [preuve] › docs/plans/2026-11-27-vie-locale/captures/T5-preuve.spec.ts:200:1 › B2 — vraies données : une commune sans service de proximité, ligne sur deux lignes en bureau (1 440 × 900)
+  4 passed (21.1s)
