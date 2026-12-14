@@ -1,0 +1,15 @@
+5 s : prête null ; fond null ; 1 requêtes en attente depuis plus de 3 s
+   5 s https://data.geopf.fr/annexes/ressources/vectorTiles/styles/PLAN.IGN/attenue.json
+10 s : prête null ; fond secours ; 1 requêtes en attente depuis plus de 3 s
+   10 s https://data.geopf.fr/annexes/ressources/vectorTiles/styles/PLAN.IGN/attenue.json
+15 s : prête 1 ; fond secours ; 1 requêtes en attente depuis plus de 3 s
+   15 s https://data.geopf.fr/annexes/ressources/vectorTiles/styles/PLAN.IGN/attenue.json
+fin après 15 s
+[] : 200 en 268 ms, protocole 
+["--disable-quic"] : 200 en 212 ms, protocole 
+["--disable-http2"] : 200 en 307 ms, protocole 
+fetch depuis localhost, essai 1 : 200 en 240 ms
+fetch depuis localhost, essai 2 : 200 en 65 ms
+fetch depuis localhost, essai 3 : 200 en 220 ms
+5 s : prête 1 ; fond ign ; 0 requêtes en attente depuis plus de 3 s
+fin après 5 s

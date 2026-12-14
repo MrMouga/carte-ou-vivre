@@ -1,0 +1,19 @@
+14/12/2026 13:48:49 ; version servie 2bab92c9925947d50125e73349888622a8e4e361 ; fond demandé uni ; 15 essais par sens ; 2 tours
+-- tour 1, début 13:48:49, charge 5.24 4.77 4.55
+tour 1, curseur du prix, un cran (témoin), fond « ign » : médiane 297 ms ; min 274 max 874 ; essais 297 288 291 289 274 274 289 305 874 315 277 319 382 356 304
+tour 1, « 38 ans » pour « Âge moyen » : fond « ign » ; sans « 34 674 communes passent tes critères » ; avec « 1 931 communes passent tes critères » (?loyer=1200&vie=age:38)
+tour 1, « 38 ans » pour « Âge moyen » cochée : médiane 338 ms ; min 322 max 421 ; essais 378 337 340 370 323 354 337 337 324 421 322 337 338 387 354
+tour 1, « 38 ans » pour « Âge moyen » décochée : médiane 510 ms ; min 471 max 587 ; essais 495 537 522 505 522 510 471 503 521 502 587 503 486 517 551
+tour 1, « Ville dense », plus grand écart en ligne : fond « ign » ; sans « 34 674 communes passent tes critères » ; avec « 643 communes passent tes critères » (?loyer=1200&env=ville-dense)
+tour 1, « Ville dense », plus grand écart en ligne cochée : médiane 338 ms ; min 307 max 419 ; essais 354 355 419 320 353 321 347 322 338 319 307 321 338 353 333
+tour 1, « Ville dense », plus grand écart en ligne décochée : médiane 521 ms ; min 471 max 555 ; essais 521 518 520 521 537 511 504 471 521 503 535 555 517 536 554
+-- tour 1, fin 13:50:10, charge 5.33 4.94 4.64
+-- tour 2, début 13:50:10, charge 5.33 4.94 4.64
+tour 2, curseur du prix, un cran (témoin), fond « ign » : médiane 291 ms ; min 273 max 755 ; essais 334 302 290 290 288 289 307 755 330 338 305 289 289 273 291
+tour 2, « 38 ans » pour « Âge moyen » : fond « ign » ; sans « 34 674 communes passent tes critères » ; avec « 1 931 communes passent tes critères » (?loyer=1200&vie=age:38)
+tour 2, « 38 ans » pour « Âge moyen » cochée : médiane 339 ms ; min 321 max 646 ; essais 542 521 646 355 345 338 338 335 339 321 436 339 339 364 324
+tour 2, « 38 ans » pour « Âge moyen » décochée : médiane 538 ms ; min 503 max 822 ; essais 554 822 619 554 541 539 538 538 523 521 506 503 521 544 524
+tour 2, « Ville dense », plus grand écart en ligne : fond « ign » ; sans « 34 674 communes passent tes critères » ; avec « 643 communes passent tes critères » (?loyer=1200&env=ville-dense)
+tour 2, « Ville dense », plus grand écart en ligne cochée : médiane 322 ms ; min 308 max 486 ; essais 352 308 308 322 486 387 324 340 322 322 321 322 355 338 321
+tour 2, « Ville dense », plus grand écart en ligne décochée : médiane 507 ms ; min 486 max 523 ; essais 519 516 486 520 505 501 501 521 504 523 507 505 522 522 506
+-- tour 2, fin 13:51:31, charge 8.78 6.52 5.29

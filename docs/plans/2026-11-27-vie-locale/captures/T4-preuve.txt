@@ -1,0 +1,57 @@
+13:44:45 Fichiers servis : 34746 communes ; à /?loyer=1200 : 34674 ; âge des Français 420 dixièmes
+13:44:47 
+=== A. 390 × 844, au toucher ===
+13:45:48   (ouverture 1 de /?loyer=1200 : carte pas prête en 60 s, nouvel essai)
+13:45:51   (/?loyer=1200 : 2 ouverture(s), fond « ign »)
+13:45:51   fond : ign
+13:45:51   ok    titres de l'onglet : Logement | Cadre de vie | Vie locale | Emploi | Tes proches | Services
+13:45:51   lignes entières à l'écran, titre « Vie locale » en haut de l'onglet : Commerces, Restaurants, Services de proximité, Culture (onglet de 562.7 à 844 px)
+13:45:52   capture : T4-criteres-390x844-six-lignes.jpg
+13:45:52   défilé jusqu'à « Âge moyen » : lignes entières à l'écran : Restaurants, Services de proximité, Culture, Soins, Âge moyen
+13:45:52   capture : T4-criteres-390x844-six-lignes-suite.jpg
+13:45:52   ok    « Diversifiée » cochée au toucher
+13:45:52   ok    adresse /?loyer=1200&vie=commerces:75
+13:45:53   capture : T4-criteres-390x844-diversifiee.jpg
+13:45:53   ok    « Les 10 premières » : 4 426 communes passent tes critères (recompte à la main : 4426)
+13:45:53   en tête : 1 · Celles-sur-Plaine (88) · 73 · 326 € · 5 h 34
+13:45:53   capture : T4-liste-390x844-diversifiee.jpg
+13:45:53   ok    onglet « Les 10 premières » : un bloc de mentions, dernier élément de l'onglet
+13:45:53   ok    onglet « Les 10 premières » : mentions contiennent « Commerces, restaurants, services et lieux culturels : Insee,… »
+13:45:53   ok    onglet « Les 10 premières » : mentions contiennent « Accès aux soins : Drees, indicateur d'accessibilité potentie… »
+13:45:53   ok    onglet « Les 10 premières » : mentions contiennent « Âge moyen : Insee, recensement de la population 2023… »
+13:45:53   ok    onglet « Les 10 premières » : mentions contiennent « Temps d'accès aux services : Insee, base permanente des équi… »
+13:45:53   ok    onglet « Les 10 premières » : les trois mentions viennent après celle des temps d'accès aux services
+13:45:54   capture : T4-mentions-390x844-liste.jpg
+13:45:54   ok    onglet « Critères » : un bloc de mentions, dernier élément de l'onglet
+13:45:54   ok    onglet « Critères » : mentions contiennent « Commerces, restaurants, services et lieux culturels : Insee,… »
+13:45:54   ok    onglet « Critères » : mentions contiennent « Accès aux soins : Drees, indicateur d'accessibilité potentie… »
+13:45:54   ok    onglet « Critères » : mentions contiennent « Âge moyen : Insee, recensement de la population 2023… »
+13:45:54   ok    onglet « Critères » : mentions contiennent « Temps d'accès aux services : Insee, base permanente des équi… »
+13:45:54   ok    onglet « Critères » : les trois mentions viennent après celle des temps d'accès aux services
+13:45:54   capture : T4-mentions-390x844-criteres.jpg
+13:45:54 
+=== B. 1 440 × 900 ===
+13:46:55   (ouverture 1 de /?loyer=1200 : carte pas prête en 60 s, nouvel essai)
+13:46:57   (/?loyer=1200 : 2 ouverture(s), fond « ign »)
+13:46:57   fond : ign
+13:46:57   ok    un bloc de mentions dans le panneau de réglages
+13:46:57   ok    les mentions sont le dernier bloc du panneau, juste avant le compte collé
+13:46:57   ok    panneau défilé jusqu'au bout : mentions entières au-dessus du compte (bas 748 px, compte à 759.8 px)
+13:46:57   ok    panneau de réglages : mentions contiennent « Commerces, restaurants, services et lieux culturels : Insee,… »
+13:46:57   ok    panneau de réglages : mentions contiennent « Accès aux soins : Drees, indicateur d'accessibilité potentie… »
+13:46:57   ok    panneau de réglages : mentions contiennent « Âge moyen : Insee, recensement de la population 2023… »
+13:46:57   ok    panneau de réglages : mentions contiennent « Temps d'accès aux services : Insee, base permanente des équi… »
+13:46:57   ok    panneau de réglages : les trois mentions viennent après celle des temps d'accès aux services
+13:46:58   capture : T4-mentions-1440x900.jpg
+13:47:00   ok    /?loyer=1200&vie=restaurants:3 : 4994 communes (recompte à la main : 4994) ; en tête : 1 · Coucouron (07) · 72 · 342 € · 3 h 18
+13:47:03   ok    /?loyer=1200&vie=age:42 : 10555 communes (recompte à la main : 10555) ; en tête : 1 · Luvigny (88) · 73 · 326 € · 5 h 42
+13:47:06   ok    /?loyer=1200&vie=soins:75 : 4122 communes (recompte à la main : 4122) ; en tête : 1 · Lamothe (43) · 73 · 327 € · 3 h 24
+13:47:08   ok    /?loyer=1200&vie=commerces:60,restaurants:3,age:42 : 1223 communes (recompte à la main : 1223) ; en tête : 1 · Saint-Pal-de-Mons (43) · 66 · 407 € · 3 h 22
+13:47:11   ok    AC-16 /?loyer=1200&vie=age:42,age:50,commerces:50,bars:3 → /?loyer=1200&vie=age:42 ; cochées : 42 ans
+13:47:14   ok    AC-16 /?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche → /?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80 ; cochées : 3, Gauche
+13:47:14   ok    le métier V1X80 est connu de la page : « Infirmiers et sages-femmes » affiché
+13:47:16   ok    AC-16 /?loyer=1200&vie=soins:10 → /?loyer=1200 ; cochées : aucune
+13:47:16   hors de la tâche, non compté : 1 message(s) (favicon ou fond IGN)
+13:47:16   ok    erreurs de page ou de console : aucune
+13:47:17 
+Toutes les vérifications passent.

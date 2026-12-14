@@ -482,3 +482,31 @@ Les largeurs retrouvent celles de /breakdown (« Satisfaisante » 70 px, « Dive
 
 ## Ce que cette mesure ne couvre pas
 Un vrai téléphone : c'est un Chromium réglé à ces tailles, avec le toucher ; les largeurs de texte de Safari sur iPhone peuvent différer d'un pixel (la marge est de 6,6 px à 375 px pour « Satisfaisante »). La taille du texte agrandie par l'utilisateur dans son téléphone. Les cinq autres lignes de bout en bout (tâche 4), le bloc de la fiche (tâche 5), la réaction de la carte (tâche 4). « 4 426 » et « 6 975 » dépendent des valeurs servies.
+
+# Tâche 4 — réaction (H163 de services, étendue à la vie locale), 2026-12-14 13:23 à 13:39
+
+## En bref
+**Décocher « 1 » des restaurants fait réagir la carte en + 100 à + 151 ms de plus que le geste témoin (le curseur du prix), pour une limite de + 115 ms : au-delà dans 5 tours sur 6. C'est la condition d'arrêt de la tâche (retour à Vincent).** Mais le geste qui a fixé cette limite, « Ville dense » décochée (déjà en ligne), coûte aujourd'hui **+ 205 à + 232 ms**, et autant sur la version d'avant la tranche (+ 216 à + 231 ms, même machine, même heure) : c'est la machine du jour qui a doublé l'écart de référence (+ 101 à + 116 ms le 2026-11-26), pas la vie locale. Dans chaque tour, « 1 » des restaurants décochée reste 80 à 105 ms sous « Ville dense » décochée.
+
+## Méthode
+Script [captures/T4-mesure-reaction.mjs](captures/T4-mesure-reaction.mjs), copie de celui de la révision des services (`docs/plans/2026-11-26-services-revision/captures/T1-mesure-reaction.mjs`) : version construite du commit de la tâche (`2bab92c`, `npm run build`, servie par `npx vite preview --port 4180`, `version.txt` relu), vraies données, 1 440 × 900, processeur ralenti 4 fois (CDP `Emulation.setCPUThrottlingRate`), rendu logiciel ; du keydown à la deuxième image après le changement d'adresse ; médiane de 15 essais par sens ; 2 tours par passage ; le témoin et « Ville dense » remesurés à chaque tour. Ajouts au modèle : le geste « 1 » pour « Restaurants » ; le choix du fond (`FOND=uni`, style local uni comme le modèle, ou `FOND=ign`, le vrai fond Plan IGN) ; jusqu'à 3 ouvertures si la carte n'est pas prête en 60 s ou tombe sur le fond de secours ; `SANS_VIE=1` pour la version d'avant la tranche. Aucun Playwright de la suite ne tournait. Avant la tranche : commit `89aa192` (début de la tranche, aucun code de page de la vie locale), construit dans un `git worktree` du scratchpad, servi sur le port 4181, retiré ensuite.
+
+## Résultats (médianes, écart au témoin du même tour)
+| Passage (fond, version, heure, charge sur 1 / 5 / 15 min) | Témoin : prix, un cran | « 1 » restaurants cochée | **« 1 » restaurants décochée** | « Ville dense » cochée | « Ville dense » décochée (référence) |
+|---|---|---|---|---|---|
+| Uni, tâche `2bab92c`, 13:23-13:26, 4,7 / 5,6 / 4,9 → 7,6 / 6,0 / 5,2 | 273 · 272 ms | + 33 · + 34 | **+ 146 · + 135** | + 51 · + 54 | + 231 · + 232 |
+| Réel (Plan IGN), tâche, 13:30-13:34, 2,6 / 4,5 / 4,7 → 3,9 / 4,3 / 4,6 | 345 · 347 ms | + 27 · − 7 | **+ 140 · + 100** | + 28 · + 26 | + 227 · + 205 |
+| Uni, **avant la tranche** `89aa192`, 13:34-13:36, 3,8 / 4,2 / 4,5 → 3,1 / 3,7 / 4,3 | 258 · 258 ms | — | — | + 64 · + 50 | + 216 · + 231 |
+| Uni, tâche (second passage), 13:36-13:39, 2,8 / 3,7 / 4,3 → 5,9 / 4,4 / 4,5 | 259 · 273 ms | + 46 · + 45 | **+ 146 · + 151** | + 62 · + 49 | + 231 · + 231 |
+
+Communes qui passent (prix 1 200 €) : 34 674 sans rien ; 13 994 avec « 1 » restaurant ou plus (décocher recolore donc 20 680 communes) ; 643 avec « Ville dense ». Sorties : [T4-reaction-fond-uni.txt](captures/T4-reaction-fond-uni.txt), [T4-reaction-fond-ign.txt](captures/T4-reaction-fond-ign.txt), [T4-reaction-avant-tranche.txt](captures/T4-reaction-avant-tranche.txt), [T4-reaction-fond-uni-2.txt](captures/T4-reaction-fond-uni-2.txt).
+
+**Le pire cas de la vie locale, en plus du plan** : un cran plus sévère garde moins de communes, et le décocher en recolore davantage. « 38 ans » (âge moyen) n'en garde que 1 931 : mesuré de la même façon (fond uni, version de la tâche, 13:48-13:51, charge 5,2 / 4,8 / 4,6 → 8,8 / 6,5 / 5,3) : témoin 297 · 291 ms ; « 38 ans » cochée + 41 · + 48 ; **décochée + 213 · + 247 ms** ; « Ville dense » décochée + 224 · + 216 dans les mêmes tours. Le pire geste de la vie locale coûte donc autant que le pire geste déjà en ligne. Sortie : [T4-reaction-fond-uni-age-38.txt](captures/T4-reaction-fond-uni-age-38.txt).
+
+Ce que la tranche change aux gestes déjà en ligne, à la même heure sur fond uni : le témoin passe de 258 ms à 259-273 ms (0 à + 15 ms) ; « Ville dense » décochée de 474-489 ms à 490-504 ms (+ 15 à + 30 ms).
+
+## Le vrai fond
+Le style Plan IGN reste parfois sans réponse dans le Chromium du script (plus de 15 s) alors que `curl` l'obtient en 0,2 à 0,4 s et qu'un `fetch` depuis une page vide de `localhost` l'obtient en 65 à 240 ms ; la page passe alors au fond de secours au bout de 8 s (R8). Passager : une ouverture sur deux environ ; le script rouvre la page (1 nouvel essai pour ce passage). Sondes jetables : [T4-sonde-fond-ign.txt](captures/T4-sonde-fond-ign.txt). Le passage sur le vrai fond a été mesuré entièrement sur le fond IGN (attribut `data-fond` relu à chaque ouverture). Sur fond uni, l'attribut dit aussi « ign » : il dit que le style a répondu (ici le style local du script), pas lequel.
+
+## Ce que cette mesure ne couvre pas
+Un ordinateur ou un téléphone réel (processeur ralenti 4 fois dans un Chromium à rendu logiciel, comme les mesures d'emploi et de services) ; les autres crans et lignes que « 1 » des restaurants et « 38 ans » (même chemin de calcul ; leur coût suit sans doute le nombre de communes recolorées, hypothèse non mesurée) ; pourquoi la machine du jour est deux fois plus lente sur « Ville dense » que le 2026-11-26 (non cherché).
