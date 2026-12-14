@@ -1,0 +1,89 @@
+
+Running 3 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:514:1 › AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes (9.0s)
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:472:1 › AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval (9.0s)
+  ✘  3 [bureau] › tests/e2e/vie-locale.spec.ts:555:1 › AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché (8.3s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:472:1 › AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Les 10 premières' })
+    Expected substring: "4 communes passent tes critères"
+    Received string:    "Les 10 premières3 communes passent tes critères1Portmer (17)650 € · 5 min462Grandeville (33)832 € · 50 min313Quaibleu (13)1 092 € · 14 min9"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Les 10 premières' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Les 10 premières' })
+        14 × locator resolved to <section aria-labelledby="titre-liste" class="flex flex-col gap-2 p-4 max-bureau:pb-2 bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "Les 10 premières3 communes passent tes critères1Portmer (17)650 € · 5 min462Grandeville (33)832 € · 50 min313Quaibleu (13)1 092 € · 14 min9"
+
+
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+      30 |   await voirListe(page);
+    > 31 |   await expect(liste(page)).toContainText(compte);
+         |                             ^
+      32 |   expect(await nomsEtScores(page)).toEqual(noms);
+      33 | }
+      34 | /** La liste de départ de la fixture (AC-1 de mairies, reprise par AC-1 de vie-locale) et celle d'AC-2 de vie-locale. */
+        at listeEst (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:31:29)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:477:3
+
+    Error Context: test-results/vie-locale-AC-4-loyer-1200-b0bdd--communes-raison-de-Rhinval-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:514:1 › AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Les 10 premières' })
+    Expected substring: "2 communes passent tes critères"
+    Received string:    "Les 10 premières3 communes passent tes critères1Rhinval (67)572 € · ≈ 7 h522Grandeville (33)832 € · 50 min313Quaibleu (13)1 092 € · 14 min9"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Les 10 premières' }) with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Les 10 premières' })
+        14 × locator resolved to <section aria-labelledby="titre-liste" class="flex flex-col gap-2 p-4 max-bureau:pb-2 bureau:rounded-panel bureau:border bureau:border-border bureau:bg-card bureau:shadow-panneau">…</section>
+           - unexpected value "Les 10 premières3 communes passent tes critères1Rhinval (67)572 € · ≈ 7 h522Grandeville (33)832 € · 50 min313Quaibleu (13)1 092 € · 14 min9"
+
+
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+      30 |   await voirListe(page);
+    > 31 |   await expect(liste(page)).toContainText(compte);
+         |                             ^
+      32 |   expect(await nomsEtScores(page)).toEqual(noms);
+      33 | }
+      34 | /** La liste de départ de la fixture (AC-1 de mairies, reprise par AC-1 de vie-locale) et celle d'AC-2 de vie-locale. */
+        at listeEst (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:31:29)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:519:3
+
+    Error Context: test-results/vie-locale-AC-8-loyer-1200-a243e-ans-»-vie-age-50-5-communes-bureau/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:555:1 › AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80"
+    Received: "/?loyer=1200&mairie=gauche&metier=V1X80&vie=restaurants:3"
+
+    Call Log:
+    - Timeout 5000ms exceeded while waiting on the predicate
+
+      563 |   // le métier est affiché par son libellé (un code inconnu serait retiré au chargement, R48 d'emploi).
+      564 |   await ouvrir(page, '/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche', { jeu: SIX_VIE });
+    > 565 |   await expect.poll(() => adresse(page)).toBe('/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80');
+          |                                          ^
+      566 |   await voirCriteres(page);
+      567 |   await expect(reglagesZone(page).getByRole('button', { name: 'Retirer Infirmiers et sages-femmes', exact: true })).toBeVisible();
+      568 |   expect(await cocheesVie(page)).toEqual(['3', 'Gauche']);
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:565:42
+
+    Error Context: test-results/vie-locale-AC-16-trois-lie-54994--→-loyer-1200-rien-de-coché-bureau/error-context.md
+
+  3 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:472:1 › AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval 
+    [bureau] › tests/e2e/vie-locale.spec.ts:514:1 › AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes 
+    [bureau] › tests/e2e/vie-locale.spec.ts:555:1 › AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché 

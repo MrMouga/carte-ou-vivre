@@ -3,7 +3,7 @@ import cadreDeVie from '../../docs/specs/2026-10-14-cadre-de-vie/acceptance.json
 import services from '../../docs/specs/2026-11-23-services/acceptance.json' with { type: 'json' };
 import vieLocale from '../../docs/specs/2026-11-27-vie-locale/acceptance.json' with { type: 'json' };
 import { ouvrir, servicesJson, servirFixture, vieLocaleJson, vue, type Jeu } from './lib/carte';
-import { voirCriteres, voirListe } from './lib/feuille';
+import { amenerEnBas, mobile, onglet, voirCriteres, voirListe } from './lib/feuille';
 import { lignes } from './lib/proches';
 
 // Tranche vie-locale, sur la fixture « 6 communes » de services (celle de cadre-de-vie, tuiles de
@@ -457,4 +457,216 @@ test('H226 : à 390 px, les six lignes et leur filet ajoutent au plus 350 px à 
       expect(m.largeur, `${l.nom} · ${m.libelle} : ${m.largeur} px pour ${m.place}`).toBeLessThanOrEqual(m.place);
     }
   }
+});
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Tâche 4 : les cinq autres lignes de bout en bout (R68 : AC-4, AC-5, AC-6, AC-8), plusieurs lignes avec la mairie (AC-9),
+// l'adresse ouverte par un lien (R70 : AC-16), les mentions (R70, H225 : AC-17), le téléphone au toucher (R64 : AC-19) et
+// l'ordre des raisons (H222). Le bloc « Vie locale » de la fiche est en tâche 5.
+
+/** AC-5, AC-6 : Terrebasse seule écartée (Services de proximité 40, Culture 36). */
+const LISTE_SANS_TERREBASSE = ['Rhinval (67) · 52', 'Portmer (17) · 46', 'Grandeville (33) · 31', 'Quaibleu (13) · 9'];
+/** Rouvre l'adresse courante : la fiche se ferme, le panneau revient (au téléphone, l'onglet « Critères »). */
+const rouvrir = (page: Page) => ouvrir(page, adresse(page), { jeu: SIX_VIE });
+
+test('AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Restaurants', '3'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=restaurants:3');
+  expect(await cocheesVie(page)).toEqual(['3']);
+  await listeEst(page, '4 communes passent tes critères', ['Rhinval (67) · 52', 'Portmer (17) · 46', 'Grandeville (33) · 31', 'Quaibleu (13) · 9']);
+  await ficheDeCarte(page, 'Terrebasse');
+  expect(await raisonsFiche(page)).toContain('Restaurants 2 : sous ton minimum de 3');
+
+  await rouvrir(page);
+  await toucher(pastilleVie(page, 'Restaurants', '10'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=restaurants:10');
+  expect(await cocheesVie(page)).toEqual(['10']);
+  await listeEst(page, '3 communes passent tes critères', ['Portmer (17) · 46', 'Grandeville (33) · 31', 'Quaibleu (13) · 9']);
+  await ficheDeCarte(page, 'Rhinval');
+  expect(await raisonsFiche(page)).toContain('Restaurants 3 : sous ton minimum de 10');
+});
+
+test('AC-5 /?loyer=1200, « Limitée » puis « Satisfaisante » pour « Services de proximité » : vie=services:30, 5 communes (Terrebasse à 40 passe) ; vie=services:60, 4 communes, raison de Terrebasse', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Services de proximité', 'Limitée'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=services:30');
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+
+  await toucher(pastilleVie(page, 'Services de proximité', 'Satisfaisante'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=services:60');
+  expect(await cocheesVie(page)).toEqual(['Satisfaisante']);
+  await listeEst(page, '4 communes passent tes critères', LISTE_SANS_TERREBASSE);
+  await ficheDeCarte(page, 'Terrebasse');
+  expect(await raisonsFiche(page)).toContain('Services de proximité 40 : sous ton niveau « Satisfaisante » (60)');
+});
+
+test('AC-6 /?loyer=1200, « Satisfaisante » pour « Culture » : vie=culture:60, 4 communes (Rhinval 52, Portmer 46, Grandeville 31, Quaibleu 9) ; raison de Terrebasse', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Culture', 'Satisfaisante'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=culture:60');
+  expect(await cocheesVie(page)).toEqual(['Satisfaisante']);
+  await listeEst(page, '4 communes passent tes critères', LISTE_SANS_TERREBASSE);
+  await ficheDeCarte(page, 'Terrebasse');
+  expect(await raisonsFiche(page)).toContain('Culture 36 : sous ton niveau « Satisfaisante » (60)');
+});
+
+test('AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Âge moyen', '42 ans'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=age:42');
+  expect(await cocheesVie(page)).toEqual(['42 ans']);
+  await listeEst(page, '2 communes passent tes critères', ['Rhinval (67) · 52', 'Grandeville (33) · 31']);
+  await ficheDeCarte(page, 'Quaibleu');
+  expect(await raisonsFiche(page)).toContain('Âge moyen 42,0 ans : au-dessus de ton plafond de 42 ans');
+  await ficheDeCarte(page, 'Portmer');
+  expect(await raisonsFiche(page)).toContain('Âge moyen 43,4 ans : au-dessus de ton plafond de 42 ans');
+
+  await rouvrir(page);
+  await toucher(pastilleVie(page, 'Âge moyen', '50 ans'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=age:50');
+  expect(await cocheesVie(page)).toEqual(['50 ans']);
+  await listeEst(page, '5 communes passent tes critères', LISTE_DEPART);
+});
+
+test('AC-9 /?loyer=1200&mairie=gauche, « Satisfaisante » (Commerces), « 10 » (Restaurants), « 50 ans » (Âge moyen) : vie=commerces:60,restaurants:10,age:50 après mairie, 1 commune (Grandeville 31) ; repliée « 4 choix » ; Terrebasse : mairie puis restaurants, ni commerces ni âge', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200&mairie=gauche', { jeu: SIX_VIE });
+  await toucher(pastilleVie(page, 'Commerces', 'Satisfaisante'));
+  await toucher(pastilleVie(page, 'Restaurants', '10'));
+  await toucher(pastilleVie(page, 'Âge moyen', '50 ans'));
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&mairie=gauche&vie=commerces:60,restaurants:10,age:50');
+  expect(await cocheesVie(page)).toEqual(['Satisfaisante', '10', '50 ans', 'Gauche']);
+  await listeEst(page, '1 commune passe tes critères', ['Grandeville (33) · 31']);
+
+  await voirCriteres(page);
+  const { titre } = await categorieVie(page);
+  await titre.click();
+  await expect(titre).toHaveAttribute('aria-expanded', 'false');
+  expect(nbsp(await titre.textContent())).toBe('Vie locale4 choix');
+
+  await ficheDeCarte(page, 'Terrebasse');
+  const r = await raisonsFiche(page);
+  const mairie = r.indexOf('Mairie : sans étiquette, hors des mairies choisies');
+  expect(mairie).toBeGreaterThanOrEqual(0);
+  expect(r.indexOf('Restaurants 2 : sous ton minimum de 10')).toBe(mairie + 1);
+  expect(r.filter((x) => /^(Commerces|Âge moyen)\b/.test(x))).toEqual([]);
+});
+
+test('AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200&vie=age:42,age:50,commerces:50,bars:3', { jeu: SIX_VIE });
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&vie=age:42');
+  await voirCriteres(page);
+  expect(await cocheesVie(page)).toEqual(['42 ans']);
+  await expect(pastilleVie(page, 'Âge moyen', '42 ans')).toHaveAttribute('aria-pressed', 'true');
+
+  // La page connaît V1X80 : emploi.json de la fixture d'emploi (servi par servirFixture), où c'est le code des infirmiers ;
+  // le métier est affiché par son libellé (un code inconnu serait retiré au chargement, R48 d'emploi).
+  await ouvrir(page, '/?loyer=1200&metier=V1X80&vie=restaurants:3&mairie=gauche', { jeu: SIX_VIE });
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200&mairie=gauche&vie=restaurants:3&metier=V1X80');
+  await voirCriteres(page);
+  await expect(reglagesZone(page).getByRole('button', { name: 'Retirer Infirmiers et sages-femmes', exact: true })).toBeVisible();
+  expect(await cocheesVie(page)).toEqual(['3', 'Gauche']);
+
+  await ouvrir(page, '/?loyer=1200&vie=soins:10', { jeu: SIX_VIE });
+  await expect.poll(() => adresse(page)).toBe('/?loyer=1200');
+  await voirCriteres(page);
+  expect(await cocheesVie(page)).toEqual([]);
+});
+
+/** H225, mot pour mot. */
+const MENTIONS_VIE = [
+  'Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026)',
+  "Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026)",
+  'Âge moyen : Insee, recensement de la population 2023',
+];
+/** Quelques mentions des tranches précédentes, toujours là (loyer-mer, services, recherche-et-mer). */
+const MENTIONS_AVANT = [
+  'Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin',
+  "Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025)",
+  'Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors',
+  'Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026)',
+  "Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors",
+];
+
+test('AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px)', async ({ page }) => {
+  await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+  const lire = async (mentions: Locator) => {
+    for (const t of [...MENTIONS_VIE, ...MENTIONS_AVANT]) await expect(mentions).toContainText(t);
+    await mentions.scrollIntoViewIfNeeded();
+    await expect(mentions).toBeInViewport();
+  };
+  if (!mobile(page)) {
+    // En bureau : dans le panneau de réglages, en dernier avant le compte collé (R63 de recherche-et-mer).
+    const mentions = reglagesZone(page).getByRole('contentinfo');
+    await expect(mentions).toHaveCount(1);
+    await lire(mentions);
+    expect(await mentions.evaluate((el) => [el.nextElementSibling?.getAttribute('role'), el.nextElementSibling?.nextElementSibling == null])).toEqual(['status', true]);
+    return;
+  }
+  // À 390 px : au bas de chacun des deux onglets, dernier élément de l'onglet.
+  for (const nom of ['Critères', 'Les 10 premières'] as const) {
+    await onglet(page, nom).click();
+    const panneau = page.getByRole('tabpanel', { name: nom });
+    await expect(panneau).toBeVisible();
+    const mentions = panneau.getByRole('contentinfo');
+    await expect(mentions).toHaveCount(1);
+    await lire(mentions);
+    expect(await mentions.evaluate((el) => el.parentElement!.lastElementChild === el)).toBe(true);
+  }
+});
+
+// Hors critère (plan, tâche 4 ; H222) : les raisons de vie locale, dans l'ordre des lignes, chacune avec sa clé.
+test('H222 : /?loyer=1200&vie=commerces:75,restaurants:3,age:42, fiche de Terrebasse : « Commerces 60… », « Restaurants 2… », « Âge moyen 47,8 ans… », dans cet ordre, sans avertissement de clé dans la console', async ({ page }) => {
+  const erreurs: string[] = [];
+  page.on('console', (m) => m.type() === 'error' && erreurs.push(m.text()));
+  await ouvrir(page, '/?loyer=1200&vie=commerces:75,restaurants:3,age:42', { jeu: SIX_VIE });
+  await ficheDeCarte(page, 'Terrebasse');
+  const r = await raisonsFiche(page);
+  const attendues = [
+    'Commerces 60 : sous ton niveau « Diversifiée » (75)',
+    'Restaurants 2 : sous ton minimum de 3',
+    'Âge moyen 47,8 ans : au-dessus de ton plafond de 42 ans',
+  ];
+  const debut = r.indexOf(attendues[0]);
+  expect(debut).toBeGreaterThanOrEqual(0);
+  expect(r.slice(debut, debut + 3)).toEqual(attendues);
+  expect(erreurs.filter((e) => /same key/.test(e))).toEqual([]);
+});
+
+test.describe('téléphone, au toucher', () => {
+  test.use({ hasTouch: true });
+
+  test('AC-19 390 × 844, onglet « Critères » : les six lignes dans « Vie locale », après « Cadre de vie », devant « Mairie élue en 2026 » ; « Diversifiée » (Commerces) amenée à l’écran et touchée : cochée, vie=commerces:75 ; « Les 10 premières » : 3 communes, Portmer (17) 46 en tête', async ({ page }, info) => {
+    test.skip(info.project.name !== 'mobile', 'onglet « Critères » : sous 1 024 px, fenêtre de 390 × 844 du projet mobile');
+    await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+    await onglet(page, 'Critères').tap();
+    const criteres = page.getByRole('tabpanel', { name: 'Critères' });
+    await expect(criteres).toBeVisible();
+    const titres = (await criteres.getByRole('heading', { level: 2 }).allTextContents()).map((t) => nbsp(t).trim());
+    expect(titres.indexOf('Vie locale')).toBe(titres.indexOf('Cadre de vie') + 1);
+    const { contenu } = await categorieVie(page);
+    await expect(criteres.locator(`[id="${await contenu.getAttribute('id')}"]`)).toHaveCount(1); // dans l'onglet
+    const groupes = await contenu.getByRole('group').evaluateAll((els) =>
+      els.map((g) => g.getAttribute('aria-label') ?? document.getElementById(g.getAttribute('aria-labelledby')!)!.textContent),
+    );
+    expect(groupes).toEqual(['Commerces', 'Restaurants', 'Services de proximité', 'Culture', 'Soins', 'Âge moyen', 'Mairie élue en 2026']);
+
+    // L'onglet défile jusqu'à la pastille : entière, dans l'onglet et à l'écran ; un toucher la coche.
+    const b = pastilleVie(page, 'Commerces', 'Diversifiée');
+    await expect(b).toBeEnabled();
+    await amenerEnBas(b);
+    const c = (await criteres.boundingBox())!;
+    const p = (await b.boundingBox())!;
+    expect(p.y).toBeGreaterThanOrEqual(c.y);
+    expect(p.y + p.height).toBeLessThanOrEqual(Math.min(c.y + c.height, 844));
+    expect(p.x).toBeGreaterThanOrEqual(0);
+    expect(p.x + p.width).toBeLessThanOrEqual(390);
+    await page.touchscreen.tap(p.x + p.width / 2, p.y + p.height / 2);
+    await expect(b).toHaveAttribute('aria-pressed', 'true');
+    await expect.poll(() => adresse(page)).toContain('vie=commerces:75');
+
+    await onglet(page, 'Les 10 premières').tap();
+    await expect(liste(page)).toContainText('3 communes passent tes critères');
+    expect(await nomsEtScores(page)).toEqual(LISTE_COMMERCES_75);
+  });
 });

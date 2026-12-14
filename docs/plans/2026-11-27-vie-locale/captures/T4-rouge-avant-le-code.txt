@@ -1,0 +1,84 @@
+
+Running 18 tests using 2 workers
+
+  ✓   1 [bureau] › tests/e2e/vie-locale.spec.ts:490:1 › AC-5 /?loyer=1200, « Limitée » puis « Satisfaisante » pour « Services de proximité » : vie=services:30, 5 communes (Terrebasse à 40 passe) ; vie=services:60, 4 communes, raison de Terrebasse (6.1s)
+  ✓   2 [bureau] › tests/e2e/vie-locale.spec.ts:472:1 › AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval (9.2s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:504:1 › AC-6 /?loyer=1200, « Satisfaisante » pour « Culture » : vie=culture:60, 4 communes (Rhinval 52, Portmer 46, Grandeville 31, Quaibleu 9) ; raison de Terrebasse (4.3s)
+  ✓   5 [bureau] › tests/e2e/vie-locale.spec.ts:532:1 › AC-9 /?loyer=1200&mairie=gauche, « Satisfaisante » (Commerces), « 10 » (Restaurants), « 50 ans » (Âge moyen) : vie=commerces:60,restaurants:10,age:50 après mairie, 1 commune (Grandeville 31) ; repliée « 4 choix » ; Terrebasse : mairie puis restaurants, ni commerces ni âge (4.5s)
+  ✓   4 [bureau] › tests/e2e/vie-locale.spec.ts:514:1 › AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes (8.1s)
+  ✓   6 [bureau] › tests/e2e/vie-locale.spec.ts:555:1 › AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché (4.7s)
+  ✓   8 [bureau] › tests/e2e/vie-locale.spec.ts:619:1 › H222 : /?loyer=1200&vie=commerces:75,restaurants:3,age:42, fiche de Terrebasse : « Commerces 60… », « Restaurants 2… », « Âge moyen 47,8 ans… », dans cet ordre, sans avertissement de clé dans la console (2.1s)
+  -   9 [bureau] › tests/e2e/vie-locale.spec.ts:639:3 › téléphone, au toucher › AC-19 390 × 844, onglet « Critères » : les six lignes dans « Vie locale », après « Cadre de vie », devant « Mairie élue en 2026 » ; « Diversifiée » (Commerces) amenée à l’écran et touchée : cochée, vie=commerces:75 ; « Les 10 premières » : 3 communes, Portmer (17) 46 en tête
+  ✘   7 [bureau] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) (7.0s)
+  ✓  10 [mobile] › tests/e2e/vie-locale.spec.ts:472:1 › AC-4 /?loyer=1200, « 3 » pour « Restaurants » : vie=restaurants:3, 4 communes, Rhinval (3, égal au minimum) passe ; raison de Terrebasse ; « 10 » : vie=restaurants:10, 3 communes, raison de Rhinval (6.2s)
+  ✓  11 [mobile] › tests/e2e/vie-locale.spec.ts:490:1 › AC-5 /?loyer=1200, « Limitée » puis « Satisfaisante » pour « Services de proximité » : vie=services:30, 5 communes (Terrebasse à 40 passe) ; vie=services:60, 4 communes, raison de Terrebasse (5.1s)
+  ✓  12 [mobile] › tests/e2e/vie-locale.spec.ts:504:1 › AC-6 /?loyer=1200, « Satisfaisante » pour « Culture » : vie=culture:60, 4 communes (Rhinval 52, Portmer 46, Grandeville 31, Quaibleu 9) ; raison de Terrebasse (2.6s)
+  ✓  14 [mobile] › tests/e2e/vie-locale.spec.ts:532:1 › AC-9 /?loyer=1200&mairie=gauche, « Satisfaisante » (Commerces), « 10 » (Restaurants), « 50 ans » (Âge moyen) : vie=commerces:60,restaurants:10,age:50 après mairie, 1 commune (Grandeville 31) ; repliée « 4 choix » ; Terrebasse : mairie puis restaurants, ni commerces ni âge (3.4s)
+  ✓  13 [mobile] › tests/e2e/vie-locale.spec.ts:514:1 › AC-8 /?loyer=1200, « 42 ans » pour « Âge moyen » : vie=age:42, 2 communes (Rhinval, Grandeville) ; Quaibleu (42,0, égal) et Portmer écartées ; « 50 ans » : vie=age:50, 5 communes (6.0s)
+  ✓  15 [mobile] › tests/e2e/vie-locale.spec.ts:555:1 › AC-16 trois liens : vie=age:42,age:50,commerces:50,bars:3 → vie=age:42 (seule « 42 ans » cochée) ; metier=V1X80&vie=restaurants:3&mairie=gauche → mairie, vie, metier (infirmiers connus de la page) ; vie=soins:10 → /?loyer=1200, rien de coché (2.9s)
+  ✓  17 [mobile] › tests/e2e/vie-locale.spec.ts:619:1 › H222 : /?loyer=1200&vie=commerces:75,restaurants:3,age:42, fiche de Terrebasse : « Commerces 60… », « Restaurants 2… », « Âge moyen 47,8 ans… », dans cet ordre, sans avertissement de clé dans la console (1.4s)
+  ✓  18 [mobile] › tests/e2e/vie-locale.spec.ts:639:3 › téléphone, au toucher › AC-19 390 × 844, onglet « Critères » : les six lignes dans « Vie locale », après « Cadre de vie », devant « Mairie élue en 2026 » ; « Diversifiée » (Commerces) amenée à l’écran et touchée : cochée, vie=commerces:75 ; « Les 10 premières » : 3 communes, Portmer (17) 46 en tête (970ms)
+  ✘  16 [mobile] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) (6.1s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('region', { name: 'Réglages' }).getByRole('contentinfo')
+    Expected substring: "Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026)"
+    Received string:    "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('region', { name: 'Réglages' }).getByRole('contentinfo') with timeout 5000ms
+      - waiting for getByRole('region', { name: 'Réglages' }).getByRole('contentinfo')
+        14 × locator resolved to <footer role="contentinfo" class="rounded-base bg-card px-2 py-1 text-mentions text-muted-foreground -mx-2 mt-2">…</footer>
+           - unexpected value "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors"
+
+
+      592 |   await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+      593 |   const lire = async (mentions: Locator) => {
+    > 594 |     for (const t of [...MENTIONS_VIE, ...MENTIONS_AVANT]) await expect(mentions).toContainText(t);
+          |                                                                                  ^
+      595 |     await mentions.scrollIntoViewIfNeeded();
+      596 |     await expect(mentions).toBeInViewport();
+      597 |   };
+        at lire (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:594:82)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:602:11
+
+    Error Context: test-results/vie-locale-AC-17-loyer-120-634e2--Les-10-premières-»-390-px--bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: getByRole('tabpanel', { name: 'Critères' }).getByRole('contentinfo')
+    Expected substring: "Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026)"
+    Received string:    "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" getByRole('tabpanel', { name: 'Critères' }).getByRole('contentinfo') with timeout 5000ms
+      - waiting for getByRole('tabpanel', { name: 'Critères' }).getByRole('contentinfo')
+        14 × locator resolved to <footer role="contentinfo" class="rounded-base bg-card px-2 py-1 text-mentions text-muted-foreground mx-4 mb-4">…</footer>
+           - unexpected value "Estimations ANIL, à partir des données du Groupe SeLoger et de leboncoin · © Shom-IGN, 2021 Shom IGN · Source : Insee, populations légales · Contours des communes : Etalab, d'après Admin Express © IGN · Fond Plan IGN et estompage : © IGN – Géoplateforme · Recherche d'adresse et temps de trajet : © IGN – Géoplateforme (Base Adresse Nationale, BD TOPO®) · Prix d'achat : Demandes de valeurs foncières (DGFiP), statistiques Etalab, ventes 2023 à 2025 (2021 à 2025 sous 30 ventes) · Type d'environnement : Insee, grille communale de densité 2025 (mise en ligne le 21/07/2025) · Zone de montagne : Cerema, communes soumises à la loi Montagne (2019) · Résultats des élections municipales 2026 : ministère de l'Intérieur ; blocs politiques : circulaire du 2 février 2026, sauf l'extrême gauche (dont La France insoumise), rangée à gauche · Projets de recrutement et bassins d'emploi : France Travail, enquête Besoins en main-d'œuvre 2026 (table des bassins mise à jour le 17/04/2026) · Chômage : Insee, taux de chômage localisés par zone d'emploi, 2e trimestre 2026 · Temps d'accès aux services : Insee, base permanente des équipements, distancier Metric-OSRM, © les contributeurs d'OpenStreetMap et du projet OSRM (équipements 2025) · Gares grandes lignes : horaires SNCF (licence ODbL), temps depuis la mairie calculés avec openrouteservice, © OpenStreetMap contributors · Codes postaux : La Poste, base officielle des codes postaux (fichier du 17/11/2026) · Temps jusqu'à la mer : calculés avec openrouteservice, © OpenStreetMap contributors"
+
+
+      592 |   await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
+      593 |   const lire = async (mentions: Locator) => {
+    > 594 |     for (const t of [...MENTIONS_VIE, ...MENTIONS_AVANT]) await expect(mentions).toContainText(t);
+          |                                                                                  ^
+      595 |     await mentions.scrollIntoViewIfNeeded();
+      596 |     await expect(mentions).toBeInViewport();
+      597 |   };
+        at lire (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:594:82)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:613:11
+
+    Error Context: test-results/vie-locale-AC-17-loyer-120-634e2--Les-10-premières-»-390-px--mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) 
+    [mobile] › tests/e2e/vie-locale.spec.ts:591:1 › AC-17 /?loyer=1200 : les trois mentions de la vie locale, avec celles des tranches précédentes, en bas du panneau de réglages (bureau) ou des onglets « Critères » et « Les 10 premières » (390 px) 
+  1 skipped
+  15 passed (45.6s)

@@ -1,0 +1,8 @@
+
+Running 3 tests using 2 workers
+
+  ✓  1 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (4.3s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (4.4s)
+  ✓  3 [mobile] › tests/e2e/vie-locale.spec.ts:73:1 › R71 : sans `vie` dans l’adresse, vie-locale.json est demandé une seule fois, après la carte prête et sans attendre services.json ; la liste est là sans lui ; son arrivée ne change aucune annonce (3.2s)
+
+  3 passed (10.5s)
