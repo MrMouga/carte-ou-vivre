@@ -1,0 +1,1400 @@
+==> c1-831-essai1.txt <==
+essai 1 — début 16:49:35 — charge { 20.18 30.79 64.44 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.2s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.8s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        2 × locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+          - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 16:49:53
+
+==> c1-831-essai2.txt <==
+essai 2 — début 16:49:53 — charge { 18.27 29.85 63.52 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.4s)
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (11.3s)
+
+
+  1) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  1 failed
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  1 passed (17.9s)
+sortie 1 — fin 16:50:13
+
+==> c1-831-essai3.txt <==
+essai 3 — début 16:50:13 — charge { 15.82 28.54 62.27 }
+
+Running 2 tests using 2 workers
+
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.5s)
+  ✓  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.8s)
+
+
+  1) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        3 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  1 failed
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  1 passed (16.7s)
+sortie 1 — fin 16:50:33
+
+==> c1-831-essai4.txt <==
+essai 4 — début 16:50:33 — charge { 15.70 27.69 61.18 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.8s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.2s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 16:50:49
+
+==> c1-831-essai5.txt <==
+essai 5 — début 16:50:49 — charge { 14.23 26.58 60.00 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.9s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.4s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 16:51:06
+
+==> c1-831-repete-5.txt <==
+
+Running 10 tests using 1 worker
+
+  ✘   1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.0s)
+  ✘   2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.5s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.7s)
+  ✓   4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.6s)
+  ✓   5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (12.4s)
+  ✓   6 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.2s)
+  ✓   7 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.6s)
+  ✓   8 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.8s)
+  ✓   9 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.4s)
+  ✓  10 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.0s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat1/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  8 passed (1.8m)
+
+==> c1-831-repete-5-bureau.txt <==
+
+Running 5 tests using 1 worker
+
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.4s)
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.9s)
+  ✘  3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.1s)
+  ✘  4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.9s)
+  ✘  5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.9s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('carte')
+    Expected: "1"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat1/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        3 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat2/error-context.md
+
+  4) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat3/error-context.md
+
+  5) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat4/error-context.md
+
+  5 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+==> c1-831-repete-5-bureau-2.txt <==
+
+Running 5 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.3s)
+  ✓  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.8s)
+  ✘  3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.0s)
+  ✓  4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.5s)
+  ✓  5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.4s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat2/error-context.md
+
+  1 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  4 passed (47.9s)
+
+==> c1-831-calme-essai1.txt <==
+essai 1 — début 17:04:43 — charge { 5.37 10.42 30.19 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (10.3s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (13.3s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 17:05:06
+
+==> c1-831-calme-essai2.txt <==
+essai 2 — début 17:05:06 — charge { 16.14 12.32 30.29 }
+
+Running 2 tests using 2 workers
+
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (38.8s)
+  ✘  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (38.7s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 17:05:58
+
+==> c1-831-calme-essai3.txt <==
+essai 3 — début 17:05:58 — charge { 85.57 30.58 35.94 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.5s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.1s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 17:06:18
+
+==> c1-831-calme-essai4.txt <==
+essai 4 — début 17:06:18 — charge { 66.14 29.72 35.50 }
+
+Running 2 tests using 2 workers
+
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.8s)
+  ✘  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.0s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        2 × locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+          - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 17:06:38
+
+==> c1-831-calme-essai5.txt <==
+essai 5 — début 17:06:38 — charge { 51.76 28.78 35.03 }
+
+Running 2 tests using 2 workers
+
+  ✘  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.9s)
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.1s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('carte')
+    Expected: "1"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+sortie 1 — fin 17:06:57
+
+==> c1-831-repete-5-b.txt <==
+
+Running 10 tests using 1 worker
+
+  ✘   1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (14.0s)
+  ✓   2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.9s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.5s)
+  ✘   4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.7s)
+  ✓   5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.7s)
+  ✓   6 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.0s)
+  ✓   7 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.1s)
+  ✘   8 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.9s)
+  ✓   9 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.2s)
+  ✓  10 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.0s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat3/error-context.md
+
+  3) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        2 × locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+          - unexpected value "null"
+        2 × locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+          - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile-repeat2/error-context.md
+
+  3 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  7 passed (1.7m)
+
+==> c1-831-repete-5-bureau-3.txt <==
+
+Running 5 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.5s)
+  ✓  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.0s)
+  ✓  3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.9s)
+  ✘  4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.4s)
+  ✘  5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.4s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat3/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat4/error-context.md
+
+  2 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  3 passed (47.7s)
+
+==> c1-831-repete-5-c.txt <==
+
+Running 10 tests using 1 worker
+
+  ✓   1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (10.5s)
+  ✘   2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.0s)
+  ✓   3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.0s)
+  ✘   4 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (16.8s)
+  ✘   5 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (9.7s)
+  ✘   6 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (8.0s)
+  ✘   7 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.8s)
+  ✓   8 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.5s)
+  ✓   9 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (7.4s)
+  ✓  10 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.5s)
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat1/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat3/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau-repeat4/error-context.md
+
+  4) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  5) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('carte')
+    Expected: "1"
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile-repeat1/error-context.md
+
+  5 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  5 passed (2.2m)
+
+==> c1-831-final-essai1.txt <==
+essai 1 — début 18:14:37 — charge { 5.99 6.12 10.64 }
+
+Running 2 tests using 2 workers
+
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.9s)
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.2s)
+
+  2 passed (7.6s)
+sortie 0 — fin 18:14:46
+
+==> c1-831-final-essai2.txt <==
+essai 2 — début 18:14:46 — charge { 5.68 6.05 10.56 }
+
+Running 2 tests using 2 workers
+
+  ✓  1 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.5s)
+  ✓  2 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.8s)
+
+  2 passed (7.0s)
+sortie 0 — fin 18:14:54
+
+==> c1-831-final-essai3.txt <==
+essai 3 — début 18:14:54 — charge { 5.39 5.98 10.51 }
+
+Running 2 tests using 2 workers
+
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.1s)
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.1s)
+
+  2 passed (6.1s)
+sortie 0 — fin 18:15:01
+
+==> c1-831-final-essai4.txt <==
+essai 4 — début 18:15:01 — charge { 5.24 5.93 10.44 }
+
+Running 2 tests using 2 workers
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.9s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.0s)
+
+  2 passed (6.0s)
+sortie 0 — fin 18:15:08
+
+==> c1-831-final-essai5.txt <==
+essai 5 — début 18:15:08 — charge { 5.14 5.90 10.40 }
+
+Running 2 tests using 2 workers
+
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.0s)
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.5s)
+
+  2 passed (6.6s)
+sortie 0 — fin 18:15:15

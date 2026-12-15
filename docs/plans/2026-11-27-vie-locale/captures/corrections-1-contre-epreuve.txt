@@ -1,0 +1,29 @@
+
+Running 2 tests using 1 worker
+
+  ✘  1 [bureau] › docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:62:1 › avant la correction (sans attente), fichier lent : la lecture de la fiche tombe (7.7s)
+  ✓  2 [bureau] › docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:68:1 › après la correction (attente de la ligne « Restaurants »), fichier lent : le test passe (12.7s)
+
+
+  1) [bureau] › docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:62:1 › avant la correction (sans attente), fichier lent : la lecture de la fiche tombe 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Restaurants : 9 800"
+    Received array: ["Ville dense · 2 100 000 habitants", "Ne passe pas tes critères", "Loyer 1 560 € : au-dessus de ton plafond de 1 200 €", "1 560 € par mois pour 52 m² (30,0 €/m²)", "2 h 15 de la mer en voiture", "280 km de la montagne à vol d'oiseau", "Mairie : Divers · « Montcher demain »", "Chômage : 6,8 % dans la zone d'emploi de Montcher (2e trimestre 2026)", "Services en voiture", "Médecin : 1 min", …]
+
+      47 |
+      48 | async function lireLaFiche(page: Page) {
+    > 49 |   expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
+         |                                   ^
+      50 |   expect(await blocVieFiche(page)).toEqual([
+      51 |     'Vie locale',
+      52 |     'Commerces : offre diversifiée (100)',
+        at lireLaFiche (/Users/mouga/git-repository/carte-ou-vivre/docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:49:35)
+        at /Users/mouga/git-repository/carte-ou-vivre/docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:65:3
+
+    Error Context: test-results/corrections-1-contre-epreu-98ca1-a-lecture-de-la-fiche-tombe-bureau/error-context.md
+
+  1 failed
+    [bureau] › docs/plans/2026-11-27-vie-locale/captures/corrections-1-contre-epreuve.spec.ts:62:1 › avant la correction (sans attente), fichier lent : la lecture de la fiche tombe 
+  1 passed (30.6s)

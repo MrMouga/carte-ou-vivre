@@ -1,0 +1,33 @@
+Corrections 1 de vie-locale — phrase des limites de la fiche de Bompas (66021), version construite, 15/12/2026 16:55:48
+version servie par http://localhost:4191 : 705266f0f051d0628a01f3c81f09bcaec8394778 (version.txt de la version construite)
+attendu (⍽ = U+00A0) : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+
+=== 1440x900 (16:55:56) ===
+  ouverture de /?loyer=1200 : essai 1, carte prête
+  fiche : Bompas (66)
+  six lignes lues (⍽ = U+00A0) : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+  phrase lue (⍽ = U+00A0) : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+  phrase lue, échappée : "Commerces, restaurants traditionnels (hors restauration rapide) et services\u00a0: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins\u00a0: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins\u00a0: médecins de 65\u00a0ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen\u00a0: recensement 2023."
+  ok    phrase identique, caractère pour caractère, au texte de H221 amendée (U+00A0 compris)
+  ok    quatre « : » précédés de U+00A0 (4)
+  ok    aucune espace ordinaire devant « : »
+  ok    commence par « Commerces, restaurants traditionnels (hors restauration rapide) et services »
+  ok    ligne « Restaurants : aucun recensé » (le cas qui a motivé la correction)
+  ok    phrase entière à l'écran au moment de la capture
+  capture : corrections-1-bompas-1440x900.jpg (16:56:25)
+
+=== 390x844 (16:56:27) ===
+  ouverture de /?loyer=1200 : essai 1, carte prête
+  fiche : Bompas (66)
+  six lignes lues (⍽ = U+00A0) : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+  phrase lue (⍽ = U+00A0) : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+  phrase lue, échappée : "Commerces, restaurants traditionnels (hors restauration rapide) et services\u00a0: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins\u00a0: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins\u00a0: médecins de 65\u00a0ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen\u00a0: recensement 2023."
+  ok    phrase identique, caractère pour caractère, au texte de H221 amendée (U+00A0 compris)
+  ok    quatre « : » précédés de U+00A0 (4)
+  ok    aucune espace ordinaire devant « : »
+  ok    commence par « Commerces, restaurants traditionnels (hors restauration rapide) et services »
+  ok    ligne « Restaurants : aucun recensé » (le cas qui a motivé la correction)
+  ok    phrase entière à l'écran au moment de la capture
+  capture : corrections-1-bompas-390x844.jpg (16:56:46)
+
+TOTAL : 0 échec(s)

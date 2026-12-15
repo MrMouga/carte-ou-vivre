@@ -1,0 +1,383 @@
+==> c1-e2e-phrase.txt <==
+
+Running 8 tests using 2 workers
+
+  ✘  2 [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (7.9s)
+  ✘  1 [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (8.1s)
+  ✘  4 [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche (6.8s)
+  ✘  3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.9s)
+  ✓  5 [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (9.7s)
+  ✘  7 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.5s)
+  ✓  6 [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (17.3s)
+  -  8 [mobile] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche
+
+
+  1) [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        2 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:746:3
+
+    Error Context: test-results/vie-locale-AC-15-loyer-120-0212d-es-limites-fiche-de-Rhinval-bureau/error-context.md
+
+  2) [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        3 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+      24 | const liste = (page: Page) => page.getByRole('region', { name: 'Les 10 premières' });
+      25 | const reglagesZone = (page: Page) => page.getByRole('region', { name: 'Réglages' });
+    > 26 | const prete = (page: Page) => expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+         |                                                                 ^
+      27 | /** Les lignes de la liste, « Rhinval (67) · 52 » (nom et score). */
+      28 | const nomsEtScores = async (page: Page) => (await lignes(page)).map((l) => l.split(' · ').slice(1, 3).join(' · '));
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+        at prete (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:26:65)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:774:9
+
+    Error Context: test-results/vie-locale-AC-18-fichier-r-698d6-’avec-le-fichier-3-communes-bureau/error-context.md
+
+  3) [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+        - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-bureau/error-context.md
+
+  4) [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        2 × locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+          - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:894:3
+
+    Error Context: test-results/vie-locale-fiche-longue-en-972c3-en-faisant-défiler-la-fiche-bureau/error-context.md
+
+  5) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(received).toContain(expected) // indexOf
+
+    Expected value: "Restaurants : 9 800"
+    Received array: ["Ville dense · 2 100 000 habitants", "Ne passe pas tes critères", "Loyer 1 560 € : au-dessus de ton plafond de 1 200 €", "1 560 € par mois pour 52 m² (30,0 €/m²)", "2 h 15 de la mer en voiture", "280 km de la montagne à vol d'oiseau", "Mairie : Divers · « Montcher demain »", "Chômage : 6,8 % dans la zone d'emploi de Montcher (2e trimestre 2026)", "Services en voiture", "Chargement des temps…", …]
+
+      833 |   await ficheDeCarte(page, 'Montcher');
+      834 |   await expect(fiche(page)).toContainText('Ne passe pas tes critères');
+    > 835 |   expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
+          |                                   ^
+      836 |   expect(await blocVieFiche(page)).toEqual([
+      837 |     'Vie locale',
+      838 |     'Commerces : offre diversifiée (100)',
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:835:35
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  5 failed
+    [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+    [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+    [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+    [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  1 skipped
+  2 passed (47.5s)
+
+==> c1-e2e-phrase-2.txt <==
+
+Running 8 tests using 2 workers
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (9.3s)
+  ✓  3 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (10.3s)
+  ✓  2 [bureau] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (21.6s)
+  ✓  4 [bureau] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche (3.9s)
+  ✘  5 [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (5.9s)
+  ✘  6 [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (12.3s)
+  -  8 [mobile] › tests/e2e/vie-locale.spec.ts:891:1 › fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie locale de Portmer s’amène à l’écran en faisant défiler la fiche
+  ✘  7 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (10.0s)
+
+
+  1) [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        4 × unexpected value "null"
+          - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:746:3
+
+    Error Context: test-results/vie-locale-AC-15-loyer-120-0212d-es-limites-fiche-de-Rhinval-mobile/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+      24 | const liste = (page: Page) => page.getByRole('region', { name: 'Les 10 premières' });
+      25 | const reglagesZone = (page: Page) => page.getByRole('region', { name: 'Réglages' });
+    > 26 | const prete = (page: Page) => expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+         |                                                                 ^
+      27 | /** Les lignes de la liste, « Rhinval (67) · 52 » (nom et score). */
+      28 | const nomsEtScores = async (page: Page) => (await lignes(page)).map((l) => l.split(' · ').slice(1, 3).join(' · '));
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+        at prete (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:26:65)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:774:9
+
+    Error Context: test-results/vie-locale-AC-18-fichier-r-698d6-’avec-le-fichier-3-communes-mobile/error-context.md
+
+  3) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  3 failed
+    [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+    [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+  1 skipped
+  4 passed (59.0s)
+
+==> c1-e2e-phrase-3-mobile.txt <==
+
+Running 3 tests using 2 workers
+
+  ✘  2 [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (25.5s)
+  ✘  1 [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (29.9s)
+  ✘  3 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (6.1s)
+
+
+  1) [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-testid="carte" class="h-full w-full"></div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:746:3
+
+    Error Context: test-results/vie-locale-AC-15-loyer-120-0212d-es-limites-fiche-de-Rhinval-mobile/error-context.md
+
+  2) [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+
+
+      24 | const liste = (page: Page) => page.getByRole('region', { name: 'Les 10 premières' });
+      25 | const reglagesZone = (page: Page) => page.getByRole('region', { name: 'Réglages' });
+    > 26 | const prete = (page: Page) => expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+         |                                                                 ^
+      27 | /** Les lignes de la liste, « Rhinval (67) · 52 » (nom et score). */
+      28 | const nomsEtScores = async (page: Page) => (await lignes(page)).map((l) => l.split(' · ').slice(1, 3).join(' · '));
+      29 | async function listeEst(page: Page, compte: string, noms: string[]) {
+        at prete (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:26:65)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:774:9
+
+    Error Context: test-results/vie-locale-AC-18-fichier-r-698d6-’avec-le-fichier-3-communes-mobile/error-context.md
+
+  3) [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  getByTestId('carte')
+    Expected: "1"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('carte') with timeout 5000ms
+      - waiting for getByTestId('carte')
+        - locator resolved to <div data-fond="ign" data-testid="carte" class="h-full w-full maplibregl-map">…</div>
+        - unexpected value "null"
+
+
+       at lib/carte.ts:185
+
+      183 |   await servirFixture(page, { jeu });
+      184 |   await page.goto(chemin);
+    > 185 |   await expect(page.getByTestId('carte')).toHaveAttribute('data-carte-prete', '1');
+          |                                           ^
+      186 | }
+      187 |
+      188 | /** Attend que la carte ait redessiné après un réglage (deux images). */
+        at ouvrir (/Users/mouga/git-repository/carte-ou-vivre/tests/e2e/lib/carte.ts:185:43)
+        at /Users/mouga/git-repository/carte-ou-vivre/tests/e2e/vie-locale.spec.ts:832:3
+
+    Error Context: test-results/vie-locale-R69-fiche-de-Mo-f369c-pace-insécable-des-milliers-mobile/error-context.md
+
+  3 failed
+    [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval 
+    [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes 
+    [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers 
+
+==> c1-e2e-phrase-4-mobile.txt <==
+
+Running 3 tests using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/vie-locale.spec.ts:745:1 › AC-15 /?loyer=1200 : fiche de Portmer, après « Services en voiture », « Vie locale », ses six lignes dans l’ordre et la phrase des limites ; fiche de Rhinval (6.9s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:768:1 › AC-18 fichier retardé : carte et liste (5 communes) avant lui, six lignes inactives, fiche de Portmer « Chargement de la vie locale… » ; reçu : pastilles actives, six lignes ; en erreur : catégorie et fiche « Vie locale indisponible. » et « Réessayer », qui le recharge ; avec vie=commerces:75, la liste n’arrive qu’avec le fichier, 3 communes (8.5s)
+  ✓  3 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.3s)
+
+  3 passed (23.9s)
