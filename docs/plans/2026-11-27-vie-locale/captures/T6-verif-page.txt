@@ -1,0 +1,562 @@
+Vérificateur neuf, tâche 6 — rejeu des 7 étapes, 2026-12-15T12:20:28.037Z
+13:20:28 version servie par http://localhost:4207 : a60f7f8cb27d74273d24ca506ce28fd53c6b1192
+13:20:28 fichier : dist/data/vie-locale.json, 34746 communes, age_france 420
+13:20:28 
+=== 1440x900 · ÉTAPE 1 ===
+13:20:28   attendu : adresse /?loyer=1200 ; groupes Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026 ; rien de coché ; fiche d'Auch (32013) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+13:20:31   (ouverture de / : essai 1, fond « ign », pastilles actives)
+13:20:31   ok    adresse lue : /?loyer=1200
+13:20:31   ok    groupes lus : Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026
+13:20:31   ok    boutons de « Vie locale » : 24, cochés : 0, sans aria-pressed : 0
+13:20:32   lu, fiche : Auch (32) [32013] : passe (aucune raison)
+13:20:32   lu, bloc « Vie locale » (brut) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+13:20:32   ok    six lignes d'Auch exactement égales aux attendus (insécables comprises)
+13:20:34   capture : verif-etape-1-1440x900.jpg
+13:20:34 
+=== 1440x900 · ÉTAPE 2 ===
+13:20:34   attendu : loyer Sans limite, « Diversifiée » de Commerces ; adresse contient vie=commerces:75 ; Auch et Mende passent ; Saint-Véran : « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:20:34   geste : curseur au clavier, touche Fin
+13:20:34   ok    curseur : Sans limite
+13:20:34   ok    « Diversifiée » de Commerces cochée
+13:20:34   ok    adresse lue : /?loyer=aucun&vie=commerces:75
+13:20:34   fichier (par code) : Auch commerces 100, Mende 100, Saint-Véran 30
+13:20:35   lu : Auch (32) [32013] : passe (aucune raison)
+13:20:35   ok    Auch (32) passe (aucune raison, rien d'autre ne l'écarte)
+13:20:37   capture : verif-etape-2-1440x900-auch.jpg
+13:20:37   lu : Mende (48) [48095] : passe (aucune raison)
+13:20:37   ok    Mende (48) passe (aucune raison, rien d'autre ne l'écarte)
+13:20:38   lu : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:20:38   ok    Saint-Véran : une seule raison, exactement « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:20:39   capture : verif-etape-2-1440x900.jpg
+13:20:39 
+=== 1440x900 · ÉTAPE 3 ===
+13:20:39   attendu : « 10 » de Restaurants ; Chamonix-Mont-Blanc passe ; Saint-Véran : « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 »
+13:20:40   ok    adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10
+13:20:40   fichier : Chamonix commerces 85, restaurants 104 ; Saint-Véran restaurants 9
+13:20:41   lu : Chamonix-Mont-Blanc (74) [74056] : passe (aucune raison)
+13:20:41   ok    Chamonix-Mont-Blanc passe
+13:20:42   capture : verif-etape-3-1440x900-chamonix.jpg
+13:20:43   lu : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 »
+13:20:43   ok    Saint-Véran : exactement « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) » puis « Restaurants 9⍽: sous ton minimum de 10 »
+13:20:44   capture : verif-etape-3-1440x900.jpg
+13:20:44 
+=== 1440x900 · ÉTAPE 4 ===
+13:20:44   attendu : « 42 ans » d'Âge moyen ; adresse contient vie=commerces:75,restaurants:10,age:42 ; Bordeaux et Le Havre passent ; Auch : « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans » seule
+13:20:45   ok    adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42
+13:20:45   fichier : Bordeaux âge 378, restaurants 953 ; Le Havre âge 408, restaurants 255 ; Auch âge 453
+13:20:46   lu : Bordeaux (33) [33063] : passe (aucune raison)
+13:20:46   ok    Bordeaux (33) passe
+13:20:47   capture : verif-etape-4-1440x900-bordeaux.jpg
+13:20:48   lu : Le Havre (76) [76351] : passe (aucune raison)
+13:20:48   ok    Le Havre (76) passe
+13:20:48   lu : Auch (32) [32013] : ne passe pas — « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:20:48   ok    Auch : une seule raison, exactement « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:20:49   capture : verif-etape-4-1440x900.jpg
+13:20:50 
+=== 1440x900 · ÉTAPE 5 ===
+13:20:50   attendu : fiche de chacune des 4 communes du Cantal de H220 : « Soins » a une valeur (celle du fichier)
+13:20:50   ok    Celles (15) [15031] : lu « Soins⍽: offre de soins limitée (59) », attendu « Soins⍽: offre de soins limitée (59) »
+13:20:52   capture : verif-etape-5-1440x900.jpg
+13:20:52   ok    Chalinargues (15) [15035] : lu « Soins⍽: offre de soins limitée (55) », attendu « Soins⍽: offre de soins limitée (55) »
+13:20:53   ok    Chavagnac (15) [15047] : lu « Soins⍽: offre de soins limitée (51) », attendu « Soins⍽: offre de soins limitée (51) »
+13:20:53   ok    Sainte-Anastasie (15) [15171] : lu « Soins⍽: offre de soins limitée (54) », attendu « Soins⍽: offre de soins limitée (54) »
+13:20:53 
+=== 1440x900 · ÉTAPE 6 ===
+13:20:53   attendu : l'adresse copiée dans un nouvel onglet donne les mêmes réglages et la même carte
+13:20:56   (ouverture de /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 : essai 1, fond « ign », pastilles actives)
+13:20:56   ok    nouvel onglet : adresse /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 (copiée : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42)
+13:20:56   onglet 1 : Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · Loyer mensuel, loyer maximum = Sans limite
+13:20:56   onglet 2 : Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · Loyer mensuel, loyer maximum = Sans limite
+13:20:56   ok    mêmes cases cochées et mêmes curseurs
+13:20:56   zone d'état : onglet 1 «  » ; onglet 2 «  »
+13:20:57   ok    même sort et même bloc : Auch (32) [32013] : ne passe pas — « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:00   ok    même sort et même bloc : Mende (48) [48095] : ne passe pas — « Âge moyen 42,2⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:03   ok    même sort et même bloc : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 », « Âge moyen 51,1⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:06   ok    même sort et même bloc : Chamonix-Mont-Blanc (74) [74056] : ne passe pas — « Âge moyen 45,0⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:13   témoin de la comparaison (onglet 2 encore sur la commune précédente) : 617557 pixels différents sur 639000 (96.644 %)
+13:21:13   ok    même sort et même bloc : Bordeaux (33) [33063] : passe (aucune raison)
+13:21:21   carte, fiche de Bordeaux ouverte dans les deux onglets, zone {"x0":380,"y0":0,"x1":1090,"y1":900} : 0 pixels différents sur 639000 (0.000 %)
+13:21:21   ok    même carte à moins de 1 % de pixels près
+13:21:23   capture : verif-etape-6-1440x900.jpg
+13:21:24   ok    même sort et même bloc : Le Havre (76) [76351] : passe (aucune raison)
+13:21:27   ok    même sort et même bloc : Celles (15) [15031] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 46,9⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:30   ok    même sort et même bloc : Chalinargues (15) [15035] : ne passe pas — « Commerces 5⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 1⍽: sous ton minimum de 10 », « Âge moyen 50,5⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:33   ok    même sort et même bloc : Chavagnac (15) [15047] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 54,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:36   ok    même sort et même bloc : Sainte-Anastasie (15) [15171] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 50,1⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:21:40   un cran sous « Sans limite » : onglet 1 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 « 568 communes passent tes critères » ; onglet 2 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 « 568 communes passent tes critères »
+13:21:40   ok    même adresse et même compte dans les deux onglets
+13:21:40 
+=== 1440x900 · ÉTAPE 7 ===
+13:21:40   attendu : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) » ; « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) » ; « Âge moyen : Insee, recensement de la population 2023 » en bas du panneau (bureau) / des onglets Critères et Liste (téléphone)
+13:21:40   ok    un seul bloc de mentions dans le panneau de réglages (1)
+13:21:40   ok    mentions = avant-dernier enfant du panneau, juste avant P role=status « 568 communes passent tes critères »
+13:21:40   ok    bas du panneau : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) »
+13:21:40   ok    bas du panneau : « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) »
+13:21:40   ok    bas du panneau : « Âge moyen : Insee, recensement de la population 2023 »
+13:21:42   capture : verif-etape-7-1440x900.jpg
+13:21:42   messages hors tâche, distincts : console Failed to load resource: the server responded with a status of 404 () [https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ELEVA
+13:21:42   messages favicon / fond / ressource : 49 ; autres erreurs : 0
+13:21:42   ok    aucune erreur de page ou de console hors favicon et fond
+13:21:42 
+=== 390x844 · ÉTAPE 1 ===
+13:21:42   attendu : adresse /?loyer=1200 ; groupes Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026 ; rien de coché ; fiche d'Auch (32013) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+13:21:44   (ouverture de / : essai 1, fond « ign », pastilles actives)
+13:21:44   ok    adresse lue : /?loyer=1200
+13:21:44   ok    groupes lus : Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026
+13:21:44   ok    boutons de « Vie locale » : 24, cochés : 0, sans aria-pressed : 0
+13:21:46   capture : verif-etape-1-390x844-criteres.jpg
+13:21:46   lu, fiche : Auch (32) [32013] : passe (aucune raison)
+13:21:46   lu, bloc « Vie locale » (brut) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+13:21:46   ok    six lignes d'Auch exactement égales aux attendus (insécables comprises)
+13:21:48   capture : verif-etape-1-390x844.jpg
+13:21:48 
+=== 390x844 · ÉTAPE 2 ===
+13:21:48   attendu : loyer Sans limite, « Diversifiée » de Commerces ; adresse contient vie=commerces:75 ; Auch et Mende passent ; Saint-Véran : « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:21:50   geste : pouce glissé au doigt jusqu'au bout de la piste → Sans limite
+13:21:50   ok    curseur : Sans limite
+13:21:50   ok    « Diversifiée » de Commerces cochée
+13:21:50   ok    adresse lue : /?loyer=aucun&vie=commerces:75
+13:21:50   fichier (par code) : Auch commerces 100, Mende 100, Saint-Véran 30
+13:21:50   lu : Auch (32) [32013] : passe (aucune raison)
+13:21:50   ok    Auch (32) passe (aucune raison, rien d'autre ne l'écarte)
+13:21:52   capture : verif-etape-2-390x844-auch.jpg
+13:21:53   lu : Mende (48) [48095] : passe (aucune raison)
+13:21:53   ok    Mende (48) passe (aucune raison, rien d'autre ne l'écarte)
+13:21:54   lu : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:21:54   ok    Saint-Véran : une seule raison, exactement « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) »
+13:21:56   capture : verif-etape-2-390x844.jpg
+13:21:56 
+=== 390x844 · ÉTAPE 3 ===
+13:21:56   attendu : « 10 » de Restaurants ; Chamonix-Mont-Blanc passe ; Saint-Véran : « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 »
+13:21:57   ok    adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10
+13:21:57   fichier : Chamonix commerces 85, restaurants 104 ; Saint-Véran restaurants 9
+13:21:57   lu : Chamonix-Mont-Blanc (74) [74056] : passe (aucune raison)
+13:21:57   ok    Chamonix-Mont-Blanc passe
+13:21:59   capture : verif-etape-3-390x844-chamonix.jpg
+13:22:00   lu : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 »
+13:22:00   ok    Saint-Véran : exactement « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) » puis « Restaurants 9⍽: sous ton minimum de 10 »
+13:22:02   capture : verif-etape-3-390x844.jpg
+13:22:02 
+=== 390x844 · ÉTAPE 4 ===
+13:22:02   attendu : « 42 ans » d'Âge moyen ; adresse contient vie=commerces:75,restaurants:10,age:42 ; Bordeaux et Le Havre passent ; Auch : « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans » seule
+13:22:03   ok    adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42
+13:22:05   capture : verif-etape-4-390x844-criteres.jpg
+13:22:05   fichier : Bordeaux âge 378, restaurants 953 ; Le Havre âge 408, restaurants 255 ; Auch âge 453
+13:22:05   lu : Bordeaux (33) [33063] : passe (aucune raison)
+13:22:05   ok    Bordeaux (33) passe
+13:22:07   capture : verif-etape-4-390x844-bordeaux.jpg
+13:22:08   lu : Le Havre (76) [76351] : passe (aucune raison)
+13:22:08   ok    Le Havre (76) passe
+13:22:11   lu : Auch (32) [32013] : ne passe pas — « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:11   ok    Auch : une seule raison, exactement « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:12   capture : verif-etape-4-390x844.jpg
+13:22:13 
+=== 390x844 · ÉTAPE 5 ===
+13:22:13   attendu : fiche de chacune des 4 communes du Cantal de H220 : « Soins » a une valeur (celle du fichier)
+13:22:13   ok    Celles (15) [15031] : lu « Soins⍽: offre de soins limitée (59) », attendu « Soins⍽: offre de soins limitée (59) »
+13:22:15   capture : verif-etape-5-390x844.jpg
+13:22:15   ok    Chalinargues (15) [15035] : lu « Soins⍽: offre de soins limitée (55) », attendu « Soins⍽: offre de soins limitée (55) »
+13:22:17   ok    Chavagnac (15) [15047] : lu « Soins⍽: offre de soins limitée (51) », attendu « Soins⍽: offre de soins limitée (51) »
+13:22:19   ok    Sainte-Anastasie (15) [15171] : lu « Soins⍽: offre de soins limitée (54) », attendu « Soins⍽: offre de soins limitée (54) »
+13:22:20 
+=== 390x844 · ÉTAPE 6 ===
+13:22:20   attendu : l'adresse copiée dans un nouvel onglet donne les mêmes réglages et la même carte
+13:22:22   (ouverture de /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 : essai 1, fond « ign », pastilles actives)
+13:22:22   ok    nouvel onglet : adresse /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 (copiée : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42)
+13:22:22   onglet 1 : Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · Loyer mensuel, loyer maximum = Sans limite
+13:22:22   onglet 2 : Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · Loyer mensuel, loyer maximum = Sans limite
+13:22:22   ok    mêmes cases cochées et mêmes curseurs
+13:22:22   zone d'état : onglet 1 «  » ; onglet 2 «  »
+13:22:24   ok    même sort et même bloc : Auch (32) [32013] : ne passe pas — « Âge moyen 45,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:28   ok    même sort et même bloc : Mende (48) [48095] : ne passe pas — « Âge moyen 42,2⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:31   ok    même sort et même bloc : Saint-Véran (05) [05157] : ne passe pas — « Commerces 30⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 9⍽: sous ton minimum de 10 », « Âge moyen 51,1⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:36   ok    même sort et même bloc : Chamonix-Mont-Blanc (74) [74056] : ne passe pas — « Âge moyen 45,0⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:22:42   témoin de la comparaison (onglet 2 encore sur la commune précédente) : 404127 pixels différents sur 468000 (86.352 %)
+13:22:42   ok    même sort et même bloc : Bordeaux (33) [33063] : passe (aucune raison)
+13:22:51   carte, fiche de Bordeaux ouverte dans les deux onglets, zone {"x0":0,"y0":0,"x1":390,"y1":300} : 0 pixels différents sur 468000 (0.000 %)
+13:22:51   ok    même carte à moins de 1 % de pixels près
+13:22:52   capture : verif-etape-6-390x844.jpg
+13:22:54   ok    même sort et même bloc : Le Havre (76) [76351] : passe (aucune raison)
+13:22:57   ok    même sort et même bloc : Celles (15) [15031] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 46,9⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:23:00   ok    même sort et même bloc : Chalinargues (15) [15035] : ne passe pas — « Commerces 5⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 1⍽: sous ton minimum de 10 », « Âge moyen 50,5⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:23:03   ok    même sort et même bloc : Chavagnac (15) [15047] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 54,3⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:23:06   ok    même sort et même bloc : Sainte-Anastasie (15) [15171] : ne passe pas — « Commerces 0⍽: sous ton niveau «⍽Diversifiée⍽» (75) », « Restaurants 0⍽: sous ton minimum de 10 », « Âge moyen 50,1⍽ans⍽: au-dessus de ton plafond de 42⍽ans »
+13:23:11   un cran sous « Sans limite » : onglet 1 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 « 568 communes passent tes critères » ; onglet 2 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 « 568 communes passent tes critères »
+13:23:11   ok    même adresse et même compte dans les deux onglets
+13:23:11 
+=== 390x844 · ÉTAPE 7 ===
+13:23:11   attendu : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) » ; « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) » ; « Âge moyen : Insee, recensement de la population 2023 » en bas du panneau (bureau) / des onglets Critères et Liste (téléphone)
+13:23:11   ok    onglet « Critères » : 1 bloc de mentions, dernier élément visible de l'onglet : true
+13:23:11   ok    bas de l'onglet « Critères » : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) »
+13:23:11   ok    bas de l'onglet « Critères » : « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) »
+13:23:11   ok    bas de l'onglet « Critères » : « Âge moyen : Insee, recensement de la population 2023 »
+13:23:13   capture : verif-etape-7-390x844-criteres.jpg
+13:23:13   ok    onglet « Les 10 premières » : 1 bloc de mentions, dernier élément visible de l'onglet : true
+13:23:13   ok    bas de l'onglet « Les 10 premières » : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) »
+13:23:13   ok    bas de l'onglet « Les 10 premières » : « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) »
+13:23:13   ok    bas de l'onglet « Les 10 premières » : « Âge moyen : Insee, recensement de la population 2023 »
+13:23:14   capture : verif-etape-7-390x844-liste.jpg
+13:23:14   messages hors tâche, distincts : console Failed to load resource: the server responded with a status of 404 () [https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ELEVA
+13:23:14   messages favicon / fond / ressource : 50 ; autres erreurs : 0
+13:23:14   ok    aucune erreur de page ou de console hors favicon et fond
+13:23:14 
+TOTAL : 0 échec(s)
+
+===== script du vérificateur (scratchpad, non versionné) : verif-page.mjs =====
+// Vérificateur neuf, tâche 6 de vie-locale : rejoue les 7 étapes de « Vérification de bout en bout » (details.md l. 114-123)
+// sur la version construite servie à part (BASE), en bureau 1440x900 et au téléphone 390x844 (toucher).
+// Écrit sans reprendre le script du constructeur. Valeurs attendues écrites à la main (notes.md), valeurs du fichier lues par code INSEE.
+import { createRequire } from 'node:module';
+import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
+const REPO = '/Users/mouga/git-repository/carte-ou-vivre/';
+const require = createRequire(REPO + 'package.json');
+const { chromium } = require('@playwright/test');
+
+const BASE = process.env.BASE;
+const OUT = process.env.OUT;
+const LARGEURS = (process.env.LARGEURS ?? 'bureau,telephone').split(',');
+const LOG = OUT + '/T6-verif-page.txt';
+const t0 = () => new Date().toLocaleTimeString('fr-FR');
+const log = (s) => appendFileSync(LOG, `${t0()} ${s}\n`);
+let echecs = 0;
+const ok = (cond, quoi) => { log(`  ${cond ? 'ok   ' : 'ÉCHEC'} ${quoi}`); if (!cond) echecs++; return cond; };
+const NB = ' ';
+const vis = (s) => (s ?? '').replaceAll(' ', '⍽').replaceAll(' ', '⍿');   // rend les insécables visibles dans le journal
+const norm = (s) => (s ?? '').replaceAll(' ', ' ').replaceAll(' ', ' ').replace(/\s+/g, ' ').trim();
+
+// ——— Fichier servi, par code INSEE ———
+const lire = (f) => JSON.parse(readFileSync(REPO + 'dist/data/' + f, 'utf8'));
+const vie = lire('vie-locale.json');
+const cj = lire('communes.json');
+const postaux = lire('codes-postaux.json');
+const iC = cj.champs.indexOf('code'), iN = cj.champs.indexOf('nom'), iD = cj.champs.indexOf('dep');
+const com = new Map(cj.communes.map((r) => [r[iC], { nom: r[iN], dep: r[iD] }]));
+const iv = new Map(vie.codes.map((c, i) => [c, i]));
+const V = (code, k) => vie[k][iv.get(code)];
+const cp = (code) => Object.keys(postaux).find((p) => postaux[p].includes(code));
+
+// ——— Attendus écrits à la main (H221, R68, R69, H225) ———
+const AUCH = '32013', MENDE = '48095', STV = '05157', CHAM = '74056', BDX = '33063', LH = '76351';
+const CANTAL = ['15031', '15035', '15047', '15171'];
+const libSoins = (n) => (n >= 75 ? 'bonne offre de soins' : n >= 60 ? 'offre de soins satisfaisante' : n >= 30 ? 'offre de soins limitée' : n >= 1 ? 'offre de soins très limitée' : 'aucune offre accessible');
+const libCult = (n) => (n >= 75 ? 'offre culturelle diversifiée' : n >= 60 ? 'offre culturelle satisfaisante' : n >= 30 ? 'offre culturelle limitée' : n >= 1 ? 'offre culturelle très limitée' : 'aucune offre culturelle accessible');
+const AUCH_LIGNES = [
+  `Commerces${NB}: offre diversifiée (100)`,
+  `Restaurants${NB}: 42`,
+  `Services de proximité${NB}: offre diversifiée (100)`,
+  `Culture${NB}: ${libCult(V(AUCH, 'culture'))} (${V(AUCH, 'culture')})`,
+  `Soins${NB}: ${libSoins(V(AUCH, 'soins'))} (${V(AUCH, 'soins')})`,
+  `Âge moyen${NB}: 45,3${NB}ans (France${NB}: 42,0)`,
+];
+const R2 = `Commerces 30${NB}: sous ton niveau «${NB}Diversifiée${NB}» (75)`;
+const R3 = `Restaurants 9${NB}: sous ton minimum de 10`;
+const R4 = `Âge moyen 45,3${NB}ans${NB}: au-dessus de ton plafond de 42${NB}ans`;
+const MENTIONS = [
+  'Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026)',
+  "Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026)",
+  'Âge moyen : Insee, recensement de la population 2023',
+];
+
+// ——— Page ———
+const chemin = (pg) => { const u = new URL(pg.url()); return u.pathname + u.search; };
+const reglages = (pg) => pg.getByRole('region', { name: 'Réglages' });
+const titreVie = (pg) => reglages(pg).getByRole('heading', { level: 2, name: /^Vie locale/ }).getByRole('button');
+const pastille = (pg, ligne, nom) => reglages(pg).getByRole('group', { name: ligne, exact: true }).getByRole('button', { name: nom, exact: true });
+const geste = async (loc, mobile) => { await loc.scrollIntoViewIfNeeded(); return mobile ? loc.tap() : loc.click(); };
+async function capture(pg, nom) {
+  await pg.waitForTimeout(1500);
+  await pg.screenshot({ path: `${OUT}/${nom}.jpg`, type: 'jpeg', quality: 70 });
+  log(`  capture : ${nom}.jpg`);
+}
+
+async function ouvrir(pg, adresse) {
+  for (let essai = 1; essai <= 3; essai++) {
+    await pg.goto(BASE + adresse);
+    const prete = await pg.locator('[data-testid="carte"][data-carte-prete="1"]').waitFor({ timeout: 60_000 }).then(() => true, () => false);
+    if (prete) {
+      const fond = await pg.getByTestId('carte').getAttribute('data-fond');
+      const p = pastille(pg, 'Commerces', 'Diversifiée');
+      await p.waitFor({ state: 'attached', timeout: 30_000 });
+      for (let i = 0; i < 300 && (await p.isDisabled()); i++) await pg.waitForTimeout(100);
+      log(`  (ouverture de ${adresse} : essai ${essai}, fond « ${fond} », pastilles ${(await p.isDisabled()) ? 'INACTIVES' : 'actives'})`);
+      return;
+    }
+    log(`  (ouverture de ${adresse} : essai ${essai}, carte pas prête en 60 s)`);
+  }
+  throw new Error('carte jamais prête');
+}
+
+async function ouvrirFiche(pg, code, mobile) {
+  const { nom, dep } = com.get(code);
+  if (!mobile) await reglages(pg).evaluate((el) => (el.scrollTop = 0));
+  const champ = pg.getByRole('combobox', { name: 'Chercher une commune' });
+  if (!(await champ.isVisible())) await geste(pg.getByRole('button', { name: 'Chercher une commune' }).first(), mobile);
+  await champ.fill(cp(code));
+  const options = pg.getByRole('option');
+  let textes = [], i = -1;
+  for (let k = 0; k < 150 && i < 0; k++) {
+    await pg.waitForTimeout(100);
+    textes = (await options.allTextContents()).map(norm);
+    i = textes.findIndex((t) => t.startsWith(`${nom} (${dep})`) || t.includes(` · ${nom} (${dep})`));
+  }
+  if (i < 0) throw new Error(`option ${nom} (${dep}) absente : ${textes.join(' | ')}`);
+  await geste(options.nth(i), mobile);
+  const fiche = pg.getByRole('region', { name: `${nom} (${dep})`, exact: true });
+  await fiche.getByRole('heading', { level: 2 }).waitFor({ timeout: 15_000 });
+  const h3 = fiche.getByRole('heading', { level: 3, name: 'Vie locale', exact: true });
+  await h3.locator('xpath=..').locator('dl').waitFor({ timeout: 30_000 });
+  const np = fiche.getByRole('heading', { level: 3, name: 'Ne passe pas tes critères' });
+  const passe = (await np.count()) === 0;
+  const raisons = passe ? [] : await np.locator('xpath=following-sibling::ul[1]/li').allTextContents();
+  const lignes = await h3.locator('xpath=..').locator('dl > div').allTextContents();
+  return { code, titre: `${nom} (${dep})`, fiche, passe, raisons, lignes };
+}
+async function fermerFiche(pg, f, mobile) {
+  await geste(f.fiche.getByRole('button', { name: /Les 10 premières/ }), mobile);
+  if (mobile) await geste(pg.getByRole('tab', { name: 'Critères', exact: true }), mobile);
+}
+const dit = (f) => `${f.titre} [${f.code}] : ${f.passe ? 'passe (aucune raison)' : 'ne passe pas — ' + f.raisons.map((r) => `« ${vis(r)} »`).join(', ')}`;
+
+async function etatReglages(pg) {
+  return reglages(pg).evaluate((z) => {
+    const nomG = (el) => { const g = el.closest('[role="group"]'); if (!g) return '?'; const l = g.getAttribute('aria-labelledby'); return g.getAttribute('aria-label') ?? (l ? document.getElementById(l)?.textContent : '?'); };
+    return {
+      cochees: [...z.querySelectorAll('[aria-pressed="true"]')].map((b) => `${nomG(b)} › ${b.textContent}`),
+      curseurs: [...z.querySelectorAll('[role="slider"]')].map((s) => `${s.getAttribute('aria-label')} = ${s.getAttribute('aria-valuetext')}`),
+    };
+  });
+}
+
+async function glisserAuBord(pg, curseur) {
+  // Toucher : le pouce glissé jusqu'au bout droit de la piste (événements tactiles de Chromium, CDP).
+  await curseur.scrollIntoViewIfNeeded();
+  const b = await curseur.boundingBox();
+  const piste = await curseur.evaluate((el) => { let a = el.parentElement; while (a && a.getBoundingClientRect().width < 150) a = a.parentElement; const r = a.getBoundingClientRect(); return { x: r.x, w: r.width }; });
+  const cdp = await pg.context().newCDPSession(pg);
+  const x0 = b.x + b.width / 2, y = b.y + b.height / 2, x1 = Math.min(389, piste.x + piste.w + 20);
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: x0, y }] });
+  for (let k = 1; k <= 12; k++) { await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x0 + ((x1 - x0) * k) / 12, y }] }); await pg.waitForTimeout(30); }
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await cdp.detach();
+}
+
+async function comparerCartes(pgA, pgB, zone) {
+  const [a, b] = await Promise.all([pgA.screenshot(), pgB.screenshot()]);
+  return pgA.evaluate(async ({ a, b, zone }) => {
+    const dec = async (s) => { const bm = await createImageBitmap(await (await fetch('data:image/png;base64,' + s)).blob()); const c = new OffscreenCanvas(bm.width, bm.height); const x = c.getContext('2d'); x.drawImage(bm, 0, 0); return { d: x.getImageData(0, 0, bm.width, bm.height).data, w: bm.width, h: bm.height }; };
+    const A = await dec(a), B = await dec(b);
+    const r = A.w / window.innerWidth;
+    let n = 0, diff = 0;
+    for (let y = Math.round(zone.y0 * r); y < Math.round(zone.y1 * r); y++) for (let x = Math.round(zone.x0 * r); x < Math.round(zone.x1 * r); x++) {
+      const i = (y * A.w + x) * 4; n++;
+      if (Math.abs(A.d[i] - B.d[i]) > 8 || Math.abs(A.d[i + 1] - B.d[i + 1]) > 8 || Math.abs(A.d[i + 2] - B.d[i + 2]) > 8) diff++;
+    }
+    return { n, diff };
+  }, { a: a.toString('base64'), b: b.toString('base64'), zone });
+}
+
+async function mentionsBureau(pg) {
+  return reglages(pg).evaluate((sec) => {
+    const f = [...sec.querySelectorAll('footer')];
+    const kids = [...sec.children];
+    return { n: f.length, texte: f[0]?.textContent ?? '', avantDernier: kids.at(-2)?.tagName, dernier: `${kids.at(-1)?.tagName} role=${kids.at(-1)?.getAttribute('role')}`, dernierTexte: kids.at(-1)?.textContent, footerAvantDernier: kids.at(-2) === f[0] };
+  });
+}
+async function mentionsOnglet(pg, nomOnglet) {
+  const id = await pg.getByRole('tab', { name: nomOnglet, exact: true }).getAttribute('aria-controls');
+  return pg.locator(`[id="${id}"]`).evaluate((p) => {
+    const f = [...p.querySelectorAll('footer')];
+    const derniers = [...p.children].filter((c) => c.getClientRects().length > 0);
+    return { n: f.length, texte: f[0]?.textContent ?? '', dernierEstFooter: derniers.at(-1) === f[0], hidden: p.hidden };
+  });
+}
+function verifierMentions(texte, ou) {
+  const t = norm(texte);
+  for (const m of MENTIONS) ok(t.includes(m), `${ou} : « ${m} »`);
+}
+
+async function parcours(browser, mobile) {
+  const nom = mobile ? '390x844' : '1440x900';
+  const ctx = await browser.newContext(mobile ? { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 } : { viewport: { width: 1440, height: 900 } });
+  const pg = await ctx.newPage();
+  const erreurs = [];
+  const suivre = (p) => { p.on('pageerror', (e) => erreurs.push('pageerror ' + e)); p.on('console', (m) => m.type() === 'error' && erreurs.push(`console ${m.text()} [${m.location().url}]`)); };
+  suivre(pg);
+  try {
+    // ——— 1 ———
+    log(`\n=== ${nom} · ÉTAPE 1 ===`);
+    log(`  attendu : adresse /?loyer=1200 ; groupes Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026 ; rien de coché ; fiche d'Auch (32013) : ${AUCH_LIGNES.map(vis).join(' | ')}`);
+    await ouvrir(pg, '/');
+    await pg.waitForFunction(() => location.search !== '', null, { timeout: 15_000 });
+    ok(chemin(pg) === '/?loyer=1200', `adresse lue : ${chemin(pg)}`);
+    const zone = pg.locator(`[id="${await titreVie(pg).getAttribute('aria-controls')}"]`);
+    const groupes = await zone.getByRole('group').evaluateAll((gs) => gs.map((g) => g.getAttribute('aria-label') ?? document.getElementById(g.getAttribute('aria-labelledby'))?.textContent));
+    ok(groupes.join('|') === 'Commerces|Restaurants|Services de proximité|Culture|Soins|Âge moyen|Mairie élue en 2026', `groupes lus : ${groupes.join(' | ')}`);
+    const bt = await zone.getByRole('button').evaluateAll((bs) => ({ n: bs.length, on: bs.filter((b) => b.getAttribute('aria-pressed') === 'true').length, sansPressed: bs.filter((b) => !b.hasAttribute('aria-pressed')).length }));
+    ok(bt.on === 0, `boutons de « Vie locale » : ${bt.n}, cochés : ${bt.on}, sans aria-pressed : ${bt.sansPressed}`);
+    if (mobile) { await titreVie(pg).evaluate((el) => el.scrollIntoView({ block: 'start' })); await capture(pg, `verif-etape-1-${nom}-criteres`); }
+    let f = await ouvrirFiche(pg, AUCH, mobile);
+    log(`  lu, fiche : ${dit(f)}`);
+    log(`  lu, bloc « Vie locale » (brut) : ${f.lignes.map(vis).join(' | ')}`);
+    ok(JSON.stringify(f.lignes) === JSON.stringify(AUCH_LIGNES), `six lignes d'Auch exactement égales aux attendus (insécables comprises)`);
+    await f.fiche.getByRole('heading', { level: 3, name: 'Vie locale', exact: true }).evaluate((el) => el.scrollIntoView({ block: 'start' }));
+    await capture(pg, `verif-etape-1-${nom}`);
+    await fermerFiche(pg, f, mobile);
+
+    // ——— 2 ———
+    log(`\n=== ${nom} · ÉTAPE 2 ===`);
+    log(`  attendu : loyer Sans limite, « Diversifiée » de Commerces ; adresse contient vie=commerces:75 ; Auch et Mende passent ; Saint-Véran : « ${vis(R2)} »`);
+    const curseur = pg.getByRole('slider', { name: 'Loyer maximum' });
+    if (mobile) {
+      await glisserAuBord(pg, curseur);
+      let vt = await curseur.getAttribute('aria-valuetext');
+      log(`  geste : pouce glissé au doigt jusqu'au bout de la piste → ${vt}`);
+      if (vt !== 'Sans limite') { await curseur.focus(); await pg.keyboard.press('End'); log(`  (repli : touche Fin)`); }
+    } else {
+      await curseur.focus(); await pg.keyboard.press('End'); log('  geste : curseur au clavier, touche Fin');
+    }
+    ok((await curseur.getAttribute('aria-valuetext')) === 'Sans limite', `curseur : ${await curseur.getAttribute('aria-valuetext')}`);
+    await geste(pastille(pg, 'Commerces', 'Diversifiée'), mobile);
+    ok((await pastille(pg, 'Commerces', 'Diversifiée').getAttribute('aria-pressed')) === 'true', '« Diversifiée » de Commerces cochée');
+    await pg.waitForTimeout(500);
+    ok(chemin(pg) === '/?loyer=aucun&vie=commerces:75', `adresse lue : ${chemin(pg)}`);
+    log(`  fichier (par code) : Auch commerces ${V(AUCH, 'commerces')}, Mende ${V(MENDE, 'commerces')}, Saint-Véran ${V(STV, 'commerces')}`);
+    for (const c of [AUCH, MENDE]) {
+      f = await ouvrirFiche(pg, c, mobile); log(`  lu : ${dit(f)}`);
+      ok(f.passe, `${f.titre} passe (aucune raison, rien d'autre ne l'écarte)`);
+      if (c === AUCH) await capture(pg, `verif-etape-2-${nom}-auch`);
+      await fermerFiche(pg, f, mobile);
+    }
+    f = await ouvrirFiche(pg, STV, mobile); log(`  lu : ${dit(f)}`);
+    ok(!f.passe && f.raisons.length === 1 && f.raisons[0] === R2, `Saint-Véran : une seule raison, exactement « ${vis(R2)} »`);
+    await capture(pg, `verif-etape-2-${nom}`);
+    await fermerFiche(pg, f, mobile);
+
+    // ——— 3 ———
+    log(`\n=== ${nom} · ÉTAPE 3 ===`);
+    log(`  attendu : « 10 » de Restaurants ; Chamonix-Mont-Blanc passe ; Saint-Véran : « ${vis(R2)} », « ${vis(R3)} »`);
+    await geste(pastille(pg, 'Restaurants', '10'), mobile);
+    await pg.waitForTimeout(500);
+    ok(chemin(pg) === '/?loyer=aucun&vie=commerces:75,restaurants:10', `adresse lue : ${chemin(pg)}`);
+    log(`  fichier : Chamonix commerces ${V(CHAM, 'commerces')}, restaurants ${V(CHAM, 'restaurants')} ; Saint-Véran restaurants ${V(STV, 'restaurants')}`);
+    f = await ouvrirFiche(pg, CHAM, mobile); log(`  lu : ${dit(f)}`);
+    ok(f.passe, 'Chamonix-Mont-Blanc passe');
+    await capture(pg, `verif-etape-3-${nom}-chamonix`);
+    await fermerFiche(pg, f, mobile);
+    f = await ouvrirFiche(pg, STV, mobile); log(`  lu : ${dit(f)}`);
+    ok(!f.passe && JSON.stringify(f.raisons) === JSON.stringify([R2, R3]), `Saint-Véran : exactement « ${vis(R2)} » puis « ${vis(R3)} »`);
+    await capture(pg, `verif-etape-3-${nom}`);
+    await fermerFiche(pg, f, mobile);
+
+    // ——— 4 ———
+    log(`\n=== ${nom} · ÉTAPE 4 ===`);
+    log(`  attendu : « 42 ans » d'Âge moyen ; adresse contient vie=commerces:75,restaurants:10,age:42 ; Bordeaux et Le Havre passent ; Auch : « ${vis(R4)} » seule`);
+    await geste(pastille(pg, 'Âge moyen', '42 ans'), mobile);
+    await pg.waitForTimeout(500);
+    ok(chemin(pg) === '/?loyer=aucun&vie=commerces:75,restaurants:10,age:42', `adresse lue : ${chemin(pg)}`);
+    if (mobile) { await titreVie(pg).evaluate((el) => el.scrollIntoView({ block: 'start' })); await capture(pg, `verif-etape-4-${nom}-criteres`); }
+    log(`  fichier : Bordeaux âge ${V(BDX, 'age')}, restaurants ${V(BDX, 'restaurants')} ; Le Havre âge ${V(LH, 'age')}, restaurants ${V(LH, 'restaurants')} ; Auch âge ${V(AUCH, 'age')}`);
+    for (const c of [BDX, LH]) {
+      f = await ouvrirFiche(pg, c, mobile); log(`  lu : ${dit(f)}`);
+      ok(f.passe, `${f.titre} passe`);
+      if (c === BDX) await capture(pg, `verif-etape-4-${nom}-bordeaux`);
+      await fermerFiche(pg, f, mobile);
+    }
+    f = await ouvrirFiche(pg, AUCH, mobile); log(`  lu : ${dit(f)}`);
+    ok(!f.passe && JSON.stringify(f.raisons) === JSON.stringify([R4]), `Auch : une seule raison, exactement « ${vis(R4)} »`);
+    await capture(pg, `verif-etape-4-${nom}`);
+    await fermerFiche(pg, f, mobile);
+
+    // ——— 5 ———
+    log(`\n=== ${nom} · ÉTAPE 5 ===`);
+    log('  attendu : fiche de chacune des 4 communes du Cantal de H220 : « Soins » a une valeur (celle du fichier)');
+    for (const c of CANTAL) {
+      f = await ouvrirFiche(pg, c, mobile);
+      const s = f.lignes.find((l) => l.startsWith('Soins'));
+      const att = `Soins${NB}: ${libSoins(V(c, 'soins'))} (${V(c, 'soins')})`;
+      ok(s === att, `${f.titre} [${c}] : lu « ${vis(s)} », attendu « ${vis(att)} »`);
+      if (c === CANTAL[0]) { await f.fiche.getByRole('heading', { level: 3, name: 'Vie locale', exact: true }).evaluate((el) => el.scrollIntoView({ block: 'start' })); await capture(pg, `verif-etape-5-${nom}`); }
+      await fermerFiche(pg, f, mobile);
+    }
+
+    // ——— 6 ———
+    log(`\n=== ${nom} · ÉTAPE 6 ===`);
+    log('  attendu : l\'adresse copiée dans un nouvel onglet donne les mêmes réglages et la même carte');
+    const adr = chemin(pg);
+    const pg2 = await ctx.newPage(); suivre(pg2);
+    await ouvrir(pg2, adr);
+    ok(chemin(pg2) === adr, `nouvel onglet : adresse ${chemin(pg2)} (copiée : ${adr})`);
+    const e1 = await etatReglages(pg), e2 = await etatReglages(pg2);
+    log(`  onglet 1 : ${e1.cochees.join(' ; ')} · ${e1.curseurs.join(' ; ')}`);
+    log(`  onglet 2 : ${e2.cochees.join(' ; ')} · ${e2.curseurs.join(' ; ')}`);
+    ok(JSON.stringify(e1) === JSON.stringify(e2), 'mêmes cases cochées et mêmes curseurs');
+    const st = async (p) => norm(await p.getByRole('status').first().textContent());
+    log(`  zone d'état : onglet 1 « ${await st(pg)} » ; onglet 2 « ${await st(pg2)} »`);
+    for (const c of [AUCH, MENDE, STV, CHAM, BDX, LH, ...CANTAL]) {
+      const a = await ouvrirFiche(pg, c, mobile);
+      if (c === BDX) {
+        await pg.waitForTimeout(4000);
+        const zc = mobile ? { x0: 0, y0: 0, x1: 390, y1: 300 } : { x0: 380, y0: 0, x1: 1090, y1: 900 };
+        const t = await comparerCartes(pg, pg2, zc);
+        log(`  témoin de la comparaison (onglet 2 encore sur la commune précédente) : ${t.diff} pixels différents sur ${t.n} (${((100 * t.diff) / t.n).toFixed(3)} %)`);
+      }
+      const b = await ouvrirFiche(pg2, c, mobile);
+      ok(a.passe === b.passe && JSON.stringify(a.raisons) === JSON.stringify(b.raisons) && JSON.stringify(a.lignes) === JSON.stringify(b.lignes), `même sort et même bloc : ${dit(b)}`);
+      if (c === BDX) {
+        await pg.waitForTimeout(4000); await pg2.waitForTimeout(4000);
+        await pg.bringToFront();
+        const zoneCarte = mobile ? { x0: 0, y0: 0, x1: 390, y1: 300 } : { x0: 380, y0: 0, x1: 1090, y1: 900 };
+        const r = await comparerCartes(pg, pg2, zoneCarte);
+        log(`  carte, fiche de Bordeaux ouverte dans les deux onglets, zone ${JSON.stringify(zoneCarte)} : ${r.diff} pixels différents sur ${r.n} (${((100 * r.diff) / r.n).toFixed(3)} %)`);
+        ok(r.diff / r.n < 0.01, 'même carte à moins de 1 % de pixels près');
+        await capture(pg2, `verif-etape-6-${nom}`);
+      }
+      await fermerFiche(pg, a, mobile); await fermerFiche(pg2, b, mobile);
+    }
+    // Un cran sous « Sans limite », dans les deux onglets : la page donne alors un compte.
+    const cran = async (p) => { const s = p.getByRole('slider', { name: 'Loyer maximum' }); await s.focus(); await p.keyboard.press('End'); await p.keyboard.press('ArrowLeft'); await p.waitForTimeout(1500); return { adr: chemin(p), st: await st(p) }; };
+    const c1 = await cran(pg), c2 = await cran(pg2);
+    log(`  un cran sous « Sans limite » : onglet 1 ${c1.adr} « ${c1.st} » ; onglet 2 ${c2.adr} « ${c2.st} »`);
+    ok(c1.adr === c2.adr && c1.st === c2.st && /\d/.test(c1.st), 'même adresse et même compte dans les deux onglets');
+    await pg2.close();
+
+    // ——— 7 ———
+    log(`\n=== ${nom} · ÉTAPE 7 ===`);
+    log(`  attendu : ${MENTIONS.map((m) => '« ' + m + ' »').join(' ; ')} en bas du panneau (bureau) / des onglets Critères et Liste (téléphone)`);
+    if (!mobile) {
+      const m = await mentionsBureau(pg);
+      ok(m.n === 1, `un seul bloc de mentions dans le panneau de réglages (${m.n})`);
+      ok(m.footerAvantDernier && m.dernier.startsWith('P role=status'), `mentions = avant-dernier enfant du panneau, juste avant ${m.dernier} « ${norm(m.dernierTexte)} »`);
+      verifierMentions(m.texte, 'bas du panneau');
+      await reglages(pg).evaluate((el) => (el.scrollTop = el.scrollHeight));
+      await capture(pg, `verif-etape-7-${nom}`);
+    } else {
+      for (const o of ['Critères', 'Les 10 premières']) {
+        await geste(pg.getByRole('tab', { name: o, exact: true }), mobile);
+        const m = await mentionsOnglet(pg, o);
+        ok(m.n === 1 && m.dernierEstFooter && !m.hidden, `onglet « ${o} » : ${m.n} bloc de mentions, dernier élément visible de l'onglet : ${m.dernierEstFooter}`);
+        verifierMentions(m.texte, `bas de l'onglet « ${o} »`);
+        await pg.locator('footer[role="contentinfo"]:visible').first().scrollIntoViewIfNeeded();
+        await capture(pg, `verif-etape-7-${nom}-${o === 'Critères' ? 'criteres' : 'liste'}`);
+      }
+    }
+  } catch (e) {
+    ok(false, `arrêt : ${String(e).split('\n')[0]}`);
+  }
+  const horsTache = erreurs.filter((e) => /favicon|geopf|data\.geopf|tuile|Failed to load resource/i.test(e));
+  const autres = erreurs.filter((e) => !horsTache.includes(e));
+  log(`  messages hors tâche, distincts : ${[...new Set(horsTache.map((e) => e.slice(0, 160)))].join(' || ')}`);
+  log(`  messages favicon / fond / ressource : ${horsTache.length} ; autres erreurs : ${autres.length}${autres.length ? ' — ' + autres.slice(0, 5).join(' || ') : ''}`);
+  ok(autres.length === 0, 'aucune erreur de page ou de console hors favicon et fond');
+  await ctx.close();
+}
+
+writeFileSync(LOG, `Vérificateur neuf, tâche 6 — rejeu des 7 étapes, ${new Date().toISOString()}\n`);
+const version = await (await fetch(BASE + '/version.txt')).text();
+log(`version servie par ${BASE} : ${version.trim()}`);
+log(`fichier : dist/data/vie-locale.json, ${vie.codes.length} communes, age_france ${vie.age_france}`);
+const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+for (const l of LARGEURS) await parcours(browser, l === 'telephone');
+await browser.close();
+log(`\nTOTAL : ${echecs} échec(s)`);
+console.log(`échecs : ${echecs}`);

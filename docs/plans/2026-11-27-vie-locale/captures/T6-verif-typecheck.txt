@@ -1,0 +1,6 @@
+$ npm run typecheck   (2026-12-15 13:23:31, HEAD a60f7f8)
+
+> carte-ou-vivre@0.0.0 typecheck
+> tsc --noEmit -p .
+
+code de sortie 0

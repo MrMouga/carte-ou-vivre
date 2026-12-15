@@ -1,0 +1,87 @@
+Vérificateur neuf, tâche 6 — fichier servi, 2026-12-15 13:23:44, dist/version.txt a60f7f8cb27d74273d24ca506ce28fd53c6b1192
+
+$ cmp dist/data/vie-locale.json public/data/vie-locale.json
+identiques
+$ shasum -a 256 dist/data/vie-locale.json
+b9c78f327f33b9b8f3286f05953713c8aa0813f326b1f18e32823b50af848924  dist/data/vie-locale.json
+$ wc -c < dist/data/vie-locale.json
+  872529
+$ brotli -q 3 -c dist/data/vie-locale.json | wc -c
+  206715
+
+$ python3 -I recoupe.py dist   (valeurs par code INSEE)
+clés, dans l'ordre : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+communes : 34746  codes uniques : 34746
+age_france : 420
+communes.json type : dict ['champs', 'communes']
+32013 Auch {'commerces': 100, 'restaurants': 42, 'services': 100, 'culture': 95, 'soins': 75, 'age': 453}
+48095 Mende {'commerces': 100, 'restaurants': 22, 'services': 100, 'culture': 95, 'soins': 77, 'age': 422}
+05157 Saint-Véran {'commerces': 30, 'restaurants': 9, 'services': 20, 'culture': 45, 'soins': 18, 'age': 511}
+74056 Chamonix-Mont-Blanc {'commerces': 85, 'restaurants': 104, 'services': 100, 'culture': 80, 'soins': 85, 'age': 450}
+33063 Bordeaux {'commerces': 100, 'restaurants': 953, 'services': 100, 'culture': 99, 'soins': 96, 'age': 378}
+76351 Le Havre {'commerces': 100, 'restaurants': 255, 'services': 100, 'culture': 100, 'soins': 78, 'age': 408}
+15031 Celles {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 76, 'soins': 59, 'age': 469}
+15035 Chalinargues {'commerces': 5, 'restaurants': 1, 'services': 20, 'culture': 64, 'soins': 55, 'age': 505}
+15047 Chavagnac {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 60, 'soins': 51, 'age': 543}
+15171 Sainte-Anastasie {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 68, 'soins': 54, 'age': 501}
+15141 Neussargues en Pinatelle {'commerces': 80, 'restaurants': 2, 'services': 50, 'culture': 76, 'soins': 62, 'age': 563}
+
+$ python3 -I comptes.py dist
+champs communes.json : ['code', 'nom', 'dep', 'population', 'loyer_m2', 'estimation_propre', 'mer_km', 'loyer_maison_m2', 'estimation_propre_maison', 'type_env', 'montagne_km', 'mer_min']
+codes dans l'ordre de communes.json : True
+culture au moins 30/60/75 : 34537 / 28787 / 16530
+culture habitées sans note : 4 ['09304', '26375', '29083', '29084']
+culture null au total : 10
+soins au moins 30/60/75 : 33472 / 12717 / 4140
+soins habitées sans note : 7 ['09304', '17004', '26375', '29082', '29083', '29084', '56085']
+soins null au total : 13
+commerces null : 6
+services null : 6
+restaurants null : 6
+age null : 6
+population 0 : 6
+âge < 420 : 10613
+
+===== recoupe.py =====
+import json, sys
+D = sys.argv[1]
+v = json.load(open(D + '/data/vie-locale.json'))
+c = json.load(open(D + '/data/communes.json'))
+print('clés, dans l\'ordre :', list(v.keys()))
+codes = v['codes']
+n = len(codes)
+print('communes :', n, ' codes uniques :', len(set(codes)))
+for k in ['commerces','restaurants','services','culture','soins','age']:
+    assert len(v[k]) == n, k
+print('age_france :', v['age_france'])
+idx = {code: i for i, code in enumerate(codes)}
+def val(code):
+    i = idx[code]
+    return {k: v[k][i] for k in ['commerces','restaurants','services','culture','soins','age']}
+# communes.json : structure ?
+print('communes.json type :', type(c).__name__, (list(c.keys())[:10] if isinstance(c, dict) else c[:1]))
+cas = [('32013','Auch'),('48095','Mende'),('05157','Saint-Véran'),('74056','Chamonix-Mont-Blanc'),('33063','Bordeaux'),('76351','Le Havre'),('15031','Celles'),('15035','Chalinargues'),('15047','Chavagnac'),('15171','Sainte-Anastasie'),('15141','Neussargues en Pinatelle')]
+for code, nom in cas:
+    print(code, nom, val(code))
+===== comptes.py =====
+import json, sys
+D = sys.argv[1]
+v = json.load(open(D + '/data/vie-locale.json'))
+c = json.load(open(D + '/data/communes.json'))
+champs = c['champs']
+print('champs communes.json :', champs)
+ip = champs.index('population') if 'population' in champs else None
+icode = champs.index('code')
+pop = {row[icode]: row[ip] for row in c['communes']}
+codes = v['codes']
+print('codes dans l\'ordre de communes.json :', codes == [row[icode] for row in c['communes']])
+for k in ['culture', 'soins']:
+    col = v[k]
+    print(k, 'au moins 30/60/75 :', ' / '.join(str(sum(1 for x in col if x is not None and x >= s)) for s in (30, 60, 75)))
+    habit_sans = [codes[i] for i, x in enumerate(col) if x is None and (pop[codes[i]] or 0) > 0]
+    print(k, 'habitées sans note :', len(habit_sans), habit_sans)
+    print(k, 'null au total :', sum(1 for x in col if x is None))
+for k in ['commerces','services','restaurants','age']:
+    print(k, 'null :', sum(1 for x in v[k] if x is None))
+print('population 0 :', sum(1 for x in pop.values() if not x))
+print('âge < 420 :', sum(1 for x in v['age'] if x is not None and x < 420))
