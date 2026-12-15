@@ -386,7 +386,7 @@ describe('R69 — les six lignes de la fiche et la phrase des limites', () => {
 
   it('H221 : la phrase des limites, mot pour mot, avec l’espace insécable avant chaque « : »', () => {
     expect(texte(LIMITES_VIE)).toBe(
-      "Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. " +
+      "Commerces, restaurants traditionnels (hors restauration rapide) et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. " +
         'Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. ' +
         "Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. " +
         'Âge moyen : recensement 2023.',

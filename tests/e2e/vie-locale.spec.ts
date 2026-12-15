@@ -641,7 +641,7 @@ test('H222 : /?loyer=1200&vie=commerces:75,restaurants:3,age:42, fiche de Terreb
 const NB = String.fromCharCode(0xa0);
 /** H221, mot pour mot (insécables remises en espaces). */
 const LIMITES_VIE =
-  "Commerces, restaurants et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.";
+  "Commerces, restaurants traditionnels (hors restauration rapide) et services : recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins : temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins : médecins de 65 ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen : recensement 2023.";
 /** AC-15 : les six lignes de Portmer, dans l'ordre de R69. */
 const VIE_PORTMER = [
   'Commerces : offre diversifiée (90)',
@@ -893,7 +893,7 @@ test('fiche longue en bureau (1 440 × 700) : la phrase des limites de la vie lo
   await page.setViewportSize({ width: 1440, height: 700 });
   await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
   await ficheDeListe(page, 'Portmer');
-  const derniere = fiche(page).getByText(/^Commerces, restaurants et services/);
+  const derniere = fiche(page).getByText(/^Commerces, restaurants traditionnels \(hors restauration rapide\) et services/);
   await expect(derniere).toHaveCount(1);
   expect(await fiche(page).evaluate((el) => el.scrollHeight > el.clientHeight)).toBe(true); // la fiche défile
   await derniere.scrollIntoViewIfNeeded();

@@ -201,7 +201,7 @@ export function lignesVie(vie: VieLocale, c: { code: string }): { cle: CleVie; l
 
 /** H221 : phrase des limites, toujours affichée sous les six lignes ; insécables avant « : » et dans « 65 ans ». */
 export const LIMITES_VIE =
-  `Commerces, restaurants et services${NBSP}: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. ` +
+  `Commerces, restaurants traditionnels (hors restauration rapide) et services${NBSP}: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. ` +
   `Culture et soins${NBSP}: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. ` +
   `Soins${NBSP}: médecins de 65${ANS} ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. ` +
   `Âge moyen${NBSP}: recensement 2023.`;
