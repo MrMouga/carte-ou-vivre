@@ -1,0 +1,182 @@
+00:25:39 Version construite servie par http://localhost:4192 : 00fda9b238d7790f591d723bd0d08cddfa294792
+00:25:39 Fichier servi : dist/data/vie-locale.json, 34746 communes, age_france 420
+00:25:39 
+=== 1440x900 · ÉTAPE 1 ===
+00:25:39 attendu (details.md) : Ouvrir `/` : l'adresse devient `/?loyer=1200` ; « Vie locale » montre six lignes puis « Mairie élue en 2026 », rien de coché ; la fiche d'Auch dit Commerces : offre diversifiée (100), Restaurants : 42, Services de proximité : offre diversifiée (100), Âge moyen : 45,3 ans (France : 42,0), et ses valeurs de culture et de soins de la tâche 0.
+00:25:45   (ouverture de / : 1 essai(s), fond « ign », cases de la vie locale actives)
+00:25:45   ok    adresse lue : /?loyer=1200
+00:25:45   ok    « Vie locale », groupes lus dans l'ordre : Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026
+00:25:45   ok    « Vie locale » : 24 cases, cochées : aucune
+00:25:45   fichier servi, Auch (32013) : {"commerces":100,"restaurants":42,"services":100,"culture":95,"soins":75,"age":453}, age_france 420
+00:25:46   lu, fiche : Auch (32) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:25:46   lu, bloc « Vie locale » : Commerces : offre diversifiée (100) | Restaurants : 42 | Services de proximité : offre diversifiée (100) | Culture : offre culturelle diversifiée (95) | Soins : bonne offre de soins (75) | Âge moyen : 45,3 ans (France : 42,0)
+00:25:46   ok    fiche d'Auch, texte de details.md « Commerces : offre diversifiée (100) »
+00:25:46   ok    fiche d'Auch, texte de details.md « Restaurants : 42 »
+00:25:46   ok    fiche d'Auch, texte de details.md « Services de proximité : offre diversifiée (100) »
+00:25:46   ok    fiche d'Auch, texte de details.md « Âge moyen : 45,3 ans (France : 42,0) »
+00:25:46   ok    fiche d'Auch, six lignes dans l'ordre = fichier servi (culture 95, soins 75) : Commerces : offre diversifiée (100) | Restaurants : 42 | Services de proximité : offre diversifiée (100) | Culture : offre culturelle diversifiée (95) | Soins : bonne offre de soins (75) | Âge moyen : 45,3 ans (France : 42,0)
+00:25:48   capture : T6-etape-1-1440x900.jpg
+00:25:48 
+=== 1440x900 · ÉTAPE 2 ===
+00:25:48 attendu (details.md) : Loyer sur « Sans limite », cocher « Diversifiée » pour « Commerces » : Auch et Mende restent colorées, Saint-Véran non, sa raison dit « Commerces 30 : sous ton niveau « Diversifiée » (75) » ; l'adresse contient `vie=commerces:75`.
+00:25:48   geste : curseur « Loyer maximum » au clavier, touche Fin
+00:25:49   ok    curseur du loyer : « Sans limite » ; adresse /?loyer=aucun
+00:25:49   ok    « Diversifiée » de « Commerces » cochée
+00:25:49   ok    adresse lue : /?loyer=aucun&vie=commerces:75 (contient vie=commerces:75)
+00:25:49   lu, liste : « LES 10 PREMIÈRES Fixe un loyer ou une distance à la mer pour classer les communes. »
+00:25:49   fichier servi, Auch (32013) : commerces 100
+00:25:49   fichier servi, Mende (48095) : commerces 100
+00:25:49   fichier servi, Saint-Véran (05157) : commerces 30
+00:25:50   lu, fiche : Auch (32) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:25:50   ok    Auch reste colorée (passe ; recompte à la main dans le fichier : passe)
+00:25:51   capture : T6-etape-2-1440x900-auch.jpg
+00:25:52   lu, fiche : Mende (48) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:25:52   ok    Mende reste colorée (passe ; recompte à la main : passe)
+00:25:53   lu, fiche : Saint-Véran (05) : ne passe pas — raisons : « Commerces 30 : sous ton niveau « Diversifiée » (75) »
+00:25:53   ok    Saint-Véran non colorée, sa raison est exactement « Commerces 30 : sous ton niveau « Diversifiée » (75) »
+00:25:53   ok    espace insécable (U+00A0) avant « : » dans la raison
+00:25:55   capture : T6-etape-2-1440x900.jpg
+00:25:55 
+=== 1440x900 · ÉTAPE 3 ===
+00:25:55 attendu (details.md) : Cocher « 10 » pour « Restaurants » : Chamonix reste, Saint-Véran dit « Restaurants 9 : sous ton minimum de 10 ».
+00:25:55   ok    « 10 » de « Restaurants » cochée
+00:25:55   adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10
+00:25:55   fichier servi : Chamonix-Mont-Blanc (74056) commerces 85, restaurants 104 ; Saint-Véran (05157) commerces 30, restaurants 9
+00:25:55   lu, fiche : Chamonix-Mont-Blanc (74) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:25:55   ok    Chamonix-Mont-Blanc reste (passe ; recompte à la main : passe)
+00:25:57   capture : T6-etape-3-1440x900-chamonix.jpg
+00:25:57   lu, fiche : Saint-Véran (05) : ne passe pas — raisons : « Commerces 30 : sous ton niveau « Diversifiée » (75) », « Restaurants 9 : sous ton minimum de 10 »
+00:25:57   ok    Saint-Véran dit « Restaurants 9 : sous ton minimum de 10 » (après « Commerces 30 : sous ton niveau « Diversifiée » (75) »)
+00:25:57   ok    espace insécable (U+00A0) avant « : » dans chaque raison
+00:25:59   capture : T6-etape-3-1440x900.jpg
+00:25:59 
+=== 1440x900 · ÉTAPE 4 ===
+00:25:59 attendu (details.md) : Cocher « 42 ans » pour « Âge moyen » : Bordeaux et Le Havre restent, Auch non (« Âge moyen 45,3 ans : au-dessus de ton plafond de 42 ans ») ; l'adresse contient `vie=commerces:75,restaurants:10,age:42`.
+00:25:59   ok    « 42 ans » de « Âge moyen » cochée
+00:25:59   ok    adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 (contient vie=commerces:75,restaurants:10,age:42)
+00:25:59   fichier servi, Bordeaux (33063) : commerces 100, restaurants 953, âge 378 dixièmes
+00:25:59   fichier servi, Le Havre (76351) : commerces 100, restaurants 255, âge 408 dixièmes
+00:25:59   fichier servi, Auch (32013) : commerces 100, restaurants 42, âge 453 dixièmes
+00:25:59   lu, fiche : Bordeaux (33) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:25:59   ok    Bordeaux reste (passe ; recompte à la main : passe)
+00:26:01   capture : T6-etape-4-1440x900-bordeaux.jpg
+00:26:01   lu, fiche : Le Havre (76) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:01   ok    Le Havre reste (passe ; recompte à la main : passe)
+00:26:01   lu, fiche : Auch (32) : ne passe pas — raisons : « Âge moyen 45,3 ans : au-dessus de ton plafond de 42 ans »
+00:26:01   ok    Auch non, sa raison est exactement « Âge moyen 45,3 ans : au-dessus de ton plafond de 42 ans »
+00:26:01   ok    espace insécable (U+00A0) avant « : » dans la raison
+00:26:03   capture : T6-etape-4-1440x900.jpg
+00:26:03 
+=== 1440x900 · ÉTAPE 5 ===
+00:26:03 attendu (details.md) : Ouvrir la fiche d'une des 4 communes du Cantal de H220 : « Soins » a une valeur.
+00:26:03   fichier servi, Celles (15031) : soins 59 ; pour comparer, 15141 (commune d'origine) : 62
+00:26:03   fichier servi, Chalinargues (15035) : soins 55 ; pour comparer, 15141 (commune d'origine) : 62
+00:26:03   fichier servi, Chavagnac (15047) : soins 51 ; pour comparer, 15141 (commune d'origine) : 62
+00:26:03   fichier servi, Sainte-Anastasie (15171) : soins 54 ; pour comparer, 15141 (commune d'origine) : 62
+00:26:03   lu, fiche de Celles (15) : Commerces : aucun commerce recensé (0) | Restaurants : aucun recensé | Services de proximité : aucun service recensé (0) | Culture : offre culturelle diversifiée (76) | Soins : offre de soins limitée (59) | Âge moyen : 46,9 ans (France : 42,0)
+00:26:03   ok    Celles (15) : « Soins : offre de soins limitée (59) » a une valeur, celle du fichier servi (« Soins : offre de soins limitée (59) »)
+00:26:05   capture : T6-etape-5-1440x900.jpg
+00:26:05   lu, fiche de Chalinargues (15) : Commerces : offre très limitée (5) | Restaurants : 1 | Services de proximité : offre très limitée (20) | Culture : offre culturelle satisfaisante (64) | Soins : offre de soins limitée (55) | Âge moyen : 50,5 ans (France : 42,0)
+00:26:05   ok    Chalinargues (15) : « Soins : offre de soins limitée (55) » a une valeur, celle du fichier servi (« Soins : offre de soins limitée (55) »)
+00:26:06   lu, fiche de Chavagnac (15) : Commerces : aucun commerce recensé (0) | Restaurants : aucun recensé | Services de proximité : aucun service recensé (0) | Culture : offre culturelle satisfaisante (60) | Soins : offre de soins limitée (51) | Âge moyen : 54,3 ans (France : 42,0)
+00:26:06   ok    Chavagnac (15) : « Soins : offre de soins limitée (51) » a une valeur, celle du fichier servi (« Soins : offre de soins limitée (51) »)
+00:26:06   lu, fiche de Sainte-Anastasie (15) : Commerces : aucun commerce recensé (0) | Restaurants : aucun recensé | Services de proximité : aucun service recensé (0) | Culture : offre culturelle satisfaisante (68) | Soins : offre de soins limitée (54) | Âge moyen : 50,1 ans (France : 42,0)
+00:26:06   ok    Sainte-Anastasie (15) : « Soins : offre de soins limitée (54) » a une valeur, celle du fichier servi (« Soins : offre de soins limitée (54) »)
+00:26:06 
+=== 1440x900 · ÉTAPE 6 ===
+00:26:06 attendu (details.md) : Copier l'adresse dans un nouvel onglet : mêmes réglages, même carte.
+00:26:06   adresse copiée : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42
+00:26:14   (ouverture de /?loyer=aucun&vie=commerces:75,restaurants:10,age:42 : 1 essai(s), fond « ign », cases de la vie locale actives)
+00:26:14   ok    nouvel onglet, adresse : /?loyer=aucun&vie=commerces:75,restaurants:10,age:42
+00:26:14   lu, onglet 1 : cochées Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · curseurs Loyer mensuel, loyer maximum = Sans limite
+00:26:14   lu, onglet 2 : cochées Louer ou acheter › Louer ; Type de logement › Appartement ; Unité du prix › Total ; Commerces › Diversifiée ; Restaurants › 10 ; Âge moyen › 42 ans ; Type de gare › Toutes · curseurs Loyer mensuel, loyer maximum = Sans limite
+00:26:14   ok    mêmes cases cochées et mêmes curseurs dans les deux onglets
+00:26:14   lu, liste, onglet 1 : « LES 10 PREMIÈRES Fixe un loyer ou une distance à la mer pour classer les communes. » ; onglet 2 : « LES 10 PREMIÈRES Fixe un loyer ou une distance à la mer pour classer les communes. »
+00:26:14   ok    même liste (page sans plafond : pas de compte, même message)
+00:26:15   ok    « Vie locale » repliée : onglet 1 « VIE LOCALE 3 choix », onglet 2 « VIE LOCALE 3 choix »
+00:26:15   ok    même sort dans les deux onglets : Auch (32) : ne passe pas — raisons : « Âge moyen 45,3 ans : au-dessus de ton plafond de 42 ans »
+00:26:15   ok    même sort dans les deux onglets : Mende (48) : ne passe pas — raisons : « Âge moyen 42,2 ans : au-dessus de ton plafond de 42 ans »
+00:26:16   ok    même sort dans les deux onglets : Saint-Véran (05) : ne passe pas — raisons : « Commerces 30 : sous ton niveau « Diversifiée » (75) », « Restaurants 9 : sous ton minimum de 10 », « Âge moyen 51,1 ans : au-dessus de ton plafond de 42 ans »
+00:26:17   ok    même sort dans les deux onglets : Chamonix-Mont-Blanc (74) : ne passe pas — raisons : « Âge moyen 45,0 ans : au-dessus de ton plafond de 42 ans »
+00:26:18   ok    même sort dans les deux onglets : Bordeaux (33) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:19   ok    même sort dans les deux onglets : Le Havre (76) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:22   capture : T6-etape-6-1440x900.jpg
+00:26:23   en plus, un cran sous « Sans limite » : onglet 1 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 → «  568 communes passent tes critères » ; en tête : 1 · Romilly-sur-Seine (10) · 77 · 456 € · 3 h 38 / 2 · Farébersviller (57) · 76 · 488 € · 4 h 40 / 3 · Chemillé-en-Anjou (49) · 75 · 497 € · 1 h 52
+00:26:23   en plus, un cran sous « Sans limite » : onglet 2 /?loyer=2000&vie=commerces:75,restaurants:10,age:42 → «  568 communes passent tes critères » ; en tête : 1 · Romilly-sur-Seine (10) · 77 · 456 € · 3 h 38 / 2 · Farébersviller (57) · 76 · 488 € · 4 h 40 / 3 · Chemillé-en-Anjou (49) · 75 · 497 € · 1 h 52
+00:26:23   ok    même adresse, même compte et même tête de liste dans les deux onglets, un cran sous « Sans limite »
+00:26:23 
+=== 1440x900 · ÉTAPE 7 ===
+00:26:23 attendu (details.md) : Les trois mentions de H225 sont en bas du panneau (bureau) et des onglets (téléphone).
+00:26:23   ok    un seul bloc de mentions dans le panneau de réglages
+00:26:23   ok    les mentions sont le dernier bloc du panneau, juste avant le compte collé
+00:26:23   ok    bas du panneau : « Commerces, restaurants, services et lieux culturels : Insee, base permanente des équipements 2025 (fichier du 02/11/2026) »
+00:26:23   ok    bas du panneau : « Accès aux soins : Drees, indicateur d'accessibilité potentielle localisée 2024 (publié le 22/07/2026) »
+00:26:23   ok    bas du panneau : « Âge moyen : Insee, recensement de la population 2023 »
+00:26:25   capture : T6-etape-7-1440x900.jpg
+00:26:25   hors de la tâche, non compté : 23 message(s) (favicon ou fond IGN)
+00:26:25   ok    erreurs de page ou de console : aucune
+00:26:25 1440x900 : toutes les vérifications passent
+00:26:25 
+=== 390x844 · ÉTAPE 1 ===
+00:26:25 attendu (details.md) : Ouvrir `/` : l'adresse devient `/?loyer=1200` ; « Vie locale » montre six lignes puis « Mairie élue en 2026 », rien de coché ; la fiche d'Auch dit Commerces : offre diversifiée (100), Restaurants : 42, Services de proximité : offre diversifiée (100), Âge moyen : 45,3 ans (France : 42,0), et ses valeurs de culture et de soins de la tâche 0.
+00:26:28   (ouverture de / : 1 essai(s), fond « ign », cases de la vie locale actives)
+00:26:28   ok    adresse lue : /?loyer=1200
+00:26:28   ok    « Vie locale », groupes lus dans l'ordre : Commerces | Restaurants | Services de proximité | Culture | Soins | Âge moyen | Mairie élue en 2026
+00:26:28   ok    « Vie locale » : 24 cases, cochées : aucune
+00:26:30   capture : T6-etape-1-390x844-criteres.jpg
+00:26:30   fichier servi, Auch (32013) : {"commerces":100,"restaurants":42,"services":100,"culture":95,"soins":75,"age":453}, age_france 420
+00:26:30   lu, fiche : Auch (32) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:30   lu, bloc « Vie locale » : Commerces : offre diversifiée (100) | Restaurants : 42 | Services de proximité : offre diversifiée (100) | Culture : offre culturelle diversifiée (95) | Soins : bonne offre de soins (75) | Âge moyen : 45,3 ans (France : 42,0)
+00:26:30   ok    fiche d'Auch, texte de details.md « Commerces : offre diversifiée (100) »
+00:26:30   ok    fiche d'Auch, texte de details.md « Restaurants : 42 »
+00:26:30   ok    fiche d'Auch, texte de details.md « Services de proximité : offre diversifiée (100) »
+00:26:30   ok    fiche d'Auch, texte de details.md « Âge moyen : 45,3 ans (France : 42,0) »
+00:26:30   ok    fiche d'Auch, six lignes dans l'ordre = fichier servi (culture 95, soins 75) : Commerces : offre diversifiée (100) | Restaurants : 42 | Services de proximité : offre diversifiée (100) | Culture : offre culturelle diversifiée (95) | Soins : bonne offre de soins (75) | Âge moyen : 45,3 ans (France : 42,0)
+00:26:32   capture : T6-etape-1-390x844.jpg
+00:26:32 
+=== 390x844 · ÉTAPE 2 ===
+00:26:32 attendu (details.md) : Loyer sur « Sans limite », cocher « Diversifiée » pour « Commerces » : Auch et Mende restent colorées, Saint-Véran non, sa raison dit « Commerces 30 : sous ton niveau « Diversifiée » (75) » ; l'adresse contient `vie=commerces:75`.
+00:26:34   geste : pouce du curseur « Loyer maximum » glissé au doigt jusqu'au bord droit
+00:26:35   ok    curseur du loyer : « Sans limite » ; adresse /?loyer=aucun
+00:26:35   ok    « Diversifiée » de « Commerces » cochée
+00:26:35   ok    adresse lue : /?loyer=aucun&vie=commerces:75 (contient vie=commerces:75)
+00:26:35   lu, liste : « LES 10 PREMIÈRES Fixe un loyer ou une distance à la mer pour classer les communes. »
+00:26:35   fichier servi, Auch (32013) : commerces 100
+00:26:35   fichier servi, Mende (48095) : commerces 100
+00:26:35   fichier servi, Saint-Véran (05157) : commerces 30
+00:26:35   lu, fiche : Auch (32) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:35   ok    Auch reste colorée (passe ; recompte à la main dans le fichier : passe)
+00:26:37   lu, fiche : Mende (48) : passe (aucune raison : colorée, couleur neutre de la page sans plafond)
+00:26:37   ok    Mende reste colorée (passe ; recompte à la main : passe)
+00:26:39   lu, fiche : Saint-Véran (05) : ne passe pas — raisons : « Commerces 30 : sous ton niveau « Diversifiée » (75) »
+00:26:39   ok    Saint-Véran non colorée, sa raison est exactement « Commerces 30 : sous ton niveau « Diversifiée » (75) »
+00:26:39   ok    espace insécable (U+00A0) avant « : » dans la raison
+00:26:40   capture : T6-etape-2-390x844.jpg
+00:26:40 
+=== 390x844 · ÉTAPE 3 ===
+00:26:40 attendu (details.md) : Cocher « 10 » pour « Restaurants » : Chamonix reste, Saint-Véran dit « Restaurants 9 : sous ton minimum de 10 ».
+00:26:41   ok    « 10 » de « Restaurants » cochée
+00:26:41   adresse lue : /?loyer=aucun&vie=commerces:75,restaurants:10
+00:26:41   fichier servi : Chamonix-Mont-Blanc (74056) commerces 85, restaurants 104 ; Saint-Véran (05157) commerces 30, restaurants 9
+00:42:28   ÉCHEC arrêt : TimeoutError: locator.tap: Timeout 20000ms exceeded.
+      Call log:
+      [2m  - waiting for getByRole('option', { name: /Chamonix-Mont-Blanc \(74\)/ }).first()[22m
+      [2m    - locator resolved to <li role="option" aria-selected="true" id="_r_16_-suggestions-0" class="flex shrink-0 cursor-pointer flex-col justify-center border-b border-border px-2 py-1 last:border-b-0 hover:bg-background max-bureau:min-h-toucher bg-background">…</li>[22m
+      [2m  - attempting tap action[22m
+      [2m    - waiting for element to be visible, enabled and stable[22m
+      [2m    - element is visible, enabled and stable[22m
+      [2m    - scrolling into view if needed[22m
+      [2m    - done scrolling[22m
+      [2m    - performing tap action[22m
+      
+00:42:28   ok    erreurs de page ou de console : aucune
+00:42:28 390x844 : ÉCHECS 1
+00:42:29 Version construite servie par http://localhost:4192 : 00fda9b238d7790f591d723bd0d08cddfa294792
+00:42:29 Fichier servi : dist/data/vie-locale.json, 34746 communes, age_france 420
+00:42:29 
+=== C · couleurs sur la carte, fond de secours (data.geopf.fr coupé), 1 440 × 900 ===
+00:42:29 attendu : colorée = couleur neutre à 70 % sur le socle (225, 208, 168) ; non colorée = socle « area-excluded » (224, 219, 210) ; lue à la mairie (point de reperes.json), ± 3 par canal
+00:42:29 -- étape 2 : /?loyer=aucun&vie=commerces:75
+00:42:31   (ouverture de /?loyer=aucun&vie=commerces:75 : 1 essai(s), fond « secours », cases de la vie locale actives)
+00:42:36   ok    Auch (32013) : pixel 226, 208, 168 à la mairie (803, 531 px) → colorée attendue (recompte à la main), écart 1 ; fiche : passe
+00:42:38   capture : T6-couleurs-secours-etape-2-auch.jpg

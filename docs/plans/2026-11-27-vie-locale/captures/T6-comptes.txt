@@ -1,0 +1,29 @@
+fichier : /Users/mouga/git-repository/carte-ou-vivre/dist/data/vie-locale.json
+octets bruts : 872529
+sha256 : b9c78f327f33b9b8f3286f05953713c8aa0813f326b1f18e32823b50af848924
+cles, dans l'ordre : ['codes', 'commerces', 'restaurants', 'services', 'culture', 'soins', 'age', 'age_france']
+communes dans le fichier : 34746 ; codes distincts : 34746
+codes de communes.json : 34746 ; memes codes : True
+age_france : 420
+
+culture : sans chiffre 10 ; a 0 9 ; >= 30 34537 ; >= 60 28787 ; >= 75 16530
+  habitees sans chiffre (4) : Suzan (09304), Villefranche-le-Château (26375), Île-de-Sein (29083), Île-Molène (29084)
+soins : sans chiffre 13 ; a 0 0 ; >= 30 33472 ; >= 60 12717 ; >= 75 4140
+  habitees sans chiffre (7) : Suzan (09304), Île-d'Aix (17004), Villefranche-le-Château (26375), Île-de-Batz (29082), Île-de-Sein (29083), Île-Molène (29084), Hœdic (56085)
+commerces : sans chiffre 6 ; >= 30 14419 ;  >= 60 7041 ;  >= 75 4490
+services : sans chiffre 6 ; >= 30 11895 ;  >= 60 4687 ;  >= 75 3107
+restaurants : sans chiffre 6 ; >= 1 14066 ;  >= 3 5062 ;  >= 10 1598
+age : sans chiffre 6 ; < 380 1946 ; < 420 10613 ; < 500 29922
+
+Communes citees par details.md (par code INSEE) :
+  32013 Auch (pop 22428) : {'commerces': 100, 'restaurants': 42, 'services': 100, 'culture': 95, 'soins': 75, 'age': 453}
+  48095 Mende (pop 12464) : {'commerces': 100, 'restaurants': 22, 'services': 100, 'culture': 95, 'soins': 77, 'age': 422}
+  05157 Saint-Véran (pop 160) : {'commerces': 30, 'restaurants': 9, 'services': 20, 'culture': 45, 'soins': 18, 'age': 511}
+  74056 Chamonix-Mont-Blanc (pop 8705) : {'commerces': 85, 'restaurants': 104, 'services': 100, 'culture': 80, 'soins': 85, 'age': 450}
+  33063 Bordeaux (pop 267991) : {'commerces': 100, 'restaurants': 953, 'services': 100, 'culture': 99, 'soins': 96, 'age': 378}
+  76351 Le Havre (pop 166687) : {'commerces': 100, 'restaurants': 255, 'services': 100, 'culture': 100, 'soins': 78, 'age': 408}
+  15031 Celles (pop 217) : {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 76, 'soins': 59, 'age': 469}
+  15035 Chalinargues (pop 304) : {'commerces': 5, 'restaurants': 1, 'services': 20, 'culture': 64, 'soins': 55, 'age': 505}
+  15047 Chavagnac (pop 88) : {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 60, 'soins': 51, 'age': 543}
+  15171 Sainte-Anastasie (pop 122) : {'commerces': 0, 'restaurants': 0, 'services': 0, 'culture': 68, 'soins': 54, 'age': 501}
+  15141 Neussargues-Moissac (pop 824) : {'commerces': 80, 'restaurants': 2, 'services': 50, 'culture': 76, 'soins': 62, 'age': 563}
