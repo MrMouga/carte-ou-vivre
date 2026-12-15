@@ -832,6 +832,7 @@ test('R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 
   await ouvrir(page, '/?loyer=1200', { jeu: SIX_VIE });
   await ficheDeCarte(page, 'Montcher');
   await expect(fiche(page)).toContainText('Ne passe pas tes critères');
+  await expect(fiche(page).locator('dl > div', { hasText: /^Restaurants/ })).toBeVisible(); // le fichier de la vie locale est arrivé
   expect(await textesBruts(page)).toContain(`Restaurants${NB}: 9${NB}800`);
   expect(await blocVieFiche(page)).toEqual([
     'Vie locale',
