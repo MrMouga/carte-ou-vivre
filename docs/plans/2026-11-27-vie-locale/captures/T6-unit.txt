@@ -1,0 +1,17 @@
+
+> carte-ou-vivre@0.0.0 test:unit
+> vitest run
+
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+
+ Test Files  29 passed (29)
+      Tests  527 passed (527)
+   Start at  03:21:13
+   Duration  4.21s (tests 72%, transform 14%, import 13%, worker 1%)
+
+    Isolate  29 workers spawned · ~278ms startup each (spawn + environment, per file)
+             at least ~618ms faster with isolate: false — reuses workers across files instead of one per file
+
+code de sortie 0
