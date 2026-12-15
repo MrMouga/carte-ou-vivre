@@ -1,0 +1,8 @@
+# Équivalence d'avant (d5d5988) et d'après (406f138) de dixiemes et rangs de vie_locale.py, sur des entrées tirées au hasard (graine 1)
+# script jetable : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/equivalence.py (lancé avec python3 -I, l'ancienne version extraite par git show dans le scratchpad)
+dixiemes : 200012 cas, 0 écart(s)
+rangs : 3000 tirages, 0 écart(s), issues {'arrêt': 1243, 'ok': 1587, 'exception': 170}, tirages ok avec ex-aequo 1339
+# issues de rangs : ok = résultat rendu ; arrêt = check() du script (commune recalée sans origine lue) ; exception = TypeError (170, tous dus à mes entrées : un Decimal multiplié par une Fraction pour une ville à arrondissements ; le vrai script ne lit que des fractions), vérifié par une seconde passe qui nomme l'exception : la même issue des deux côtés dans chaque tirage
+
+# noms de premier niveau de vie_locale.py jamais lus (ast)
+94 noms de premier niveau ; jamais lus : []

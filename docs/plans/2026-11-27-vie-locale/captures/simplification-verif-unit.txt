@@ -1,0 +1,18 @@
+# npm run test:unit sur 406f138, 13:58:42
+
+> carte-ou-vivre@0.0.0 test:unit
+> vitest run
+
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+
+ Test Files  29 passed (29)
+      Tests  527 passed (527)
+   Start at  13:58:43
+   Duration  1.68s (tests 72%, import 14%, transform 13%, worker 1%)
+
+    Isolate  29 workers spawned · ~122ms startup each (spawn + environment, per file)
+             at least ~270ms faster with isolate: false — reuses workers across files instead of one per file
+
+code de sortie 0

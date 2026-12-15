@@ -1,0 +1,29 @@
+# npm run build sur 406f138, 13:58
+
+> carte-ou-vivre@0.0.0 build
+> vite build
+
+vite v8.3.2 building client environment for production...
+transforming...
+✓ 84 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/version.txt                                0.04 kB │ gzip:   0.05 kB
+dist/index.html                                 0.42 kB │ gzip:   0.28 kB
+dist/assets/classer.worker-CVP9F72v.js          1.07 kB
+dist/assets/maplibre-gl-worker-BAEWVkqd.js    510.98 kB
+dist/assets/index-Y65fuNMX.css                107.60 kB │ gzip:  16.66 kB
+dist/assets/index-cc-FrfMk.js               1,432.05 kB │ gzip: 406.24 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.84s
+code de sortie 0
+dist/version.txt : 406f1388f66e324c6b1d8fa2c8075bc62a05dba1
+
+# les deux-points réservés aux lecteurs d'écran dans le paquet construit (FicheServices puis FicheVieLocale)
+er-b border-border py-1 text-texte last:border-b-0`,children:[(0,$.jsxs)(`span`,{children:[e.libelle,(0,$.jsxs)(`span`,{className:`sr-only`,children:[`\xA0`,`:`]})]}),` `,(0,$.jsx)(`span`,{className:`t
+order-b border-border py-1 text-texte last:border-b-0`,children:[(0,$.jsxs)(`dt`,{children:[e.libelle,(0,$.jsx)(`span`,{className:`sr-only`,children:`\xA0:`})]}),` `,(0,$.jsx)(`dd`,{className:`tex
