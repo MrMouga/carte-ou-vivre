@@ -1,5 +1,5 @@
 # Vie locale
-2026-11-27 · validée · révisée 2026-11-27 en /breakdown (D8 et AC-20 : comptes d'âge recalés ; H220, H224, H227) · Pour les agents : [détails](details.md) · [critères](acceptance.json) · [mesures](mesures.md)
+2026-11-27 · validée · révisée 2026-11-27 en /breakdown (D8 et AC-20 : comptes d'âge recalés ; H220, H224, H227) · révisée 2026-12-15 en /build (H221 : « restaurants traditionnels (hors restauration rapide) » dans la phrase des limites, décision de Vincent) · Pour les agents : [détails](details.md) · [critères](acceptance.json) · [mesures](mesures.md)
 
 **En une phrase** : on garde les communes dont la vie locale ressemble à ce qu'on cherche (commerces, restaurants, services du quotidien, culture, soins, âge des habitants), et chaque fiche donne ces six repères.
 **Pourquoi** : D (2026-11-26) demande « de bonnes infrastructures » et la bibliothèque ; les temps de « Services » disent « accessible », pas « vivant ». Découpage et pondérations : texte de Vincent du 2026-11-27.
