@@ -10,9 +10,6 @@ type Props = {
   onReessayer: () => void;
 };
 
-/** Espace insécable avant « : » (H221). */
-const NBSP = String.fromCharCode(0xa0);
-
 // Bloc « Vie locale » de la fiche (spec vie-locale, R69, H221, D9 ; design vie-locale : le motif du bloc « Services en
 // voiture »), après lui, en fin de fiche : titre de niveau 3 dans ses trois états (`mairies.spec.ts` cherche un titre de
 // niveau 2 « Vie locale » dans toute la page), six lignes « <Ligne> : <valeur> » en une colonne, valeur à droite en
@@ -39,7 +36,7 @@ export function FicheVieLocale({ commune, vie, onReessayer }: Props) {
               <div key={l.cle} className="flex items-baseline justify-between gap-2 border-b border-border py-1 text-texte last:border-b-0">
                 <dt>
                   {l.libelle}
-                  <span className="sr-only">{NBSP}:</span>
+                  <span className="sr-only">&nbsp;:</span>
                 </dt>{' '}
                 <dd className="text-right text-texte-fort tabular-nums">{l.valeur}</dd>
               </div>
