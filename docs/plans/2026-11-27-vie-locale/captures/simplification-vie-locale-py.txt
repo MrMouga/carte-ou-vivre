@@ -1,0 +1,158 @@
+Fichiers de la tâche 0a
+  ok   bpe-2025/BPE25.zip : sha256 afb4d8bd07a66b5f63b68ea9eef16da63413d3ec53d9e77fa4b9ac3c9f02e0c4
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip : sha256 48e2c39b3fc44b33cd5a72101dd5b2562969c63b4f22e1bda99b150964480fa7
+  ok   vie-locale-carreaux.csv.gz : sha256 7b99c61a9c85d27657117d25857f9d522493c87a3b9a0ed5a9bc58d356c4d10c
+  ok   drees-apl/apl-medecins-generalistes.xlsx : sha256 21c73deff57dc7a83a3cd6fcfd5b5ceb8c7a40e98590a50b5b1194f2dd4d75a2
+  ok   drees-apl/apl-chirurgiens-dentistes.xlsx : sha256 4ea8993bdecd3f374956e660b911543d1db7311c89185e3c3c6703100e999d26
+  ok   drees-apl/apl-infirmiers.xlsx : sha256 88ccec68ad2785f61540d63cf45e28721ffaef9656b2df48a28cd22fd53a56fd
+  ok   drees-apl/apl-kinesitherapeutes.xlsx : sha256 0670e8b29c5fee5fddffaa6b9f53c5d5d9e49e5c7634b2ca423ac9cbbe8bf366
+  ok   v_mvt_commune_2025.csv : sha256 731fca6b9d330b70d654c3c019f43048df376a90dcb93414641526adc21d8c84
+Communes de la carte
+  ok   34746 communes, codes distincts (attendu 34746)
+  ok   population 0 : ['55039', '55050', '55139', '55189', '55239', '55307']
+  ok   une population entière pour chaque commune
+  ok   45 arrondissements hors de la carte, rattachés à Paris, Lyon, Marseille (75056, 69123, 13055)
+  ok   poids des commerces : total 100, 7 sortes, 8 codes distincts
+  ok   poids des services : total 100, 9 sortes, 11 codes distincts
+Base des équipements 2025 (BPE25.csv)
+  ok   bpe-2025/BPE25.zip contient BPE25.csv (['BPE25.csv'])
+  ok   2921770 équipements (attendu 2921770, H219), années ['2025']
+  outre-mer écarté : 92615 équipements ; communes de métropole avec au moins un équipement : 34744
+Recensement 2023 (DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv)
+  ok   rp-2023/DS_RP_TD_POPULATION_AGESEX_PRINC_2023_CSV_FR.zip contient DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv (['DS_RP_TD_POPULATION_AGESEX_PRINC_2023_data.csv', 'DS_RP_TD_POPULATION_AGESEX_PRINC_2023_metadata.csv'])
+  12781314 lignes lues ; 34858 codes de commune (lignes COM, SEX _T) ; autres modalités d'âge, hors compte : []
+  ok   une seule mesure dans RP_MEASURE (colonne non filtrée, H218) : ['POP']
+  ok   les 34746 communes de la carte ont leurs lignes COM (absentes : [], H218)
+  ok   pour chaque commune, Σ des populations par âge = sa ligne AGE _T (plus grand écart : 0.00029 habitant)
+  ok   aucune commune habitée de la carte sans habitant au recensement ([])
+Temps de culture et de soins (vie-locale-carreaux.csv.gz)
+  ok   poids : culture 100 ; soins 50 en temps et 50 en APL ; 18 sortes en temps, codes distincts
+  ok   2342797 lignes (attendu 2342797, tâche 0a)
+  lignes avec un temps, par sorte : cinema 2342507 ; bibliotheque 2342780 ; spectacle 2342064 ; exposition 2342653 ; conservatoire 2342064 ; patrimoine 2342109 ; pharmacie 2342725 ; laboratoire 2342064 ; ophtalmologue 2342351 ; gynecologue 2342064 ; cardiologue 2342506 ; dermatologue 2342064 ; pediatre 2342064 ; radiologue 2342064 ; psychiatre 2342220 ; orl 2342064 ; gastro 2342064 ; pneumologue 2342064
+  ok   aucune sorte « sans temps » chez l'Insee (H216, tâche 0a) : rien n'est compté par présence ([])
+  34736 communes de la carte avec au moins une ligne ; sans aucune ligne : [('09304', 'Suzan'), ('26375', 'Villefranche-le-Château'), ('29083', 'Île-de-Sein'), ('29084', 'Île-Molène'), ('55039', 'Beaumont-en-Verdunois'), ('55050', 'Bezonvaux'), ('55139', 'Cumières-le-Mort-Homme'), ('55189', 'Fleury-devant-Douaumont'), ('55239', 'Haumont-près-Samogneux'), ('55307', 'Louvemont-Côte-du-Poivre')]
+APL de la Drees, feuille « APL 2024 » des quatre classeurs (H217, H220)
+  apl-medecins-generalistes.xlsx (25 points) : colonne « APL aux médecins généralistes de 65 ans ou moins » ; 34778 lignes hors outre-mer ; 34740 communes de la carte avec un rang ; valeurs vides : [] ; population totale classée : 65846255
+  ok   generalistes : communes habitées absentes du classeur, recalées sur leur commune d'origine (D11) : {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+  apl-chirurgiens-dentistes.xlsx (10 points) : colonne « APL aux chirurgiens-dentistes » ; 34778 lignes hors outre-mer ; 34740 communes de la carte avec un rang ; valeurs vides : [] ; population totale classée : 65846255
+  ok   dentistes : communes habitées absentes du classeur, recalées sur leur commune d'origine (D11) : {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+  apl-infirmiers.xlsx (10 points) : colonne « APL aux infirmières » ; 34778 lignes hors outre-mer ; 34740 communes de la carte avec un rang ; valeurs vides : [] ; population totale classée : 65846255
+  ok   infirmiers : communes habitées absentes du classeur, recalées sur leur commune d'origine (D11) : {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+  apl-kinesitherapeutes.xlsx (5 points) : colonne « APL aux kinésithérapeutes » ; 34778 lignes hors outre-mer ; 34740 communes de la carte avec un rang ; valeurs vides : [] ; population totale classée : 65846255
+  ok   kines : communes habitées absentes du classeur, recalées sur leur commune d'origine (D11) : {'15031': '15141', '15035': '15141', '15047': '15141', '15171': '15141'}
+  ok   généralistes : la colonne lue est celle des 65 ans ou moins (D7)
+Fonction de rang, prouvée sur la colonne « APL aux médecins généralistes », tous âges (mesures.md, à 0,1 près)
+  ok   colonne lue : « APL aux médecins généralistes »
+  ok   Chamonix-Mont-Blanc (74056) : rang 97.21 (mesures.md : 97.2), APL 6.27
+  ok   Bordeaux (33063) : rang 96.79 (mesures.md : 96.8), APL 6.25
+  ok   La Rochelle (17300) : rang 94.56 (mesures.md : 94.6), APL 5.80
+  ok   Paris (75056) : rang 89.54 (mesures.md : 89.5), APL 5.50
+  ok   Marseille (13055) : rang 86.09 (mesures.md : 86.1), APL 5.20
+  ok   Nantes (44109) : rang 76.06 (mesures.md : 76.1), APL 4.69
+  ok   Lyon (69123) : rang 74.02 (mesures.md : 74.0), APL 4.60
+  ok   Toulouse (31555) : rang 69.86 (mesures.md : 69.9), APL 4.41
+  ok   Les Sables-d'Olonne (85194) : rang 66.01 (mesures.md : 66.0), APL 4.21
+  ok   Le Havre (76351) : rang 51.97 (mesures.md : 52.0), APL 3.71
+  ok   Auch (32013) : rang 48.50 (mesures.md : 48.5), APL 3.57
+  ok   Mende (48095) : rang 30.61 (mesures.md : 30.6), APL 2.96
+  ok   Tende (06163) : rang 14.49 (mesures.md : 14.5), APL 2.35
+  ok   Saint-Véran (05157) : rang 3.36 (mesures.md : 3.4), APL 1.58
+Calcul (R65, R66, R67)
+  ok   communes de l'extrait des temps toutes sur la carte (hors carte : [])
+  ok   équipements de métropole tous dans une commune de la carte (hors carte : [])
+  ok   vie-locale-retraits.csv : colonnes ['code', 'reglage', 'preuve']
+  retraits (H228, vie-locale-retraits.csv) : 0 []
+Fichier servi, relu (public/data/vie-locale.json)
+  ok   34746 codes dans l'ordre de communes.json, 6 colonnes de 34746 valeurs (commerces, restaurants, services, culture, soins, age)
+  ok   chaque valeur : un entier positif ou null
+  ok   chaque valeur relue égale à la valeur calculée
+  ok   notes de commerces et de services entre 0 et 100
+  ok   les 6 villages sans habitant : six « pas de chiffre »
+  ok   commerces, restaurants, services et âge : une valeur pour chaque commune habitée, hors retraits ([])
+  ok   notes de culture et de soins entre 0 et 100
+  ok   soins : part d'APL entre 0 et 50 (de 0.00 à 49.94), part de temps entre 0 et 50 (de 3.40 à 50.00), 34733 communes
+  ok   culture : 4 communes habitées sans note, hors retraits (50 au plus) : [('09304', 'Suzan'), ('26375', 'Villefranche-le-Château'), ('29083', 'Île-de-Sein'), ('29084', 'Île-Molène')]
+  ok   soins : 7 communes habitées sans note, hors retraits (50 au plus) : [('09304', 'Suzan'), ('17004', "Île-d'Aix"), ('26375', 'Villefranche-le-Château'), ('29082', 'Île-de-Batz'), ('29083', 'Île-de-Sein'), ('29084', 'Île-Molène'), ('56085', 'Hœdic')]
+Comptes sur les valeurs servies (mesures.md, plan)
+  ok   commerces : {'sans chiffre': 6, 'à 0': 18526, '≥ 30': 14419, '≥ 60': 7041, '≥ 75': 4490}
+  ok   services : {'sans chiffre': 6, 'à 0': 14882, '≥ 30': 11895, '≥ 60': 4687, '≥ 75': 3107}
+  ok   restaurants : {'sans chiffre': 6, '≥ 1': 14066, '≥ 3': 5062, '≥ 10': 1598}
+  ok   age : {'sans chiffre': 6, '< 380': 1946, '< 420': 10613, '< 500': 29922}
+  ok   âge moyen des Français : 42,0 ans (age_france 420)
+AC-20 : commerces, restaurants, services, âge
+  ok   Auch (32013) : 100, 42, 100, 45,3 ans
+  ok   Le Havre (76351) : 100, 255, 100, 40,8 ans
+  ok   Les Sables-d'Olonne (85194) : 100, 129, 100, 53,3 ans
+  ok   Mende (48095) : 100, 22, 100, 42,2 ans
+  ok   Chamonix-Mont-Blanc (74056) : 85, 104, 100, 45,0 ans
+  ok   Saint-Véran (05157) : 30, 9, 20, 51,1 ans
+  ok   Bordeaux (33063) : 100, 953, 100, 37,8 ans
+  ok   AC-20 : les 4 communes du Cantal de H220 ont une note de soins : Celles (15031) 59, Chalinargues (15035) 55, Chavagnac (15047) 51, Sainte-Anastasie (15171) 54 ; la commune dont elles sont issues, Neussargues-Moissac (15141) : 62
+Culture des 7 communes connues, face à leur note « présence seule » de mesures.md
+  ok   Le Havre (76351) : culture 100 ; présence seule 100 (mesures.md : 100) ; temps : cinema 5, bibliotheque 2, spectacle 5, exposition 4, conservatoire 7, patrimoine 8
+  ok   Bordeaux (33063) : culture 99 ; présence seule 100 (mesures.md : 100) ; dans la commune mais à plus de 10 min pour la moitié des habitants : conservatoire à 11 min (−1.25 point) ; temps : cinema 4, bibliotheque 3, spectacle 4, exposition 5, conservatoire 11, patrimoine 6
+  ok   Auch (32013) : culture 95 ; présence seule 95 (mesures.md : 95) ; temps : cinema 4, bibliotheque 4, spectacle 3, exposition 4, conservatoire 56, patrimoine 4
+  ok   Mende (48095) : culture 95 ; présence seule 95 (mesures.md : 95) ; temps : cinema 3, bibliotheque 4, spectacle 2, exposition 3, conservatoire 2, patrimoine 73
+  ok   Les Sables-d'Olonne (85194) : culture 83 ; présence seule 75 (mesures.md : 75) ; temps : cinema 7, bibliotheque 3, spectacle 31, exposition 5, conservatoire 5, patrimoine 28
+  ok   Chamonix-Mont-Blanc (74056) : culture 80 ; présence seule 70 (mesures.md : 70) ; temps : cinema 4, bibliotheque 3, spectacle 29, exposition 5, conservatoire 57, patrimoine 57
+  ok   Saint-Véran (05157) : culture 45 ; présence seule 25 (mesures.md : 25) ; temps : cinema 34, bibliotheque 1, spectacle 95, exposition 18, conservatoire 57, patrimoine 44
+Culture et soins, comptes sur les valeurs servies (information)
+  culture : {'sans chiffre': 10, 'à 0': 9, '≥ 30': 34537, '≥ 60': 28787, '≥ 75': 16530} ; déciles des communes : 54 ; 61 ; 65 ; 70 ; 74 ; 78 ; 80 ; 84 ; 91 ; de 0 à 100
+  soins : {'sans chiffre': 13, 'à 0': 0, '≥ 30': 33472, '≥ 60': 12717, '≥ 75': 4140} ; déciles des communes : 37 ; 42 ; 46 ; 50 ; 54 ; 58 ; 63 ; 68 ; 76 ; de 3 à 100
+  culture à 0 : [('2A204', 'Pastricciola'), ('2A259', 'Rezza'), ('2B086', 'Centuri'), ('2B107', 'Ersa'), ('2B155', 'Matra'), ('2B170', 'Morsiglia'), ('2B233', 'Pino'), ('2B327', 'Tomino'), ('2B356', 'Zalana')]
+  soins, les 5 notes les plus basses : [('2B153', 'Manso', 3), ('26300', 'Saint-Dizier-en-Diois', 4), ('2A131', 'Guagno', 5), ('2A204', 'Pastricciola', 5), ('26361', 'Valdrôme', 6)]
+Rangs parmi les Français, généralistes de 65 ans ou moins, dentistes, infirmiers, kinés (information)
+  Chamonix-Mont-Blanc (74056) : 96.6 ; 77.4 ; 33.0 ; 88.4 ; APL des généralistes de 65 ans ou moins 5.64
+  Bordeaux (33063) : 97.2 ; 88.7 ; 84.4 ; 90.0 ; APL des généralistes de 65 ans ou moins 5.72
+  La Rochelle (17300) : 94.6 ; 75.3 ; 50.9 ; 88.2 ; APL des généralistes de 65 ans ou moins 5.32
+  Paris (75056) : 85.3 ; 95.3 ; 25.6 ; 65.9 ; APL des généralistes de 65 ans ou moins 4.57
+  Marseille (13055) : 78.7 ; 91.7 ; 98.0 ; 96.0 ; APL des généralistes de 65 ans ou moins 4.32
+  Nantes (44109) : 81.6 ; 68.3 ; 13.5 ; 77.9 ; APL des généralistes de 65 ans ou moins 4.38
+  Lyon (69123) : 75.1 ; 84.7 ; 64.5 ; 85.1 ; APL des généralistes de 65 ans ou moins 4.16
+  Toulouse (31555) : 65.7 ; 85.7 ; 74.4 ; 88.5 ; APL des généralistes de 65 ans ou moins 3.72
+  Les Sables-d'Olonne (85194) : 74.4 ; 73.8 ; 35.5 ; 73.9 ; APL des généralistes de 65 ans ou moins 4.12
+  Le Havre (76351) : 45.2 ; 66.4 ; 76.3 ; 57.9 ; APL des généralistes de 65 ans ou moins 3.04
+  Auch (32013) : 29.6 ; 79.6 ; 70.4 ; 52.1 ; APL des généralistes de 65 ans ou moins 2.52
+  Mende (48095) : 35.7 ; 67.0 ; 86.6 ; 92.1 ; APL des généralistes de 65 ans ou moins 2.71
+  Tende (06163) : 24.5 ; 3.6 ; 8.6 ; 9.4 ; APL des généralistes de 65 ans ou moins 2.35
+  Saint-Véran (05157) : 6.9 ; 7.0 ; 2.0 ; 12.1 ; APL des généralistes de 65 ans ou moins 1.58
+Les six valeurs des 7 communes connues (information ; soins = part d'APL + part de temps)
+  Auch (32013) : commerces 100, restaurants 42, services 100, culture 95, soins 75 (25.01 + 49.80), âge 45,3 ans ; temps de soins : pharmacie 2, laboratoire 3, ophtalmologue 2, gynecologue 4, cardiologue 3, dermatologue 4, pediatre 3, radiologue 3, psychiatre 2, orl 3, gastro 26, pneumologue 4
+  Le Havre (76351) : commerces 100, restaurants 255, services 100, culture 100, soins 78 (28.47 + 50.00), âge 40,8 ans ; temps de soins : pharmacie 1, laboratoire 2, ophtalmologue 4, gynecologue 4, cardiologue 3, dermatologue 4, pediatre 4, radiologue 4, psychiatre 3, orl 4, gastro 5, pneumologue 4
+  Les Sables-d'Olonne (85194) : commerces 100, restaurants 129, services 100, culture 83, soins 83 (33.22 + 50.00), âge 53,3 ans ; temps de soins : pharmacie 2, laboratoire 3, ophtalmologue 3, gynecologue 4, cardiologue 5, dermatologue 4, pediatre 8, radiologue 7, psychiatre 4, orl 4, gastro 5, pneumologue 5
+  Mende (48095) : commerces 100, restaurants 22, services 100, culture 95, soins 77 (28.90 + 48.20), âge 42,2 ans ; temps de soins : pharmacie 2, laboratoire 4, ophtalmologue 2, gynecologue 3, cardiologue 25, dermatologue 28, pediatre 2, radiologue 3, psychiatre 3, orl 2, gastro 28, pneumologue 3
+  Chamonix-Mont-Blanc (74056) : commerces 85, restaurants 104, services 100, culture 80, soins 85 (39.62 + 45.40), âge 45,0 ans ; temps de soins : pharmacie 2, laboratoire 4, ophtalmologue 9, gynecologue 35, cardiologue 4, dermatologue 22, pediatre 25, radiologue 28, psychiatre 4, orl 22, gastro 28, pneumologue 28
+  Saint-Véran (05157) : commerces 30, restaurants 9, services 20, culture 45, soins 18 (3.22 + 15.00), âge 51,1 ans ; temps de soins : pharmacie 17, laboratoire 56, ophtalmologue 55, gynecologue 56, cardiologue 57, dermatologue 89, pediatre 90, radiologue 60, psychiatre 50, orl 57, gastro 63, pneumologue 139
+  Bordeaux (33063) : commerces 100, restaurants 953, services 100, culture 99, soins 96 (46.11 + 50.00), âge 37,8 ans ; temps de soins : pharmacie 1, laboratoire 2, ophtalmologue 3, gynecologue 3, cardiologue 3, dermatologue 3, pediatre 4, radiologue 3, psychiatre 1, orl 3, gastro 4, pneumologue 4
+Témoins de mesures.md (information)
+  Paris (75056) : commerces 100, restaurants 12553, services 100, âge 40,6 ans
+  Lyon (69123) : commerces 100, restaurants 1854, services 100, âge 37,5 ans
+  Marseille (13055) : commerces 100, restaurants 1670, services 100, âge 40,6 ans
+  Toulouse (31555) : commerces 100, restaurants 992, services 100, âge 36,2 ans
+  Nantes (44109) : commerces 100, restaurants 553, services 100, âge 36,9 ans
+  Rennes (35238) : commerces 100, restaurants 407, services 100, âge 36,3 ans
+  La Rochelle (17300) : commerces 100, restaurants 225, services 100, âge 43,4 ans
+Communes habitées avec au moins un équipement de la sorte, commerces (information)
+  boulangerie (B207, 30 points) : 12572
+  épicerie ou supérette (B201, B202, 30 points) : 8697
+  boucherie (B204, 15 points) : 6835
+  primeur (B208, 10 points) : 2782
+  autres alimentaires (B210, 5 points) : 4047
+  poissonnerie (B206, 5 points) : 1236
+  boissons (B209, 5 points) : 3582
+Communes habitées avec au moins un équipement de la sorte, services (information)
+  poste (A206, A207, A208, 20 points) : 13772
+  coiffeur (A501, 20 points) : 15969
+  banque (A203, 15 points) : 4380
+  fleuriste (B312, 10 points) : 6686
+  quincaillerie (B309, 10 points) : 2909
+  presse (B325, 10 points) : 2921
+  librairie (B324, 5 points) : 1714
+  pressing (A506, 5 points) : 3081
+  optique (B313, 5 points) : 4244
+Âge moyen servi, déciles des communes (information) : 39,0 ; 40,7 ; 41,9 ; 43,0 ; 44,1 ; 45,3 ; 46,7 ; 48,5 ; 51,2
+  commune la plus jeune 28,3 ans, la plus âgée 73,6 ans
+Poids du fichier servi (H224)
+  872529 octets bruts ; 242844 octets en gzip -9
+  ok   206715 octets en brotli -q 3 (250000 au plus : 250 Ko, H224)
+écrit : public/data/vie-locale.json (872529 octets)

@@ -1,0 +1,11 @@
+Charge de la machine (sysctl -n vm.loadavg : 1, 5 et 15 minutes) pendant la suite entière de la simplification (lancée à 13:37:28, finie à 13:51:48).
+Au lancement, 13:37:28 : { 2.50 3.19 4.91 }
+Relevés toutes les 30 s à partir de 13:48 (seulement après le premier rouge, vu à 13:47) :
+13:48:14 { 7.85 7.89 7.01 }
+13:48:44 { 8.48 8.04 7.10 }
+13:49:14 { 8.67 8.13 7.16 }
+13:49:44 { 7.25 7.83 7.09 }
+13:50:14 { 12.89 9.44 7.71 }
+13:50:44 { 11.52 9.43 7.77 }
+13:51:14 { 9.15 9.08 7.70 }
+Relevé de 13:47:35, au moment où le rouge a été vu : { 6.52 7.64 6.89 }

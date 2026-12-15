@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (1.9s)
+
+  1 passed (3.5s)
