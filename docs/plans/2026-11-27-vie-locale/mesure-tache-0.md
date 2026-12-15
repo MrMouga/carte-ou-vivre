@@ -528,3 +528,53 @@ Commune sans service choisie par le script (la plus peuplée de celles dont la n
 
 ## Ce que cette mesure ne couvre pas
 Un vrai téléphone ou un vrai ordinateur (Chromium réglé à ces tailles) ; la taille du texte agrandie par l'utilisateur ; les autres communes à « aucun … recensé » ou « aucune offre … accessible » (même largeur de bloc, libellés plus ou moins longs).
+
+# Tâche 6 — le fichier servi par la version construite (2026-12-14, 23:20, et 2026-12-15)
+
+## En bref
+Mesuré sur `dist/data/vie-locale.json`, produit par `npm run build` au commit `00fda9b` (`dist/version.txt` = `00fda9b238d7790f591d723bd0d08cddfa294792`) : **identique octet pour octet** à `public/data/vie-locale.json` (`cmp`), même empreinte que le fichier de la tâche 0c. Tous les comptes de la tâche 0c qui portent sur le fichier servi se retrouvent **sans un écart**. Script jetable : [captures/T6-comptes.py](captures/T6-comptes.py) (`python3 -I`, jointure par code INSEE) ; sortie : [captures/T6-comptes.txt](captures/T6-comptes.txt).
+
+## Poids
+| Mesure | Tâche 6 (fichier servi) | Tâche 0c | Limite (H224 amendée) |
+|---|---:|---:|---:|
+| brut | 872 529 | 872 529 | — |
+| `/opt/homebrew/bin/brotli -q 3 -c dist/data/vie-locale.json \| wc -c` | **206 715** | 206 715 | 250 000 |
+
+sha256 : `b9c78f327f33b9b8f3286f05953713c8aa0813f326b1f18e32823b50af848924` (celui de la tâche 0c).
+
+## Comptes refaits sur le fichier servi
+| Compte | Tâche 0c | Tâche 6 |
+|---|---:|---:|
+| communes dans le fichier, codes distincts, mêmes codes que `communes.json` | 34 746 | 34 746, oui |
+| clés, dans l'ordre | `codes`, `commerces`, `restaurants`, `services`, `culture`, `soins`, `age`, `age_france` | les mêmes |
+| `age_france` | 420 | 420 |
+| culture ≥ 30 / ≥ 60 / ≥ 75 | 34 537 / 28 787 / 16 530 | 34 537 / 28 787 / 16 530 |
+| culture sans chiffre / à 0 | 10 / 9 | 10 / 9 |
+| communes **habitées** sans note de culture | 4 (Suzan, Villefranche-le-Château, Île-de-Sein, Île-Molène) | 4, les mêmes (09304, 26375, 29083, 29084) |
+| soins ≥ 30 / ≥ 60 / ≥ 75 | 33 472 / 12 717 / 4 140 | 33 472 / 12 717 / 4 140 |
+| soins sans chiffre / à 0 | 13 / 0 | 13 / 0 |
+| communes **habitées** sans note de soins | 7 (les 4 mêmes, Île-d'Aix, Île-de-Batz, Hœdic) | 7, les mêmes (09304, 17004, 26375, 29082, 29083, 29084, 56085) |
+| commerces ≥ 30 / 60 / 75 (tâche 0b) | 14 419 / 7 041 / 4 490 | 14 419 / 7 041 / 4 490 |
+| services ≥ 30 / 60 / 75 (tâche 0b) | 11 895 / 4 687 / 3 107 | 11 895 / 4 687 / 3 107 |
+| restaurants ≥ 1 / 3 / 10 (tâche 0b) | 14 066 / 5 062 / 1 598 | 14 066 / 5 062 / 1 598 |
+| âge strictement sous 380 / 420 / 500 dixièmes (tâche 0b) | 1 946 / 10 613 / 29 922 | 1 946 / 10 613 / 29 922 |
+
+## Communes de la vérification de bout en bout (details.md, l. 114-123), lues par code INSEE
+| Commune | Commerces | Restaurants | Services | Culture | Soins | Âge (dixièmes) | details.md |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Auch (32013) | 100 | 42 | 100 | 95 | 75 | 453 | 100, 42, 100, 45,3 ans : identique |
+| Mende (48095) | 100 | 22 | 100 | 95 | 77 | 422 | passe « Diversifiée » |
+| Saint-Véran (05157) | 30 | 9 | 20 | 45 | 18 | 511 | commerces 30, restaurants 9 : identique |
+| Chamonix-Mont-Blanc (74056) | 85 | 104 | 100 | 80 | 85 | 450 | passe « Diversifiée » et « 10 » |
+| Bordeaux (33063) | 100 | 953 | 100 | 99 | 96 | 378 | passe « 42 ans » |
+| Le Havre (76351) | 100 | 255 | 100 | 100 | 78 | 408 | passe « 42 ans » |
+| Celles (15031) | 0 | 0 | 0 | 76 | **59** | 469 | « Soins » a une valeur |
+| Chalinargues (15035) | 5 | 1 | 20 | 64 | **55** | 505 | idem |
+| Chavagnac (15047) | 0 | 0 | 0 | 60 | **51** | 543 | idem |
+| Sainte-Anastasie (15171) | 0 | 0 | 0 | 68 | **54** | 501 | idem |
+| Neussargues-Moissac (15141), commune d'origine (D11) | 80 | 2 | 50 | 76 | 62 | 563 | pour comparer |
+
+Aucune valeur réelle ne diffère de celles que details.md écrit.
+
+## Ce que cette mesure ne couvre pas
+Le fichier servi en ligne (`/ship` rejoue les étapes sur la version en ligne) ; la justesse des notes sur le terrain (tableau de crédibilité, jugé par Vincent à la démo).
