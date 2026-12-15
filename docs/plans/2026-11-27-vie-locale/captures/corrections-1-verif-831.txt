@@ -1,0 +1,58 @@
+# test vie-locale.spec.ts:831 seul, 5 passages (projets bureau et mobile, un serveur neuf par passage) · HEAD 90f9cf5
+# ligne 831 : test('R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers', async ({ page }) => {
+
+=== passage 1 — début 18:58:00 — charge { 7.33 10.76 11.93 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/vie-locale.spec.ts:831 --project=bureau --project=mobile --workers=1
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.8s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.9s)
+
+  2 passed (10.2s)
+code de sortie : 0 — fin 18:58:11
+
+=== passage 2 — début 18:58:11 — charge { 7.39 10.60 11.86 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/vie-locale.spec.ts:831 --project=bureau --project=mobile --workers=1
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.8s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (3.5s)
+
+  2 passed (9.9s)
+code de sortie : 0 — fin 18:58:22
+
+=== passage 3 — début 18:58:22 — charge { 7.75 10.58 11.83 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/vie-locale.spec.ts:831 --project=bureau --project=mobile --workers=1
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.4s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.7s)
+
+  2 passed (13.3s)
+code de sortie : 0 — fin 18:58:37
+
+=== passage 4 — début 18:58:37 — charge { 7.26 10.34 11.72 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/vie-locale.spec.ts:831 --project=bureau --project=mobile --workers=1
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.3s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.3s)
+
+  2 passed (12.7s)
+code de sortie : 0 — fin 18:58:51
+
+=== passage 5 — début 18:58:51 — charge { 7.27 10.24 11.67 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/vie-locale.spec.ts:831 --project=bureau --project=mobile --workers=1
+
+Running 2 tests using 1 worker
+
+  ✓  1 [bureau] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (5.7s)
+  ✓  2 [mobile] › tests/e2e/vie-locale.spec.ts:831:1 › R69 : fiche de Montcher (écartée par son loyer), « Restaurants : 9 800 », espace insécable des milliers (4.8s)
+
+  2 passed (13.9s)
+code de sortie : 0 — fin 18:59:06
+fini

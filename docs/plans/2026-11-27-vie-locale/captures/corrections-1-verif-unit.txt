@@ -1,0 +1,68 @@
+# 2026-12-15 18:27:47 · HEAD 90f9cf5 · charge { 14.75 22.67 16.46 }
+$ npm run test:unit
+
+> carte-ou-vivre@0.0.0 test:unit
+> vitest run
+
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+
+ Test Files  29 passed (29)
+      Tests  527 passed (527)
+   Start at  18:27:48
+   Duration  3.75s (tests 76%, import 12%, transform 11%, worker 1%)
+
+    Isolate  29 workers spawned · ~274ms startup each (spawn + environment, per file)
+             at least ~609ms faster with isolate: false — reuses workers across files instead of one per file
+
+code de sortie : 0
+
+$ npx vitest run src/domain/vieLocale.test.ts -t H221 --reporter=verbose
+
+ RUN  v5.0.3 /Users/mouga/git-repository/carte-ou-vivre
+
+ ↓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > aller-retour sur la fixture « 6 communes » : six valeurs par commune, l'âge écrit en dixièmes entiers (43,4 → 434, 37,9 → 379), 42,0 pour la France → 420
+ ↓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > variante « cas sûrs » (Terrebasse population 0) et commune sans vie locale dans le jeu : six « pas de chiffre »
+ ↓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > écriture : l'âge moyen des Français se donne en années (41,96 → 420) ; une note non entière est refusée
+ ↓ src/domain/vieLocale.test.ts > src/domain/vieLocale.ts — fichier de la vie locale > lecture : une clé absente, un tableau de la mauvaise longueur, un âge à virgule ou un âge de la France absent sont des erreurs
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : rien de coché (champ absent ou objet vide) → la liste de départ, Terrebasse 65 en tête, aucune raison de vie locale
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-2 : « Diversifiée » pour les commerces → Portmer 46, Grandeville 31, Quaibleu 9, scores inchangés ; Terrebasse « Commerces 60 : sous ton niveau « Diversifiée » (75) »
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-3 : « Satisfaisante » garde Terrebasse (60, égale au niveau) en tête des 5 communes ; « Limitée » aussi
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-4 : restaurants « 3 » garde Rhinval (3, égal au minimum) et écarte Terrebasse « Restaurants 2 : sous ton minimum de 3 » ; « 10 » écarte Rhinval « Restaurants 3 : sous ton minimum de 10 »
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-5 : services « Limitée » garde les 5 communes (Terrebasse, 40) ; « Satisfaisante » l’écarte « Services de proximité 40 : sous ton niveau « Satisfaisante » (60) »
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-6 : culture « Satisfaisante » → Rhinval 52, Portmer 46, Grandeville 31, Quaibleu 9 ; Terrebasse « Culture 36 : sous ton niveau « Satisfaisante » (60) »
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-7 : soins « Satisfaisante » garde Rhinval (sans chiffre) sans raison ; « Bonne » écarte Quaibleu « Soins 74 : sous ton niveau « Bonne » (75) », Portmer (67) et Terrebasse (36)
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-8 : âge « 42 ans » → Rhinval 52 (39,6), Grandeville 31 (37,9) ; Quaibleu, 42,0, égal au plafond, écartée « Âge moyen 42,0 ans : au-dessus de ton plafond de 42 ans » ; « 50 ans » : 5 communes
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : strictement inférieur pour l’âge, en dixièmes — 41,9 passe « 42 ans », 42,0 ne passe pas ; supérieur ou égal pour une note
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-9 : mairie « Gauche », commerces « Satisfaisante », restaurants « 10 », âge « 50 ans » → Grandeville 31 seule ; Terrebasse : sa raison de mairie puis « Restaurants 2 : sous ton minimum de 10 », rien pour les commerces (60) ni l’âge (47,8)
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 — calcul d’AC-10 (variante « cas sûrs ») : Terrebasse, population 0, ne passe jamais une ligne cochée, « Commerces : pas de chiffre, commune sans habitant » ; 4 communes ; sans ligne cochée elle passe
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : cas limite, une commune sans restaurant avec « 1 » coché → « Restaurants 0 : sous ton minimum de 1 »
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : page sans plafond (prix sur « Sans limite ») — les communes écartées le sont aussi ; le filtre ne note pas
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : sans fichier chargé (7e paramètre absent), aucune ligne ne filtre
+ ↓ src/domain/vieLocale.test.ts > R68 — le filtre de la vie locale, calculé par `evaluer` sur la fixture « 6 communes » (/?loyer=1200) > R68 : espaces insécables — avant « : », avant « ans », et à l’intérieur des guillemets
+ ↓ src/domain/vieLocale.test.ts > le réglage de la vie locale (plan, « Le réglage ») : la table des six lignes et `filtresVie` > les six lignes dans l’ordre de R70 : clé, nom dans l’adresse, libellé, niveaux valides et libellé de chaque pastille (R64)
+ ↓ src/domain/vieLocale.test.ts > le réglage de la vie locale (plan, « Le réglage ») : la table des six lignes et `filtresVie` > `filtresVie` : les lignes cochées dans l’ordre de R70, quel que soit l’ordre du réglage ; rien sans réglage ; un niveau hors de R70 ne filtre pas
+ ↓ src/domain/vieLocale.test.ts > le réglage de la vie locale (plan, « Le réglage ») : la table des six lignes et `filtresVie` > `EtatVieLocale` : chargement, erreur, prêt avec ses données (R71, pour la tâche 2)
+ ↓ src/domain/vieLocale.test.ts > H222 — ordre des raisons > H222 : trois raisons de vie locale, dans l’ordre des lignes, entre la mairie et un métier (Terrebasse, /?loyer=1200&mairie=gauche&vie=commerces:75,restaurants:3,age:42&metier=V1X80:tous)
+ ↓ src/domain/vieLocale.test.ts > H222 — ordre des raisons > H222 : les six lignes dans l’ordre commerces, restaurants, services de proximité, culture, soins, âge moyen ; après le prix, avant un proche
+ ✓ src/domain/vieLocale.test.ts > H221 — libellés par note > H221 : commerces aux bords 0, 1, 29, 30, 59, 60, 74, 75, 100 2ms
+ ✓ src/domain/vieLocale.test.ts > H221 — libellés par note > H221 : services de proximité aux mêmes bords, « aucun service recensé » à 0 0ms
+ ✓ src/domain/vieLocale.test.ts > H221 — libellés par note > H221 : culture aux mêmes bords, « aucune offre culturelle accessible » à 0 0ms
+ ✓ src/domain/vieLocale.test.ts > H221 — libellés par note > H221 : soins aux mêmes bords, « bonne offre de soins » dès 75, « aucune offre accessible » à 0 0ms
+ ↓ src/domain/vieLocale.test.ts > R69 — les six lignes de la fiche et la phrase des limites > R69 — calcul d’AC-15 : Portmer, six lignes dans l’ordre ; Rhinval « Soins : pas de chiffre »
+ ↓ src/domain/vieLocale.test.ts > R69 — les six lignes de la fiche et la phrase des limites > R69 : 0 restaurant → « Restaurants : aucun recensé » ; 9 800 avec l’espace insécable des milliers ; 42,0 garde sa décimale
+ ↓ src/domain/vieLocale.test.ts > R69 — les six lignes de la fiche et la phrase des limites > R69 : l’âge moyen des Français est lu dans le fichier servi (H218), jamais écrit en dur
+ ↓ src/domain/vieLocale.test.ts > R69 — les six lignes de la fiche et la phrase des limites > R69 — calcul d’AC-10 : six « pas de chiffre » pour Terrebasse dans la variante « cas sûrs », et pour une commune absente du fichier
+ ✓ src/domain/vieLocale.test.ts > R69 — les six lignes de la fiche et la phrase des limites > H221 : la phrase des limites, mot pour mot, avec l’espace insécable avant chaque « : » 1ms
+ ↓ src/domain/vieLocale.test.ts > R68 (vraies données) — le filtre sur les fichiers servis > R68 : communes d’âge moyen strictement sous 38, 42 et 50 ans, parmi celles qui ont un âge : 1 946, 10 613, 29 922 (comptes d’AC-20)
+ ↓ src/domain/vieLocale.test.ts > R68 (vraies données) — le filtre sur les fichiers servis > R68 : « Diversifiée » garde Auch et Mende et écarte Saint-Véran « Commerces 30 : sous ton niveau « Diversifiée » (75) » ; « Limitée » la garde (30, égal au niveau)
+ ↓ src/domain/vieLocale.test.ts > R68 (vraies données) — le filtre sur les fichiers servis > R68 : « 10 » restaurants garde Chamonix-Mont-Blanc (104) et écarte Saint-Véran (9) ; « 42 ans » garde Bordeaux (37,8) et Le Havre (40,8) et écarte Auch (45,3), Mende (42,2) et Les Sables-d’Olonne (53,3)
+ ↓ src/domain/vieLocale.test.ts > R68 (vraies données) — le filtre sur les fichiers servis > R68, R69 : les 6 villages détruits de la Meuse (population 0) ne passent aucune ligne cochée, « commune sans habitant », et leur fiche dit six « pas de chiffre » ; fiche d’Auch
+
+ Test Files  1 passed (1)
+      Tests  5 passed | 32 skipped (37)
+   Start at  18:27:58
+   Duration  351ms (transform 52%, import 44%, tests 2%, worker 2%)
+
+code de sortie : 0

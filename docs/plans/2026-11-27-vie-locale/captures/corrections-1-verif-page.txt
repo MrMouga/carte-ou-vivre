@@ -1,0 +1,136 @@
+Contre-épreuve du vérificateur neuf (reprise), corrections 1 de vie-locale — 2026-12-15T17:59:25.035Z
+AVANT = dc3c966 (git archive, construit dans le scratchpad) servi par http://localhost:4261 ; APRÈS = HEAD servi par http://localhost:4262
+Script : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/contre-epreuve.mjs
+18:59:25 fichier servi (APRÈS) : vie-locale.json, 34746 communes, age_france 420
+18:59:25   66021 Bompas (66), code postal 66430 : commerces 75, restaurants 0, services 80, culture 99, soins 85, âge 455
+18:59:25   32013 Auch (32), code postal 32000 : commerces 100, restaurants 42, services 100, culture 95, soins 75, âge 453
+18:59:26 
+=== AVANT · bureau-1440x900 ===
+18:59:27   version.txt servie : 90f9cf583defe4d61bf6f8f443354dd81d23a26c
+18:59:33   (ouverture de http://localhost:4261/ : essai 1, carte prête, fond « ign », adresse ?loyer=1200)
+18:59:34   fiche Bompas (66) [66021] : enfants du bloc h3, dl, p
+18:59:34     lignes : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+18:59:34     phrase : Commerces, restaurants et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+18:59:34   ok    Bompas : phrase visible
+18:59:34   ok    Bompas : bloc = titre, six lignes, phrase (rien d'autre)
+18:59:34   ok    Bompas : 6 lignes
+18:59:34   ok    Bompas : phrase d'avant = l'ancienne H221 (« Commerces, restaurants et services⍽: … »)
+18:59:34   ok    Bompas : six lignes = attendus calculés du fichier servi par code INSEE : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+18:59:38   fiche Auch (32) [32013] : enfants du bloc h3, dl, p
+18:59:38     lignes : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+18:59:38     phrase : Commerces, restaurants et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+18:59:38   ok    Auch : phrase visible
+18:59:38   ok    Auch : bloc = titre, six lignes, phrase (rien d'autre)
+18:59:38   ok    Auch : 6 lignes
+18:59:38   ok    Auch : phrase d'avant = l'ancienne H221 (« Commerces, restaurants et services⍽: … »)
+18:59:38   ok    Auch : six lignes = attendus écrits à la main (T6) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+18:59:39   messages favicon / fond / ressource : 2 ; autres erreurs : 0
+18:59:39   ok    aucune erreur de page ou de console hors favicon et fond
+18:59:39 
+=== APRÈS · bureau-1440x900 ===
+18:59:40   version.txt servie : 90f9cf583defe4d61bf6f8f443354dd81d23a26c
+18:59:44   (ouverture de http://localhost:4262/ : essai 1, carte prête, fond « ign », adresse ?loyer=1200)
+18:59:46   fiche Bompas (66) [66021] : enfants du bloc h3, dl, p
+18:59:46     lignes : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+18:59:46     phrase : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+18:59:46   ok    Bompas : phrase visible
+18:59:46   ok    Bompas : bloc = titre, six lignes, phrase (rien d'autre)
+18:59:46   ok    Bompas : 6 lignes
+18:59:46   ok    Bompas : phrase = H221 amendée, caractère pour caractère, U+00A0 compris
+18:59:46   ok    Bompas : 5 U+00A0 dans la phrase (4 avant « : », 1 dans « 65 ans »)
+18:59:46   ok    Bompas : aucune espace ordinaire devant « : », quatre « ⍽: »
+18:59:48   capture : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-66021-bureau-1440x900.jpg (115 Ko)
+18:59:48   ok    Bompas : six lignes = attendus calculés du fichier servi par code INSEE : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+18:59:50   fiche Auch (32) [32013] : enfants du bloc h3, dl, p
+18:59:50     lignes : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+18:59:50     phrase : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+18:59:50   ok    Auch : phrase visible
+18:59:50   ok    Auch : bloc = titre, six lignes, phrase (rien d'autre)
+18:59:50   ok    Auch : 6 lignes
+18:59:50   ok    Auch : phrase = H221 amendée, caractère pour caractère, U+00A0 compris
+18:59:50   ok    Auch : 5 U+00A0 dans la phrase (4 avant « : », 1 dans « 65 ans »)
+18:59:50   ok    Auch : aucune espace ordinaire devant « : », quatre « ⍽: »
+18:59:52   capture : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-32013-bureau-1440x900.jpg (181 Ko)
+18:59:52   ok    Auch : six lignes = attendus écrits à la main (T6) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+18:59:52   messages favicon / fond / ressource : 8 ; autres erreurs : 0
+18:59:52   ok    aucune erreur de page ou de console hors favicon et fond
+18:59:52 
+=== AVANT · telephone-390x844 ===
+18:59:53   version.txt servie : 90f9cf583defe4d61bf6f8f443354dd81d23a26c
+18:59:55   (ouverture de http://localhost:4261/ : essai 1, carte prête, fond « ign », adresse ?loyer=1200)
+18:59:57   fiche Bompas (66) [66021] : enfants du bloc h3, dl, p
+18:59:57     lignes : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+18:59:57     phrase : Commerces, restaurants et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+18:59:57   ok    Bompas : phrase visible
+18:59:57   ok    Bompas : bloc = titre, six lignes, phrase (rien d'autre)
+18:59:57   ok    Bompas : 6 lignes
+18:59:57   ok    Bompas : phrase d'avant = l'ancienne H221 (« Commerces, restaurants et services⍽: … »)
+18:59:57   ok    Bompas : six lignes = attendus calculés du fichier servi par code INSEE : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+19:00:00   fiche Auch (32) [32013] : enfants du bloc h3, dl, p
+19:00:00     lignes : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+19:00:00     phrase : Commerces, restaurants et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+19:00:00   ok    Auch : phrase visible
+19:00:00   ok    Auch : bloc = titre, six lignes, phrase (rien d'autre)
+19:00:00   ok    Auch : 6 lignes
+19:00:00   ok    Auch : phrase d'avant = l'ancienne H221 (« Commerces, restaurants et services⍽: … »)
+19:00:00   ok    Auch : six lignes = attendus écrits à la main (T6) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+19:00:03   messages favicon / fond / ressource : 0 ; autres erreurs : 0
+19:00:03   ok    aucune erreur de page ou de console hors favicon et fond
+19:00:03 
+=== APRÈS · telephone-390x844 ===
+19:00:04   version.txt servie : 90f9cf583defe4d61bf6f8f443354dd81d23a26c
+19:00:06   (ouverture de http://localhost:4262/ : essai 1, carte prête, fond « ign », adresse ?loyer=1200)
+19:00:07   fiche Bompas (66) [66021] : enfants du bloc h3, dl, p
+19:00:07     lignes : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+19:00:07     phrase : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+19:00:07   ok    Bompas : phrase visible
+19:00:07   ok    Bompas : bloc = titre, six lignes, phrase (rien d'autre)
+19:00:07   ok    Bompas : 6 lignes
+19:00:07   ok    Bompas : phrase = H221 amendée, caractère pour caractère, U+00A0 compris
+19:00:07   ok    Bompas : 5 U+00A0 dans la phrase (4 avant « : », 1 dans « 65 ans »)
+19:00:07   ok    Bompas : aucune espace ordinaire devant « : », quatre « ⍽: »
+19:00:10   capture : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-66021-telephone-390x844.jpg (160 Ko)
+19:00:10   ok    Bompas : six lignes = attendus calculés du fichier servi par code INSEE : Commerces⍽: offre diversifiée (75) | Restaurants⍽: aucun recensé | Services de proximité⍽: offre diversifiée (80) | Culture⍽: offre culturelle diversifiée (99) | Soins⍽: bonne offre de soins (85) | Âge moyen⍽: 45,5⍽ans (France⍽: 42,0)
+19:00:12   fiche Auch (32) [32013] : enfants du bloc h3, dl, p
+19:00:12     lignes : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+19:00:12     phrase : Commerces, restaurants traditionnels (hors restauration rapide) et services⍽: recensés dans la commune par l'Insee (2025), sans savoir s'ils sont ouverts ni près du centre. Culture et soins⍽: temps en voiture, sans embouteillages, que la moitié des habitants ne dépasse pas. Soins⍽: médecins de 65⍽ans ou moins, dentistes, infirmiers et kinés d'après la Drees (2024), comptés par rapport aux autres Français. Âge moyen⍽: recensement 2023.
+19:00:12   ok    Auch : phrase visible
+19:00:12   ok    Auch : bloc = titre, six lignes, phrase (rien d'autre)
+19:00:12   ok    Auch : 6 lignes
+19:00:12   ok    Auch : phrase = H221 amendée, caractère pour caractère, U+00A0 compris
+19:00:12   ok    Auch : 5 U+00A0 dans la phrase (4 avant « : », 1 dans « 65 ans »)
+19:00:12   ok    Auch : aucune espace ordinaire devant « : », quatre « ⍽: »
+19:00:14   capture : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-32013-telephone-390x844.jpg (140 Ko)
+19:00:14   ok    Auch : six lignes = attendus écrits à la main (T6) : Commerces⍽: offre diversifiée (100) | Restaurants⍽: 42 | Services de proximité⍽: offre diversifiée (100) | Culture⍽: offre culturelle diversifiée (95) | Soins⍽: bonne offre de soins (75) | Âge moyen⍽: 45,3⍽ans (France⍽: 42,0)
+19:00:15   messages favicon / fond / ressource : 1 ; autres erreurs : 0
+19:00:15   ok    aucune erreur de page ou de console hors favicon et fond
+19:00:15 
+=== Comparaison avant / après ===
+19:00:15   ok    bureau 66021 : six lignes identiques avant / après
+19:00:15   ok    bureau 66021 : même structure du bloc (h3, dl, p)
+19:00:15   ok    bureau 66021 : la phrase ne diffère que par « traditionnels (hors restauration rapide) »
+19:00:15   ok    bureau 32013 : six lignes identiques avant / après
+19:00:15   ok    bureau 32013 : même structure du bloc (h3, dl, p)
+19:00:15   ok    bureau 32013 : la phrase ne diffère que par « traditionnels (hors restauration rapide) »
+19:00:15   ok    téléphone 66021 : six lignes identiques avant / après
+19:00:15   ok    téléphone 66021 : même structure du bloc (h3, dl, p)
+19:00:15   ok    téléphone 66021 : la phrase ne diffère que par « traditionnels (hors restauration rapide) »
+19:00:15   ok    téléphone 32013 : six lignes identiques avant / après
+19:00:15   ok    téléphone 32013 : même structure du bloc (h3, dl, p)
+19:00:15   ok    téléphone 32013 : la phrase ne diffère que par « traditionnels (hors restauration rapide) »
+19:00:15   ok    66021 : bureau et téléphone lisent le même bloc
+19:00:15   ok    32013 : bureau et téléphone lisent le même bloc
+19:00:15 
+TOTAL : 0 échec(s)
+
+# ——— builds des deux versions (scratchpad) ———
+# 2026-12-15 18:28:35 · version d'avant (dc3c966, git archive) construite dans le scratchpad
+✓ built in 2.45s
+code de sortie : 0
+# version actuelle (HEAD) construite dans le scratchpad
+✓ built in 2.73s
+90f9cf583defe4d61bf6f8f443354dd81d23a26c
+# AVANT : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/dist-avant/assets/index-BJhzBxth.js contient « Commerces, restaurants et services » ; son version.txt dit HEAD parce que le build lit le hash du dépôt (GIT_DIR) : la version d'avant se reconnaît à son JS, pas à version.txt.
+# APRÈS : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/dist-apres/assets/index-CVwibLYS.js (même nom que dist/ du dépôt) contient la nouvelle phrase.
+# Serveurs : vite preview ports 4261 (avant) et 4262 (après), arrêtés par kill -INT à la fin ; 4173, 4210, 5174, 5175 non touchés.
+# Captures (JPEG, hors dépôt) : /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-32013-bureau-1440x900.jpg /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-32013-telephone-390x844.jpg /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-66021-bureau-1440x900.jpg /private/tmp/claude-501/-Users-mouga-git-repository-carte-ou-vivre/81b8d630-90ee-4460-a7f4-8a3ed6e88a05/scratchpad/v2c1/shots/verif-66021-telephone-390x844.jpg 

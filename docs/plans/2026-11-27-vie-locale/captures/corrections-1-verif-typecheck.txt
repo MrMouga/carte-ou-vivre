@@ -1,0 +1,7 @@
+# 2026-12-15 18:27:58 · charge { 13.02 22.04 16.31 }
+$ npm run typecheck
+
+> carte-ou-vivre@0.0.0 typecheck
+> tsc --noEmit -p .
+
+code de sortie : 0

@@ -1,0 +1,76 @@
+18:54:13 attente : charge { 10.86 15.30 13.59 }
+18:54:43 attente : charge { 7.06 13.95 13.16 }
+18:55:13 attente : charge { 6.59 13.18 12.91 }
+18:55:43 attente : charge { 5.25 12.23 12.57 }
+18:56:13 attente : charge { 5.25 11.55 12.31 }
+18:56:13 calme : départ
+
+=== proches-fiables.spec.ts:503 [mobile], relance 1 — début 18:56:13 — charge { 5.25 11.55 12.31 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/proches-fiables.spec.ts:503 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/proches-fiables.spec.ts:503:1 › AC-8 (a) depuis /?loyer=1200&mer-min=60, Rochelleville (17) gardé à vol d’oiseau à 90 km, dernier essai il y a plus de 15 min, IGN normal : à la réouverture, en heures à 1 h 30 ; Portmer 63, Grandeville 21 (16.2s)
+
+  1 passed (19.7s)
+code de sortie : 0 — fin 18:56:34
+
+=== proches-fiables.spec.ts:503 [mobile], relance 2 — début 18:56:34 — charge { 7.66 11.69 12.34 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/proches-fiables.spec.ts:503 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/proches-fiables.spec.ts:503:1 › AC-8 (a) depuis /?loyer=1200&mer-min=60, Rochelleville (17) gardé à vol d’oiseau à 90 km, dernier essai il y a plus de 15 min, IGN normal : à la réouverture, en heures à 1 h 30 ; Portmer 63, Grandeville 21 (15.4s)
+
+  1 passed (18.7s)
+code de sortie : 0 — fin 18:56:55
+
+=== proches-fiables.spec.ts:503 [mobile], relance 3 — début 18:56:55 — charge { 8.15 11.57 12.29 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/proches-fiables.spec.ts:503 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/proches-fiables.spec.ts:503:1 › AC-8 (a) depuis /?loyer=1200&mer-min=60, Rochelleville (17) gardé à vol d’oiseau à 90 km, dernier essai il y a plus de 15 min, IGN normal : à la réouverture, en heures à 1 h 30 ; Portmer 63, Grandeville 21 (16.1s)
+
+  1 passed (19.8s)
+code de sortie : 0 — fin 18:57:17
+
+=== telephone-feuille.spec.ts:341 [mobile], relance 1 — début 18:57:17 — charge { 8.54 11.42 12.21 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/telephone-feuille.spec.ts:341 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/telephone-feuille.spec.ts:341:1 › AC-6 à 390 × 844, feuille repliée : le rond « 1 » ouvre la feuille sur la fiche de Portmer (17), cadrée au-dessus de la feuille ouverte ; repliée puis dépliée, la fiche revient (4.9s)
+
+  1 passed (8.2s)
+code de sortie : 0 — fin 18:57:26
+
+=== telephone-feuille.spec.ts:341 [mobile], relance 2 — début 18:57:26 — charge { 8.23 11.26 12.15 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/telephone-feuille.spec.ts:341 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/telephone-feuille.spec.ts:341:1 › AC-6 à 390 × 844, feuille repliée : le rond « 1 » ouvre la feuille sur la fiche de Portmer (17), cadrée au-dessus de la feuille ouverte ; repliée puis dépliée, la fiche revient (5.9s)
+
+  1 passed (8.2s)
+code de sortie : 0 — fin 18:57:36
+
+=== telephone-feuille.spec.ts:341 [mobile], relance 3 — début 18:57:36 — charge { 8.13 11.19 12.12 } — port 4173 : 0 ligne(s)
+$ npx playwright test tests/e2e/telephone-feuille.spec.ts:341 --project=mobile --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [mobile] › tests/e2e/telephone-feuille.spec.ts:341:1 › AC-6 à 390 × 844, feuille repliée : le rond « 1 » ouvre la feuille sur la fiche de Portmer (17), cadrée au-dessus de la feuille ouverte ; repliée puis dépliée, la fiche revient (5.2s)
+
+  1 passed (7.0s)
+code de sortie : 0 — fin 18:57:44
+
+=== chrome.spec.ts (projet limites, non joué dans la suite) — début 18:57:44 — charge { 7.73 11.00 12.04 } — port 4173 : 0 ligne(s)
+$ npx playwright test --project=limites --no-deps --workers=1
+
+Running 1 test using 1 worker
+
+  ✓  1 [limites] › tests/e2e/chrome.spec.ts:13:1 › limite de Chrome sur l’adresse : après 270 crans, l’adresse finit par suivre les réglages (11.8s)
+
+  1 passed (13.8s)
+code de sortie : 0 — fin 18:58:00
