@@ -103,6 +103,7 @@ import sys
 import zipfile
 from decimal import Decimal, InvalidOperation, getcontext
 from fractions import Fraction
+from itertools import groupby
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ICI)  # `python3 -I` : le dossier du script n'est pas dans le chemin d'import
@@ -547,15 +548,12 @@ def rangs(apl, codes, populations, arrondissements, origines, quoi):
             lues[ville] = (sum(v * s for v, s, _ in lignes) / poids, sum(t for _, _, t in lignes))
     classees = sorted((valeur, code) for code, (valeur, _) in lues.items() if valeur is not None)
     total = sum(lues[code][1] for _, code in classees)
-    rang, cumul, i = {}, Fraction(0), 0
-    while i < len(classees):
-        j = i
-        while j < len(classees) and classees[j][0] == classees[i][0]:  # à égalité : aucune ne compte pour l'autre
-            j += 1
-        for _, code in classees[i:j]:
+    rang, cumul = {}, Fraction(0)
+    for _, egales in groupby(classees, key=lambda vc: vc[0]):  # à égalité : aucune ne compte pour l'autre
+        egales = [code for _, code in egales]
+        for code in egales:
             rang[code] = 100 * cumul / total
-        cumul += sum(lues[code][1] for _, code in classees[i:j])
-        i = j
+        cumul += sum(lues[code][1] for code in egales)
     sortie, recalees = {}, {}
     for code in codes:
         if populations[code] == 0:
