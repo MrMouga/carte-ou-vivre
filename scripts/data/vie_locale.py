@@ -352,10 +352,7 @@ def lire_ages(texte):
 def dixiemes(somme_ages, population):
     """R67, H215 : âge moyen en dixièmes d'année entiers, arrondi une seule fois, moitié vers le haut (calcul exact) ;
     population 0 → None."""
-    if population == 0:
-        return None
-    exact = Fraction(somme_ages) * 10 / Fraction(population)
-    return (2 * exact.numerator + exact.denominator) // (2 * exact.denominator)
+    return None if population == 0 else entier(Fraction(somme_ages) * 10 / Fraction(population))
 
 
 def lire_temps(texte):
@@ -442,7 +439,8 @@ def points_temps(table, temps, presentes, sans_temps):
 
 
 def entier(note):
-    """H215 : une note exacte (fraction) arrondie une seule fois à l'entier, moitié vers le haut ; None reste None."""
+    """H215 : une note exacte (fraction) arrondie une seule fois à l'entier, moitié vers le haut ; None reste None. Sert
+    aussi à l'âge moyen en dixièmes (`dixiemes`)."""
     return None if note is None else (2 * note.numerator + note.denominator) // (2 * note.denominator)
 
 
