@@ -123,3 +123,5 @@ Corrections 1 : faites — commits 705266f..d0fb3f9 (puis 7beb36b, rapport et pr
 - Tests existants modifiés (pour la démo) : tâche 3, `tests/e2e/vie-locale.spec.ts`, test « R71 … en erreur » : le 3e texte attendu sous le message d'erreur devient « Commerces » au lieu de « Mairie élue en 2026 », parce que les six lignes viennent devant la mairie (H211) ; la mairie est vérifiée plus bas. Tâche 5, `tests/e2e/services.spec.ts`, aide `sousChomage` (lit la fin de la fiche sous « Chômage ») : elle s'arrête maintenant au titre « Vie locale », qui vient en fin de fiche (R69), accord de Vincent au plan ; les attendus des tests de services ne changent pas. Tâches 0a à 2, 4 et 6 : aucun. Corrections 1 : la phrase des limites dans `vieLocale.test.ts` (test H221) et dans `vie-locale.spec.ts` (constante `LIMITES_VIE`, expression du test « fiche longue en bureau ») — seul le texte attendu change, H221 amendée par Vincent le 2026-12-15 ; test « R69 : fiche de Montcher » — une ligne d'attente du fichier avant la lecture, aucune valeur attendue changée.
 
 ## Coût
+
+Terminé 2026-12-23 — projet terminé, tranche mise en ligne avec l'accord de Vincent
